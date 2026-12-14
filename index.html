@@ -1,0 +1,1441 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>짠순이 할매 · 알뜰 쇼핑 창고</title>
+<meta name="description" content="사장님도 주부도 싸게 사야지! 생활용품부터 카페 필수템, 오늘 뭐 먹지? 집밥 재료까지 짠순이 할매가 가격 따져 골랐어. 구매 전 툭(TUK) 적립 챙기고 쿠팡에서 바로 사요.">
+<meta name="theme-color" content="#7c3aed">
+<meta property="og:title" content="짠순이 할매 · 알뜰 쇼핑 창고">
+<meta property="og:description" content="사장님도 주부도 싸게 사야지! 생활용품·카페 필수템·집밥 재료를 할매가 가격 따져 모았어">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://d13k46lqgoj3d6.cloudfront.net">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar">
+    <a class="brand" href="./">
+      <span class="brand-face" aria-hidden="true">👵</span>
+      <span class="brand-text"><strong>짠순이 할매</strong><em>알뜰 쇼핑 창고</em></span>
+    </a>
+    <div class="search">
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="상품 이름으로 찾기 (물티슈, 종이컵…)" aria-label="상품 검색">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="카테고리">
+      <button class="tab is-active" role="tab" aria-selected="true" data-cat="all">🔥 전체<span class="cnt">91</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="menu">🍲 오늘 뭐 먹지?<span class="cnt">27</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="hot">⚡ 실시간 핫딜<span class="cnt">12</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="owner">🏢 사장님 필수<span class="cnt">7</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="cafe">☕ 카페 사장님<span class="cnt">11</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="food">🍽️ 음식점<span class="cnt">5</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="kitchen">🍳 주방<span class="cnt">5</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="clean">🧼 청소·세탁<span class="cnt">6</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="season">❄️ 계절·생활<span class="cnt">7</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="home">🏠 주부 살림<span class="cnt">7</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="diet">🥗 다이어트<span class="cnt">10</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="beauty">💄 뷰티<span class="cnt">6</span></button>
+  </nav>
+</header>
+
+<main id="main">
+  <a class="tuk" href="https://api.tuk.im/invite/ZgjsOxwt" target="_blank" rel="noopener noreferrer">
+    <span class="tuk-tag">툭(TUK) 적립</span>
+    <span class="tuk-body">
+      <strong>결제 전에 툭 한 번 거쳐 가면 적립금이 쌓인다</strong>
+      <span class="tuk-rates">쿠팡 최대 3% · 네이버쇼핑 1.5% · 컬리 3% · 토스쇼핑 최대 4.5% · 아고다 5% · 클룩 7.3% · 테무 최대 41%</span>
+    </span>
+    <span class="tuk-cta">적립 시작 →</span>
+  </a>
+
+  <p class="intro">사장님도 주부도 싸게 사야지! 아래 상품을 누르면 <b>쿠팡 상품 페이지로 바로</b> 넘어간다 · 결제 전에 툭 적립을 챙기면 한 번 더 남는다</p>
+  <p id="resultNote" class="result-note" hidden></p>
+  <p id="emptyNote" class="empty-note" hidden>그 이름으로는 못 찾겠어 — 다른 말로 한 번 더 찾아봐 (예: 물티슈, 세제, 종이컵)</p>
+
+  <section class="cat-section" id="sec-menu" data-cats="menu">
+    <div class="section-head">
+      <h2>🍲 오늘 뭐 먹지?</h2>
+      <p class="lede">배달비 아끼고, 집에서 더 알뜰하게! 짠순이 할매가 직접 비교해 봤다</p>
+      <p class="sub">2인분 기준으로 <b>① 배달 주문 총액</b> · <b>② 첫 장보기 결제액</b> · <b>③ 집밥 1회 원가</b>를 나눠서 본다 — 첫 장보기가 커 보여도 재료가 몇 회분씩 들어 있다</p>
+    </div>
+    <div class="mcards">
+      <a class="mcard" href="#menu-malatang">
+        <div class="mcard-top"><span class="mnum">①</span><h3>마라탕</h3></div>
+        <dl class="mcard-nums">
+          <div><dt>배달 2인분</dt><dd>20,000~30,000원</dd></div>
+          <div><dt>첫 장보기</dt><dd>22,500원</dd></div>
+          <div class="hero"><dt>집밥 1회 원가</dt><dd>약 5,600원</dd></div>
+        </dl>
+        <p class="mcard-note">1회 <b>14,000~24,000원</b> 차이 · 남은 재료로 2회 더</p>
+        <p class="mcard-tip">첫 결제액이 제일 가볍다 — 재료만 있으면 몇 번을 끓인다</p>
+        <span class="mcard-cta">재료 보기 ↓</span>
+      </a>
+      <a class="mcard" href="#menu-jokbal">
+        <div class="mcard-top"><span class="mnum">②</span><h3>족발·보쌈</h3></div>
+        <dl class="mcard-nums">
+          <div><dt>배달 2인분</dt><dd>33,000~41,000원</dd></div>
+          <div><dt>첫 장보기</dt><dd>39,200원</dd></div>
+          <div class="hero"><dt>집밥 1회 원가</dt><dd>약 10,000원</dd></div>
+        </dl>
+        <p class="mcard-note">1회 <b>23,000~31,000원</b> 차이 · 수육 2회 반</p>
+        <p class="mcard-tip">배달과 차이가 가장 크다 — 하루에 2만 원 넘게 남는다</p>
+        <span class="mcard-cta">재료 보기 ↓</span>
+      </a>
+      <a class="mcard" href="#menu-chicken">
+        <div class="mcard-top"><span class="mnum">③</span><h3>치킨</h3></div>
+        <dl class="mcard-nums">
+          <div><dt>배달 2인분</dt><dd>23,000~30,000원</dd></div>
+          <div><dt>첫 장보기</dt><dd>33,640원</dd></div>
+          <div class="hero"><dt>집밥 1회 원가</dt><dd>약 6,300원</dd></div>
+        </dl>
+        <p class="mcard-note">1회 <b>17,000~24,000원</b> 차이 · 2kg 4회분</p>
+        <p class="mcard-tip">에어프라이어 있는 집이면 제일 빠른 절약이다</p>
+        <span class="mcard-cta">재료 보기 ↓</span>
+      </a>
+      <a class="mcard" href="#menu-samgyeopsal">
+        <div class="mcard-top"><span class="mnum">④</span><h3>삼겹살 한상</h3></div>
+        <dl class="mcard-nums">
+          <div><dt>배달 2인분</dt><dd>28,000~35,000원</dd></div>
+          <div><dt>첫 장보기</dt><dd>25,870원</dd></div>
+          <div class="hero"><dt>집밥 1회 원가</dt><dd>약 6,650원</dd></div>
+        </dl>
+        <p class="mcard-note">1회 <b>21,000~28,000원</b> 차이 · 2인분 두 번 반</p>
+        <p class="mcard-tip">쌈장은 ②에서 산 걸 같이 쓴다 — 쌈장 넣으면 1회 약 7,000원</p>
+        <span class="mcard-cta">재료 보기 ↓</span>
+      </a>
+      <a class="mcard" href="#menu-donkkaseu">
+        <div class="mcard-top"><span class="mnum">⑤</span><h3>돈까스</h3></div>
+        <dl class="mcard-nums">
+          <div><dt>배달 2인분</dt><dd>21,000~28,000원</dd></div>
+          <div><dt>첫 장보기</dt><dd>22,500원</dd></div>
+          <div class="hero"><dt>집밥 1회 원가</dt><dd>약 6,200원</dd></div>
+        </dl>
+        <p class="mcard-note">1회 <b>14,800~21,800원</b> 차이 · 2인분 두 번 반</p>
+        <p class="mcard-tip">기름은 식혀서 걸러 두 번 더 쓴다 — 그러면 1회 5,000원 아래</p>
+        <span class="mcard-cta">재료 보기 ↓</span>
+      </a>
+    </div>
+    <div class="table-wrap">
+      <table class="compare">
+        <caption>5개 메뉴 한눈 비교 (2인분 기준)</caption>
+        <thead>
+          <tr><th scope="col">메뉴</th><th scope="col">① 배달 총액</th><th scope="col">② 첫 장보기</th><th scope="col">③ 1회 원가</th><th scope="col">배달 대비 차이</th><th scope="col">남은 재료</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">① 마라탕</th>
+            <td>20,000~30,000원</td>
+            <td>22,500원</td>
+            <td class="hl">약 5,600원</td>
+            <td>14,000~24,000원</td>
+            <td>남은 재료로 2회 더</td>
+          </tr>
+          <tr>
+            <th scope="row">② 족발·보쌈</th>
+            <td>33,000~41,000원</td>
+            <td>39,200원</td>
+            <td class="hl">약 10,000원</td>
+            <td>23,000~31,000원</td>
+            <td>수육 2회 반</td>
+          </tr>
+          <tr>
+            <th scope="row">③ 치킨</th>
+            <td>23,000~30,000원</td>
+            <td>33,640원</td>
+            <td class="hl">약 6,300원</td>
+            <td>17,000~24,000원</td>
+            <td>2kg 4회분</td>
+          </tr>
+          <tr>
+            <th scope="row">④ 삼겹살 한상</th>
+            <td>28,000~35,000원</td>
+            <td>25,870원</td>
+            <td class="hl">약 6,650원</td>
+            <td>21,000~28,000원</td>
+            <td>2인분 두 번 반</td>
+          </tr>
+          <tr>
+            <th scope="row">⑤ 돈까스</th>
+            <td>21,000~28,000원</td>
+            <td>22,500원</td>
+            <td class="hl">약 6,200원</td>
+            <td>14,800~21,800원</td>
+            <td>2인분 두 번 반</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">배달 총액은 배달앱에서 2인분을 주문할 때 흔히 나오는 금액대이고, 매장·지역·배달팁·토핑에 따라 달라진다 · 표의 가격은 2026-12-13~14 쿠팡 판매 페이지에서 확인한 금액 · [선택 가전]은 요리 원가에 넣지 않았다</p>
+    <div class="menu-group" id="menu-malatang">
+      <div class="menu-group-head">
+        <h3><span class="mnum">①</span> 마라탕 재료</h3>
+        <p>첫 장보기 22,500원 · 2인분 1회 원가 약 5,600원 · 배달 대비 14,000~24,000원 차이</p>
+      </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jr4yYxkQE1" target="_blank" rel="noopener noreferrer" data-name="하이디라오 마라탕 소스 220g 3~5인분 순한맛 · 2인분 원가 약 1,100원 · 폴센트 60일 최저가" aria-label="하이디라오 마라탕 소스 220g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p049.webp" alt="하이디라오 마라탕 소스 220g" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">하이디라오 마라탕 소스 220g</p>
+          <p class="desc">3~5인분 순한맛 · 2인분 원가 약 1,100원 · 폴센트 60일 최저가</p>
+          <p class="price-row"><span class="price">3,290원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4A91jiXA" target="_blank" rel="noopener noreferrer" data-name="룽쉬 마라탕용 넓적당면 300g 3개 마라탕 전용 당면 · 2인분 1봉 · 원가 약 2,170원" aria-label="룽쉬 마라탕용 넓적당면 300g 3개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p050.webp" alt="룽쉬 마라탕용 넓적당면 300g 3개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">룽쉬 마라탕용 넓적당면 300g 3개</p>
+          <p class="desc">마라탕 전용 당면 · 2인분 1봉 · 원가 약 2,170원</p>
+          <p class="price-row"><span class="price">6,500원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4B3mwths" target="_blank" rel="noopener noreferrer" data-name="청수교 자른 건푸주 500g 불려 넣는 푸주 · 2인분 100g · 원가 약 1,380원" aria-label="청수교 자른 건푸주 500g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p051.webp" alt="청수교 자른 건푸주 500g" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">청수교 자른 건푸주 500g</p>
+          <p class="desc">불려 넣는 푸주 · 2인분 100g · 원가 약 1,380원</p>
+          <p class="price-row"><span class="price">6,910원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4CZeqdoW" target="_blank" rel="noopener noreferrer" data-name="곰곰 쫄깃한 원형 분모자 250g 쫄깃한 식감 담당 · 2인분 120g · 원가 약 930원" aria-label="곰곰 쫄깃한 원형 분모자 250g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p052.webp" alt="곰곰 쫄깃한 원형 분모자 250g" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 쫄깃한 원형 분모자 250g</p>
+          <p class="desc">쫄깃한 식감 담당 · 2인분 120g · 원가 약 930원</p>
+          <p class="price-row"><span class="price">1,930원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4EaLC22K" target="_blank" rel="noopener noreferrer" data-name="곰곰 사각유부 320g 국물 흡수 좋은 유부 · 2인분 80g이면 충분 · 원가 약 970원" aria-label="곰곰 사각유부 320g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p053.webp" alt="곰곰 사각유부 320g" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 사각유부 320g</p>
+          <p class="desc">국물 흡수 좋은 유부 · 2인분 80g이면 충분 · 원가 약 970원</p>
+          <p class="price-row"><span class="price">3,870원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4FlwbXA4" target="_blank" rel="noopener noreferrer" data-name="유진 토스코 복전골 냄비 24cm 2인 마라탕 한 번에 · 인덕션 겸용 · 9,700원" aria-label="유진 토스코 복전골 냄비 24cm — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p054.webp" alt="유진 토스코 복전골 냄비 24cm" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">유진 토스코 복전골 냄비 24cm</p>
+          <p class="desc">2인 마라탕 한 번에 · 인덕션 겸용 · 9,700원</p>
+          <p class="price-row"><span class="price">9,700원</span></p>
+        </div>
+      </a>
+    </div>
+    </div>
+    <div class="menu-group" id="menu-jokbal">
+      <div class="menu-group-head">
+        <h3><span class="mnum">②</span> 족발·보쌈 재료</h3>
+        <p>첫 장보기 39,200원 · 2인분 1회 원가 약 10,000원 · 배달 대비 23,000~31,000원 차이</p>
+      </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jr4GqO6YNw" target="_blank" rel="noopener noreferrer" data-name="곰곰 한돈 앞다리살 수육용 1kg 수육·보쌈용 1kg · 4인분 넉넉 · 2인분 원가 약 8,000원" aria-label="곰곰 한돈 앞다리살 수육용 1kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p055.webp" alt="곰곰 한돈 앞다리살 수육용 1kg" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 한돈 앞다리살 수육용 1kg</p>
+          <p class="desc">수육·보쌈용 1kg · 4인분 넉넉 · 2인분 원가 약 8,000원</p>
+          <p class="price-row"><span class="price">15,960원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4HnfdlXE" target="_blank" rel="noopener noreferrer" data-name="곰곰 국내산 보쌈 김치 400g 보쌈 전용 김치 400g · 2인분 반 접시면 충분" aria-label="곰곰 국내산 보쌈 김치 400g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p056.webp" alt="곰곰 국내산 보쌈 김치 400g" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 국내산 보쌈 김치 400g</p>
+          <p class="desc">보쌈 전용 김치 400g · 2인분 반 접시면 충분</p>
+          <p class="price-row"><span class="price">7,020원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4Inv0PCe" target="_blank" rel="noopener noreferrer" data-name="반찬단지 무말랭이 무침 1kg 보쌈 옆 반찬 한 접시 · 15% 할인, 가격 변동" aria-label="반찬단지 무말랭이 무침 1kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p057.webp" alt="반찬단지 무말랭이 무침 1kg" loading="lazy" width="600" height="600">
+          <span class="badge">15%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">반찬단지 무말랭이 무침 1kg</p>
+          <p class="desc">보쌈 옆 반찬 한 접시 · 15% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">5,290원</span> <s>6,250원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4JO74bIq" target="_blank" rel="noopener noreferrer" data-name="반찬단지 해양심층수 새우젓 1kg 수육엔 새우젓 · 1kg 넉넉 · 2인분 원가 약 700원" aria-label="반찬단지 해양심층수 새우젓 1kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p058.webp" alt="반찬단지 해양심층수 새우젓 1kg" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">반찬단지 해양심층수 새우젓 1kg</p>
+          <p class="desc">수육엔 새우젓 · 1kg 넉넉 · 2인분 원가 약 700원</p>
+          <p class="price-row"><span class="price">6,990원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4KJJAolE" target="_blank" rel="noopener noreferrer" data-name="해찬들 고기전용 쌈장 450g 보쌈부터 삼겹살까지 공용 · 51% 할인, 가격 변동" aria-label="해찬들 고기전용 쌈장 450g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p059.webp" alt="해찬들 고기전용 쌈장 450g" loading="lazy" width="600" height="600">
+          <span class="badge">51%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">해찬들 고기전용 쌈장 450g</p>
+          <p class="desc">보쌈부터 삼겹살까지 공용 · 51% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">3,940원</span> <s>8,100원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4LRFynKe" target="_blank" rel="noopener noreferrer" data-name="단미 멀티쿠커 3L 수육 1kg 삶기 좋은 3L · 48% 할인, 가격 변동" aria-label="단미 멀티쿠커 3L — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p060.webp" alt="단미 멀티쿠커 3L" loading="lazy" width="600" height="600">
+          <span class="badge">48%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">단미 멀티쿠커 3L</p>
+          <p class="desc">수육 1kg 삶기 좋은 3L · 48% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">32,400원</span> <s>62,600원</s></p>
+        </div>
+      </a>
+    </div>
+    </div>
+    <div class="menu-group" id="menu-chicken">
+      <div class="menu-group-head">
+        <h3><span class="mnum">③</span> 치킨 재료</h3>
+        <p>첫 장보기 33,640원 · 2인분 1회 원가 약 6,300원 · 배달 대비 17,000~24,000원 차이</p>
+      </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jr4M6ZPkFU" target="_blank" rel="noopener noreferrer" data-name="맘스터치 시그니처 순살치킨 1kg 2개 에어프라이어 12분 · 2kg 4회분 · 2인분 원가 약 4,800원" aria-label="맘스터치 시그니처 순살치킨 1kg 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p061.webp" alt="맘스터치 시그니처 순살치킨 1kg 2개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">맘스터치 시그니처 순살치킨 1kg 2개</p>
+          <p class="desc">에어프라이어 12분 · 2kg 4회분 · 2인분 원가 약 4,800원</p>
+          <p class="price-row"><span class="price">19,130원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4N34AdbM" target="_blank" rel="noopener noreferrer" data-name="오뚜기 양념치킨 소스 490g 양념치킨 소스 490g · 7% 할인, 가격 변동" aria-label="오뚜기 양념치킨 소스 490g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p062.webp" alt="오뚜기 양념치킨 소스 490g" loading="lazy" width="600" height="600">
+          <span class="badge">8%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">오뚜기 양념치킨 소스 490g</p>
+          <p class="desc">양념치킨 소스 490g · 7% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">3,210원</span> <s>3,480원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4OXXxooS" target="_blank" rel="noopener noreferrer" data-name="곰곰 치즈 시즈닝 210g 뿌려먹는 치즈 시즈닝 · 35% 할인, 가격 변동" aria-label="곰곰 치즈 시즈닝 210g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p063.webp" alt="곰곰 치즈 시즈닝 210g" loading="lazy" width="600" height="600">
+          <span class="badge">36%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 치즈 시즈닝 210g</p>
+          <p class="desc">뿌려먹는 치즈 시즈닝 · 35% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">7,700원</span> <s>11,950원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4P1bUngy" target="_blank" rel="noopener noreferrer" data-name="일품식탁 치킨무 200g 4개 치킨엔 무 · 4개입 · 2인분 원가 900원" aria-label="일품식탁 치킨무 200g 4개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p064.webp" alt="일품식탁 치킨무 200g 4개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">일품식탁 치킨무 200g 4개</p>
+          <p class="desc">치킨엔 무 · 4개입 · 2인분 원가 900원</p>
+          <p class="price-row"><span class="price">3,600원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4RaFnInk" target="_blank" rel="noopener noreferrer" data-name="홈플래닛 에어프라이어 5L 5L 대용량 순살치킨 한 번에 · 68% 할인, 가격 변동" aria-label="홈플래닛 에어프라이어 5L — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p065.webp" alt="홈플래닛 에어프라이어 5L" loading="lazy" width="600" height="600">
+          <span class="badge">68%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">홈플래닛 에어프라이어 5L</p>
+          <p class="desc">5L 대용량 순살치킨 한 번에 · 68% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">39,990원</span> <s>125,820원</s></p>
+        </div>
+      </a>
+    </div>
+    </div>
+    <div class="menu-group" id="menu-samgyeopsal">
+      <div class="menu-group-head">
+        <h3><span class="mnum">④</span> 삼겹살 한상 재료</h3>
+        <p>첫 장보기 25,870원 · 2인분 1회 원가 약 6,650원 · 배달 대비 21,000~28,000원 차이</p>
+      </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jr4SqXiGc0" target="_blank" rel="noopener noreferrer" data-name="곰곰 돌돌말이 대패 삼겹살 1kg 냉동 대패 1kg · 4회분 · 2인분 원가 약 5,100원" aria-label="곰곰 돌돌말이 대패 삼겹살 1kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p066.webp" alt="곰곰 돌돌말이 대패 삼겹살 1kg" loading="lazy" width="600" height="600">
+          <span class="badge">49%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 돌돌말이 대패 삼겹살 1kg</p>
+          <p class="desc">냉동 대패 1kg · 4회분 · 2인분 원가 약 5,100원</p>
+          <p class="price-row"><span class="price">10,100원</span> <s>19,900원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4TrKR9Pw" target="_blank" rel="noopener noreferrer" data-name="청정원 고깃집 파절이 소스 310g 무 한 줌에 버무리면 끝 · 310g" aria-label="청정원 고깃집 파절이 소스 310g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p067.webp" alt="청정원 고깃집 파절이 소스 310g" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">청정원 고깃집 파절이 소스 310g</p>
+          <p class="desc">무 한 줌에 버무리면 끝 · 310g</p>
+          <p class="price-row"><span class="price">3,480원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4UpTXK8a" target="_blank" rel="noopener noreferrer" data-name="곰곰 묵은지 900g 구이용 묵은지 · 36% 할인, 가격 변동" aria-label="곰곰 묵은지 900g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p068.webp" alt="곰곰 묵은지 900g" loading="lazy" width="600" height="600">
+          <span class="badge">37%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 묵은지 900g</p>
+          <p class="desc">구이용 묵은지 · 36% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">7,590원</span> <s>11,990원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4Vp3Rgia" target="_blank" rel="noopener noreferrer" data-name="곰곰 쌈무 1kg 삼겹살엔 쌈무 · 2인분 원가 940원" aria-label="곰곰 쌈무 1kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p069.webp" alt="곰곰 쌈무 1kg" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 쌈무 1kg</p>
+          <p class="desc">삼겹살엔 쌈무 · 2인분 원가 940원</p>
+          <p class="price-row"><span class="price">4,700원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4WqkvUfA" target="_blank" rel="noopener noreferrer" data-name="홈플래닛 와이드 전기그릴 48cm 48cm 와이드 · 실내는 환기 필수 · 60% 할인" aria-label="홈플래닛 와이드 전기그릴 48cm — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p070.webp" alt="홈플래닛 와이드 전기그릴 48cm" loading="lazy" width="600" height="600">
+          <span class="badge">60%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">홈플래닛 와이드 전기그릴 48cm</p>
+          <p class="desc">48cm 와이드 · 실내는 환기 필수 · 60% 할인</p>
+          <p class="price-row"><span class="price">25,810원</span> <s>65,000원</s></p>
+        </div>
+      </a>
+    </div>
+    </div>
+    <div class="menu-group" id="menu-donkkaseu">
+      <div class="menu-group-head">
+        <h3><span class="mnum">⑤</span> 돈까스 재료</h3>
+        <p>첫 장보기 22,500원 · 2인분 1회 원가 약 6,200원 · 배달 대비 14,800~21,800원 차이</p>
+      </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jsKJJRldMi" target="_blank" rel="noopener noreferrer" data-name="샐러드용 양배추 채 300g 1회 150g 약 845원 · 2회분 · 채 썰어 바로 사용" aria-label="샐러드용 양배추 채 300g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p071.webp" alt="샐러드용 양배추 채 300g" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">샐러드용 양배추 채 300g</p>
+          <p class="desc">1회 150g 약 845원 · 2회분 · 채 썰어 바로 사용</p>
+          <p class="price-row"><span class="price">1,690원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKHd0mO8y" target="_blank" rel="noopener noreferrer" data-name="오뚜기 돈까스 소스 470g 3개 1회 60g 약 310원 · 3개면 23회분 · 가격 변동" aria-label="오뚜기 돈까스 소스 470g 3개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p072.webp" alt="오뚜기 돈까스 소스 470g 3개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">오뚜기 돈까스 소스 470g 3개</p>
+          <p class="desc">1회 60g 약 310원 · 3개면 23회분 · 가격 변동</p>
+          <p class="price-row"><span class="price">7,240원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKIxsJx5U" target="_blank" rel="noopener noreferrer" data-name="해표 콩기름 식용유 1.5L 1회 500ml 약 1,890원 · 튀김 2회분 · 가격 변동" aria-label="해표 콩기름 식용유 1.5L — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p073.webp" alt="해표 콩기름 식용유 1.5L" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">해표 콩기름 식용유 1.5L</p>
+          <p class="desc">1회 500ml 약 1,890원 · 튀김 2회분 · 가격 변동</p>
+          <p class="price-row"><span class="price">5,670원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4RaFnInk" target="_blank" rel="noopener noreferrer" data-name="홈플래닛 에어프라이어 5L KZ-5001 블랙 기름 없이 180도 12분 · 5L 대용량 · 68% 할인, 가격 변동" aria-label="홈플래닛 에어프라이어 5L KZ-5001 블랙 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p074.webp" alt="홈플래닛 에어프라이어 5L KZ-5001 블랙" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">홈플래닛 에어프라이어 5L KZ-5001 블랙</p>
+          <p class="desc">기름 없이 180도 12분 · 5L 대용량 · 68% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">39,990원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKFA2qqjY" target="_blank" rel="noopener noreferrer" data-name="혼담은 등심 명가 돈까스 5개입 750g (냉동) 1회 2장 약 3,160원 · 에어프라이어 180도 12분" aria-label="혼담은 등심 명가 돈까스 5개입 750g (냉동) — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p075.webp" alt="혼담은 등심 명가 돈까스 5개입 750g (냉동)" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">혼담은 등심 명가 돈까스 5개입 750g (냉동)</p>
+          <p class="desc">1회 2장 약 3,160원 · 에어프라이어 180도 12분</p>
+          <p class="price-row"><span class="price">7,900원</span></p>
+        </div>
+      </a>
+    </div>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-hot" data-cats="hot">
+    <div class="section-head">
+      <h2>⚡ 실시간 핫딜</h2>
+      <p class="lede">지금 할인 폭이 큰 것부터 — 할매가 등록해 둔 값 기준이다</p>
+      <p class="sub">가격은 수시로 바뀐다 · <b>60일 최저가</b> 표시는 폴센트에서 확인된 상품에만 붙였다 · 오늘의 핫딜은 리큐 진한겔 드럼세제(68%, 60일 최저가)</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jrMWwpAhoG" target="_blank" rel="noopener noreferrer" data-name="양과말 무압박 수면양말 4켤레 발목까지 덮어 따뜻 · 발 시린 사람 · 79% 할인, 가격 수시 변동" aria-label="양과말 무압박 수면양말 4켤레 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p015.webp" alt="양과말 무압박 수면양말 4켤레" loading="lazy" width="600" height="600">
+          <span class="badge">79%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">양과말 무압박 수면양말 4켤레</p>
+          <p class="desc">발목까지 덮어 따뜻 · 발 시린 사람 · 79% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrZS8IilG0" target="_blank" rel="noopener noreferrer" data-name="고스 플래임 탁상용 PTC 온풍기, GSH-8888FB 사무실 발밑 시린 분께 · 75% 할인 특가, 가격 수시 변동" aria-label="고스 플래임 탁상용 PTC 온풍기, GSH-8888FB — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p013.webp" alt="고스 플래임 탁상용 PTC 온풍기, GSH-8888FB" loading="lazy" width="600" height="600">
+          <span class="badge">75%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">고스 플래임 탁상용 PTC 온풍기, GSH-8888FB</p>
+          <p class="desc">사무실 발밑 시린 분께 · 75% 할인 특가, 가격 수시 변동</p>
+          <p class="price-row"><span class="price">12,300원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jnQAzceRd6" target="_blank" rel="noopener noreferrer" data-name="로이잠 논슬립 회전형 옷걸이 20개 겨울 코트 어깨뿔 방지 · 20개 한 통 · 75% 할인, 가격 수시 변동" aria-label="로이잠 논슬립 회전형 옷걸이 20개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p017.webp" alt="로이잠 논슬립 회전형 옷걸이 20개" loading="lazy" width="600" height="600">
+          <span class="badge">75%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">로이잠 논슬립 회전형 옷걸이 20개</p>
+          <p class="desc">겨울 코트 어깨뿔 방지 · 20개 한 통 · 75% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1DB6jivs" target="_blank" rel="noopener noreferrer" data-name="수납킹 다용도 정리함 12개 반투명 12개, 욕실·주방 수납 정리" aria-label="수납킹 다용도 정리함 12개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p027.webp" alt="수납킹 다용도 정리함 12개" loading="lazy" width="600" height="600">
+          <span class="badge">74%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">수납킹 다용도 정리함 12개</p>
+          <p class="desc">반투명 12개, 욕실·주방 수납 정리</p>
+          <p class="price-row"><span class="price">6,800원</span> <s>25,800원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrZWRRscOi" target="_blank" rel="noopener noreferrer" data-name="온더프 겨울 기모 방한 바라클라바 2개, 블랙 새벽 라이딩·출퇴근길 목 시린 분께 · 2개 74% 할인" aria-label="온더프 겨울 기모 방한 바라클라바 2개, 블랙 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p012.webp" alt="온더프 겨울 기모 방한 바라클라바 2개, 블랙" loading="lazy" width="600" height="600">
+          <span class="badge">74%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">온더프 겨울 기모 방한 바라클라바 2개, 블랙</p>
+          <p class="desc">새벽 라이딩·출퇴근길 목 시린 분께 · 2개 74% 할인</p>
+          <p class="price-row"><span class="price">9,800원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsPyr1CnTw" target="_blank" rel="noopener noreferrer" data-name="리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개 드럼용 2.1L 네 통 · 빨래 많은 집 · 60일 최저가, 가격 수시 변동" aria-label="리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p006.webp" alt="리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개" loading="lazy" width="600" height="600">
+          <span class="badge">68%</span><span class="low">60일 최저가</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개</p>
+          <p class="desc">드럼용 2.1L 네 통 · 빨래 많은 집 · 60일 최저가, 가격 수시 변동</p>
+          <p class="price-row"><span class="price">11,520원</span> <s>35,600원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4RaFnInk" target="_blank" rel="noopener noreferrer" data-name="홈플래닛 에어프라이어 5L 5L 대용량 순살치킨 한 번에 · 68% 할인, 가격 변동" aria-label="홈플래닛 에어프라이어 5L — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p065.webp" alt="홈플래닛 에어프라이어 5L" loading="lazy" width="600" height="600">
+          <span class="badge">68%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">홈플래닛 에어프라이어 5L</p>
+          <p class="desc">5L 대용량 순살치킨 한 번에 · 68% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">39,990원</span> <s>125,820원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jmbRFU3gn6" target="_blank" rel="noopener noreferrer" data-name="퍼실 딥클린 라벤더젤 리필 1.8L 2개 드럼용 1.8L 두 통 · 빨래 많은 집 · 최대 66% 할인, 가격 수시 변동" aria-label="퍼실 딥클린 라벤더젤 리필 1.8L 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p030.webp" alt="퍼실 딥클린 라벤더젤 리필 1.8L 2개" loading="lazy" width="600" height="600">
+          <span class="badge">66%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">퍼실 딥클린 라벤더젤 리필 1.8L 2개</p>
+          <p class="desc">드럼용 1.8L 두 통 · 빨래 많은 집 · 최대 66% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1EvfjIey" target="_blank" rel="noopener noreferrer" data-name="코멧 키친 고무장갑 5세트 그레이 중(M) 5켤레, 설거지·청소용" aria-label="코멧 키친 고무장갑 5세트 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p028.webp" alt="코멧 키친 고무장갑 5세트" loading="lazy" width="600" height="600">
+          <span class="badge">60%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 키친 고무장갑 5세트</p>
+          <p class="desc">그레이 중(M) 5켤레, 설거지·청소용</p>
+          <p class="price-row"><span class="price">7,990원</span> <s>20,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr4WqkvUfA" target="_blank" rel="noopener noreferrer" data-name="홈플래닛 와이드 전기그릴 48cm 48cm 와이드 · 실내는 환기 필수 · 60% 할인" aria-label="홈플래닛 와이드 전기그릴 48cm — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p070.webp" alt="홈플래닛 와이드 전기그릴 48cm" loading="lazy" width="600" height="600">
+          <span class="badge">60%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">홈플래닛 와이드 전기그릴 48cm</p>
+          <p class="desc">48cm 와이드 · 실내는 환기 필수 · 60% 할인</p>
+          <p class="price-row"><span class="price">25,810원</span> <s>65,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jraogz4JKS" target="_blank" rel="noopener noreferrer" data-name="코멧 키친 스테인레스 찜기 22.5cm 접이식 스텐 · 만두 쪄 먹는 자취생 · 60% 할인, 가격 수시 변동" aria-label="코멧 키친 스테인레스 찜기 22.5cm — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p005.webp" alt="코멧 키친 스테인레스 찜기 22.5cm" loading="lazy" width="600" height="600">
+          <span class="badge">60%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 키친 스테인레스 찜기 22.5cm</p>
+          <p class="desc">접이식 스텐 · 만두 쪄 먹는 자취생 · 60% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jmFROvjaWy" target="_blank" rel="noopener noreferrer" data-name="아이깨끗해 항균 폼 핸드솝 490ml 3개 거품형 세 통 · 매장 화장실 손님용 · 최대 60% 할인, 가격 수시 변동" aria-label="아이깨끗해 항균 폼 핸드솝 490ml 3개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p023.webp" alt="아이깨끗해 항균 폼 핸드솝 490ml 3개" loading="lazy" width="600" height="600">
+          <span class="badge">60%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">아이깨끗해 항균 폼 핸드솝 490ml 3개</p>
+          <p class="desc">거품형 세 통 · 매장 화장실 손님용 · 최대 60% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-owner" data-cats="owner">
+    <div class="section-head">
+      <h2>🏢 사장님 필수 구매템</h2>
+      <p class="sub">물티슈·휴지·세제·장갑·택배 포장 — 매달 다시 사는 소모품</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jr1pEUuQ8q" target="_blank" rel="noopener noreferrer" data-name="코멧 업소용 물티슈 1000개 개별포장 1000개입, 매장 테이블용" aria-label="코멧 업소용 물티슈 1000개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p019.webp" alt="코멧 업소용 물티슈 1000개" loading="lazy" width="600" height="600">
+          <span class="badge">24%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 업소용 물티슈 1000개</p>
+          <p class="desc">개별포장 1000개입, 매장 테이블용</p>
+          <p class="price-row"><span class="price">21,190원</span> <s>27,990원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1sApLaVw" target="_blank" rel="noopener noreferrer" data-name="모나미 네임펜 Fine 흑색 12개 라벨·포장 표기용 흑색 네임펜 12자루" aria-label="모나미 네임펜 Fine 흑색 12개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p020.webp" alt="모나미 네임펜 Fine 흑색 12개" loading="lazy" width="600" height="600">
+          <span class="badge">40%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">모나미 네임펜 Fine 흑색 12개</p>
+          <p class="desc">라벨·포장 표기용 흑색 네임펜 12자루</p>
+          <p class="price-row"><span class="price">7,190원</span> <s>12,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1tsgxGW5" target="_blank" rel="noopener noreferrer" data-name="코멧 투명 박스테이프 6P + 커터기 50m 6롤, 택배 포장용 박스테이프" aria-label="코멧 투명 박스테이프 6P + 커터기 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p021.webp" alt="코멧 투명 박스테이프 6P + 커터기" loading="lazy" width="600" height="600">
+          <span class="badge">37%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 투명 박스테이프 6P + 커터기</p>
+          <p class="desc">50m 6롤, 택배 포장용 박스테이프</p>
+          <p class="price-row"><span class="price">6,190원</span> <s>9,900원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1unnTdJY" target="_blank" rel="noopener noreferrer" data-name="올커버 에어캡 안전봉투 100개 뽁뽁이 안전봉투 100매, 택배 포장용" aria-label="올커버 에어캡 안전봉투 100개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p022.webp" alt="올커버 에어캡 안전봉투 100개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">올커버 에어캡 안전봉투 100개</p>
+          <p class="desc">뽁뽁이 안전봉투 100매, 택배 포장용</p>
+          <p class="price-row"><span class="price">11,800원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jmFROvjaWy" target="_blank" rel="noopener noreferrer" data-name="아이깨끗해 항균 폼 핸드솝 490ml 3개 거품형 세 통 · 매장 화장실 손님용 · 최대 60% 할인, 가격 수시 변동" aria-label="아이깨끗해 항균 폼 핸드솝 490ml 3개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p023.webp" alt="아이깨끗해 항균 폼 핸드솝 490ml 3개" loading="lazy" width="600" height="600">
+          <span class="badge">60%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">아이깨끗해 항균 폼 핸드솝 490ml 3개</p>
+          <p class="desc">거품형 세 통 · 매장 화장실 손님용 · 최대 60% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jloBKaKNEa" target="_blank" rel="noopener noreferrer" data-name="코멧 순백 3겹 화장지 60롤 3겹 60롤 대용량 · 매장·화장실 손님용 · 47% 할인, 가격 수시 변동" aria-label="코멧 순백 3겹 화장지 60롤 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p024.webp" alt="코멧 순백 3겹 화장지 60롤" loading="lazy" width="600" height="600">
+          <span class="badge">47%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 순백 3겹 화장지 60롤</p>
+          <p class="desc">3겹 60롤 대용량 · 매장·화장실 손님용 · 47% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jp7VhaGRuC" target="_blank" rel="noopener noreferrer" data-name="EZn 이지엔 슬라이더 지퍼백 특대 45매 특대 45매 슬라이더 · 반찬·대파 보관 · 44% 할인, 가격 수시 변동" aria-label="EZn 이지엔 슬라이더 지퍼백 특대 45매 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p025.webp" alt="EZn 이지엔 슬라이더 지퍼백 특대 45매" loading="lazy" width="600" height="600">
+          <span class="badge">44%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">EZn 이지엔 슬라이더 지퍼백 특대 45매</p>
+          <p class="desc">특대 45매 슬라이더 · 반찬·대파 보관 · 44% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-cafe" data-cats="cafe">
+    <div class="section-head">
+      <h2>☕ 카페 사장님 추천템</h2>
+      <p class="sub">테이크아웃 컵·빨대·식자재·시럽 베이스 — 매장에서 실제 쓰는 대용량</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jr1vk2Dh1w" target="_blank" rel="noopener noreferrer" data-name="더컵 16온스 테이크아웃 종이컵 500개 480ml 16온스 무인쇄 종이컵 500개, 테이크아웃 기본" aria-label="더컵 16온스 테이크아웃 종이컵 500개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p033.webp" alt="더컵 16온스 테이크아웃 종이컵 500개" loading="lazy" width="600" height="600">
+          <span class="badge">15%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">더컵 16온스 테이크아웃 종이컵 500개</p>
+          <p class="desc">480ml 16온스 무인쇄 종이컵 500개, 테이크아웃 기본</p>
+          <p class="price-row"><span class="price">22,990원</span> <s>27,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1wamETJc" target="_blank" rel="noopener noreferrer" data-name="코멧 개별포장 빨대 500개 낱개 포장이라 위생적인 블랙 빨대 500개" aria-label="코멧 개별포장 빨대 500개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p034.webp" alt="코멧 개별포장 빨대 500개" loading="lazy" width="600" height="600">
+          <span class="badge">22%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 개별포장 빨대 500개</p>
+          <p class="desc">낱개 포장이라 위생적인 블랙 빨대 500개</p>
+          <p class="price-row"><span class="price">6,990원</span> <s>9,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1gKFlIwm" target="_blank" rel="noopener noreferrer" data-name="이안 냉동 바나나 1kg 2개 껍질 벗기지 않고 바로 갈아 쓰는 스무디용 냉동 바나나 2kg" aria-label="이안 냉동 바나나 1kg 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p035.webp" alt="이안 냉동 바나나 1kg 2개" loading="lazy" width="600" height="600">
+          <span class="badge">15%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">이안 냉동 바나나 1kg 2개</p>
+          <p class="desc">껍질 벗기지 않고 바로 갈아 쓰는 스무디용 냉동 바나나 2kg</p>
+          <p class="price-row"><span class="price">10,320원</span> <s>12,150원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1irr1RVQ" target="_blank" rel="noopener noreferrer" data-name="곰곰 주스용 토마토 5kg 주스용 완숙 토마토 5kg, 매장 생과일주스 원료" aria-label="곰곰 주스용 토마토 5kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p036.webp" alt="곰곰 주스용 토마토 5kg" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 주스용 토마토 5kg</p>
+          <p class="desc">주스용 완숙 토마토 5kg, 매장 생과일주스 원료</p>
+          <p class="price-row"><span class="price">14,800원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1jSppaMu" target="_blank" rel="noopener noreferrer" data-name="넛츠팜 망고 리플잼 1kg 망고 과육 리플잼 1kg, 망고라떼·에이드 베이스" aria-label="넛츠팜 망고 리플잼 1kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p037.webp" alt="넛츠팜 망고 리플잼 1kg" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">넛츠팜 망고 리플잼 1kg</p>
+          <p class="desc">망고 과육 리플잼 1kg, 망고라떼·에이드 베이스</p>
+          <p class="price-row"><span class="price">8,190원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1lc5HPW0" target="_blank" rel="noopener noreferrer" data-name="오트리 복숭아 청크잼 1kg 과육 큼직한 복숭아 청크잼 1kg, 에이드·요거트용" aria-label="오트리 복숭아 청크잼 1kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p038.webp" alt="오트리 복숭아 청크잼 1kg" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">오트리 복숭아 청크잼 1kg</p>
+          <p class="desc">과육 큼직한 복숭아 청크잼 1kg, 에이드·요거트용</p>
+          <p class="price-row"><span class="price">8,850원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1fnCDPIO" target="_blank" rel="noopener noreferrer" data-name="브릭스 캔시머캔 500ml 알루미늄 공캔 100개 카페 캔음료 실링용 500ml 100개, 뚜껑 포함" aria-label="브릭스 캔시머캔 500ml 알루미늄 공캔 100개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p039.webp" alt="브릭스 캔시머캔 500ml 알루미늄 공캔 100개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">브릭스 캔시머캔 500ml 알루미늄 공캔 100개</p>
+          <p class="desc">카페 캔음료 실링용 500ml 100개, 뚜껑 포함</p>
+          <p class="price-row"><span class="price">36,500원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrZ3pmzUuy" target="_blank" rel="noopener noreferrer" data-name="꽃샘 꿀 유자차 S 2kg · 과육 넉넉 카페·집에서 겨울 유자차 한 잔, 2kg 대용량" aria-label="꽃샘 꿀 유자차 S 2kg · 과육 넉넉 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p040.webp" alt="꽃샘 꿀 유자차 S 2kg · 과육 넉넉" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">꽃샘 꿀 유자차 S 2kg · 과육 넉넉</p>
+          <p class="desc">카페·집에서 겨울 유자차 한 잔, 2kg 대용량</p>
+          <p class="price-row"><span class="price">10,600원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrZ1l7J3vw" target="_blank" rel="noopener noreferrer" data-name="라인바싸 플레인 탄산수 500ml 40개 카페·집에서 하이볼이나 식사 때 부담 없이 40개" aria-label="라인바싸 플레인 탄산수 500ml 40개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p041.webp" alt="라인바싸 플레인 탄산수 500ml 40개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">라인바싸 플레인 탄산수 500ml 40개</p>
+          <p class="desc">카페·집에서 하이볼이나 식사 때 부담 없이 40개</p>
+          <p class="price-row"><span class="price">15,480원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrZ7otw2aO" target="_blank" rel="noopener noreferrer" data-name="테이팩스 니트릴장갑 100p 4개 주방·매장 위생장갑 400매 대용량 · 32% 할인, 가격 변동" aria-label="테이팩스 니트릴장갑 100p 4개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p042.webp" alt="테이팩스 니트릴장갑 100p 4개" loading="lazy" width="600" height="600">
+          <span class="badge">32%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">테이팩스 니트릴장갑 100p 4개</p>
+          <p class="desc">주방·매장 위생장갑 400매 대용량 · 32% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">34,600원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrZ5hVcV76" target="_blank" rel="noopener noreferrer" data-name="PET 공페트캔 500ml+뚜껑 100개 카페 테이크아웃용 500ml 100개 · 19% 할인, 가격 변동" aria-label="PET 공페트캔 500ml+뚜껑 100개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p043.webp" alt="PET 공페트캔 500ml+뚜껑 100개" loading="lazy" width="600" height="600">
+          <span class="badge">19%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">PET 공페트캔 500ml+뚜껑 100개</p>
+          <p class="desc">카페 테이크아웃용 500ml 100개 · 19% 할인, 가격 변동</p>
+          <p class="price-row"><span class="price">26,630원</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-food" data-cats="food">
+    <div class="section-head">
+      <h2>🍽️ 음식점 사장님 추천템</h2>
+      <p class="sub">위생백·행주·앞치마·비닐장갑 — 주방과 홀에 늘 필요한 것</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jr2YcjJy9I" target="_blank" rel="noopener noreferrer" data-name="코멧 위생백 1000개 소(S) 1000개입, 남음·포장용 위생백" aria-label="코멧 위생백 1000개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p044.webp" alt="코멧 위생백 1000개" loading="lazy" width="600" height="600">
+          <span class="badge">17%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 위생백 1000개</p>
+          <p class="desc">소(S) 1000개입, 남음·포장용 위생백</p>
+          <p class="price-row"><span class="price">10,990원</span> <s>13,300원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1Ad6yeke" target="_blank" rel="noopener noreferrer" data-name="코멧 홈 순면 행주 10개 순면 행주 10장, 매장 닦기·청소용" aria-label="코멧 홈 순면 행주 10개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p045.webp" alt="코멧 홈 순면 행주 10개" loading="lazy" width="600" height="600">
+          <span class="badge">43%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 홈 순면 행주 10개</p>
+          <p class="desc">순면 행주 10장, 매장 닦기·청소용</p>
+          <p class="price-row"><span class="price">5,380원</span> <s>9,500원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1y0DN1kO" target="_blank" rel="noopener noreferrer" data-name="웰프런 메쉬 방수 앞치마 H형 메쉬 소재 방수 앞치마, 주방·홀용" aria-label="웰프런 메쉬 방수 앞치마 H형 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p046.webp" alt="웰프런 메쉬 방수 앞치마 H형" loading="lazy" width="600" height="600">
+          <span class="badge">48%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">웰프런 메쉬 방수 앞치마 H형</p>
+          <p class="desc">메쉬 소재 방수 앞치마, 주방·홀용</p>
+          <p class="price-row"><span class="price">10,330원</span> <s>19,780원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1xPBT1WK" target="_blank" rel="noopener noreferrer" data-name="레스이즈모어 위생 비닐장갑 1000개 1000개입 대용량 위생장갑, 조리·서빙용" aria-label="레스이즈모어 위생 비닐장갑 1000개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p047.webp" alt="레스이즈모어 위생 비닐장갑 1000개" loading="lazy" width="600" height="600">
+          <span class="badge">50%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">레스이즈모어 위생 비닐장갑 1000개</p>
+          <p class="desc">1000개입 대용량 위생장갑, 조리·서빙용</p>
+          <p class="price-row"><span class="price">10,890원</span> <s>21,800원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jos6SrA3qe" target="_blank" rel="noopener noreferrer" data-name="대천김 재래김 22g 10봉 밥상에 김 한 장 · 22g 열 봉 낱개 포장 · 52% 할인, 가격 수시 변동" aria-label="대천김 재래김 22g 10봉 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p048.webp" alt="대천김 재래김 22g 10봉" loading="lazy" width="600" height="600">
+          <span class="badge">52%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">대천김 재래김 22g 10봉</p>
+          <p class="desc">밥상에 김 한 장 · 22g 열 봉 낱개 포장 · 52% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-kitchen" data-cats="kitchen">
+    <div class="section-head">
+      <h2>🍳 주방 추천템</h2>
+      <p class="sub">키친타올·찜기·보관용기 — 살림 기본템</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jrZYJ3EVaK" target="_blank" rel="noopener noreferrer" data-name="글래드 프레스앤씰 매직랩 43.4m 점보형 43.4m, 밀봉·포장에 편한 랩" aria-label="글래드 프레스앤씰 매직랩 43.4m — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p001.webp" alt="글래드 프레스앤씰 매직랩 43.4m" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">글래드 프레스앤씰 매직랩 43.4m</p>
+          <p class="desc">점보형 43.4m, 밀봉·포장에 편한 랩</p>
+          <p class="price-row"><span class="price">9,400원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1ByaJepM" target="_blank" rel="noopener noreferrer" data-name="생활미소 밀폐용기 500ml 10개 반찬·재료 보관용 500ml 10개 세트" aria-label="생활미소 밀폐용기 500ml 10개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p002.webp" alt="생활미소 밀폐용기 500ml 10개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">생활미소 밀폐용기 500ml 10개</p>
+          <p class="desc">반찬·재료 보관용 500ml 10개 세트</p>
+          <p class="price-row"><span class="price">5,790원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1I1vEgLY" target="_blank" rel="noopener noreferrer" data-name="코멕스 업소용 도마 5호 450x350 위생적인 대형 도마, 업소 주방 필수" aria-label="코멕스 업소용 도마 5호 450x350 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p003.webp" alt="코멕스 업소용 도마 5호 450x350" loading="lazy" width="600" height="600">
+          <span class="badge">25%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멕스 업소용 도마 5호 450x350</p>
+          <p class="desc">위생적인 대형 도마, 업소 주방 필수</p>
+          <p class="price-row"><span class="price">11,600원</span> <s>15,400원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jpS3akUNI4" target="_blank" rel="noopener noreferrer" data-name="코멧 천연펄프 키친타올 250매 12롤 2겹 250매 열두 롤 · 기름때 잦은 주방 · 40% 할인, 가격 수시 변동" aria-label="코멧 천연펄프 키친타올 250매 12롤 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p004.webp" alt="코멧 천연펄프 키친타올 250매 12롤" loading="lazy" width="600" height="600">
+          <span class="badge">40%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 천연펄프 키친타올 250매 12롤</p>
+          <p class="desc">2겹 250매 열두 롤 · 기름때 잦은 주방 · 40% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jraogz4JKS" target="_blank" rel="noopener noreferrer" data-name="코멧 키친 스테인레스 찜기 22.5cm 접이식 스텐 · 만두 쪄 먹는 자취생 · 60% 할인, 가격 수시 변동" aria-label="코멧 키친 스테인레스 찜기 22.5cm — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p005.webp" alt="코멧 키친 스테인레스 찜기 22.5cm" loading="lazy" width="600" height="600">
+          <span class="badge">60%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 키친 스테인레스 찜기 22.5cm</p>
+          <p class="desc">접이식 스텐 · 만두 쪄 먹는 자취생 · 60% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-clean" data-cats="clean">
+    <div class="section-head">
+      <h2>🧼 청소·세탁 추천템</h2>
+      <p class="sub">세제·락스·욕실클리너 — 빨래와 청소는 매주 돌아온다</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jsPyr1CnTw" target="_blank" rel="noopener noreferrer" data-name="리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개 드럼용 2.1L 네 통 · 빨래 많은 집 · 60일 최저가, 가격 수시 변동" aria-label="리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p006.webp" alt="리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개" loading="lazy" width="600" height="600">
+          <span class="badge">68%</span><span class="low">60일 최저가</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개</p>
+          <p class="desc">드럼용 2.1L 네 통 · 빨래 많은 집 · 60일 최저가, 가격 수시 변동</p>
+          <p class="price-row"><span class="price">11,520원</span> <s>35,600원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr3JIraN3c" target="_blank" rel="noopener noreferrer" data-name="탐사 세탁조 크리너 4개 150g 4개, 세탁조 곰팡이·때 제거" aria-label="탐사 세탁조 크리너 4개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p007.webp" alt="탐사 세탁조 크리너 4개" loading="lazy" width="600" height="600">
+          <span class="badge">42%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">탐사 세탁조 크리너 4개</p>
+          <p class="desc">150g 4개, 세탁조 곰팡이·때 제거</p>
+          <p class="price-row"><span class="price">5,490원</span> <s>9,500원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1CzpAr6W" target="_blank" rel="noopener noreferrer" data-name="정전기 청소포 100매 일회용 밀대 패드 100매, 먼지·털 청소" aria-label="정전기 청소포 100매 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p008.webp" alt="정전기 청소포 100매" loading="lazy" width="600" height="600">
+          <span class="badge">6%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">정전기 청소포 100매</p>
+          <p class="desc">일회용 밀대 패드 100매, 먼지·털 청소</p>
+          <p class="price-row"><span class="price">6,950원</span> <s>7,400원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1FsvUkyO" target="_blank" rel="noopener noreferrer" data-name="탐사 락스 2L 6개 2L 6개, 매장·화장실 소독과 청소용" aria-label="탐사 락스 2L 6개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p009.webp" alt="탐사 락스 2L 6개" loading="lazy" width="600" height="600">
+          <span class="badge">28%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">탐사 락스 2L 6개</p>
+          <p class="desc">2L 6개, 매장·화장실 소독과 청소용</p>
+          <p class="price-row"><span class="price">9,990원</span> <s>13,900원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr3KZOTEnQ" target="_blank" rel="noopener noreferrer" data-name="코멧 아크릴 스펀지 수세미 20개 아크릴 수세미 20개입, 매일 쓰는 소모품" aria-label="코멧 아크릴 스펀지 수세미 20개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p010.webp" alt="코멧 아크릴 스펀지 수세미 20개" loading="lazy" width="600" height="600">
+          <span class="badge">38%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 아크릴 스펀지 수세미 20개</p>
+          <p class="desc">아크릴 수세미 20개입, 매일 쓰는 소모품</p>
+          <p class="price-row"><span class="price">5,000원</span> <s>8,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrx6V5pLrw" target="_blank" rel="noopener noreferrer" data-name="홈스타 핑크파워 욕실 찌든때 클리너 2개 물때 싹 닦이는 분사형 · 욕실 청소 잦은 집 · 42% 할인, 가격 수시 변동" aria-label="홈스타 핑크파워 욕실 찌든때 클리너 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p011.webp" alt="홈스타 핑크파워 욕실 찌든때 클리너 2개" loading="lazy" width="600" height="600">
+          <span class="badge">42%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">홈스타 핑크파워 욕실 찌든때 클리너 2개</p>
+          <p class="desc">물때 싹 닦이는 분사형 · 욕실 청소 잦은 집 · 42% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-season" data-cats="season">
+    <div class="section-head">
+      <h2>❄️ 계절·생활 가성비템</h2>
+      <p class="sub">방한용품·가습기·옷걸이·김치통 — 이번 겨울 쓸 것</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jrZWRRscOi" target="_blank" rel="noopener noreferrer" data-name="온더프 겨울 기모 방한 바라클라바 2개, 블랙 새벽 라이딩·출퇴근길 목 시린 분께 · 2개 74% 할인" aria-label="온더프 겨울 기모 방한 바라클라바 2개, 블랙 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p012.webp" alt="온더프 겨울 기모 방한 바라클라바 2개, 블랙" loading="lazy" width="600" height="600">
+          <span class="badge">74%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">온더프 겨울 기모 방한 바라클라바 2개, 블랙</p>
+          <p class="desc">새벽 라이딩·출퇴근길 목 시린 분께 · 2개 74% 할인</p>
+          <p class="price-row"><span class="price">9,800원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrZS8IilG0" target="_blank" rel="noopener noreferrer" data-name="고스 플래임 탁상용 PTC 온풍기, GSH-8888FB 사무실 발밑 시린 분께 · 75% 할인 특가, 가격 수시 변동" aria-label="고스 플래임 탁상용 PTC 온풍기, GSH-8888FB — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p013.webp" alt="고스 플래임 탁상용 PTC 온풍기, GSH-8888FB" loading="lazy" width="600" height="600">
+          <span class="badge">75%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">고스 플래임 탁상용 PTC 온풍기, GSH-8888FB</p>
+          <p class="desc">사무실 발밑 시린 분께 · 75% 할인 특가, 가격 수시 변동</p>
+          <p class="price-row"><span class="price">12,300원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrZLPK2kN2" target="_blank" rel="noopener noreferrer" data-name="홈플래닛 초미니 가습기, 블랙, HO-007 원룸 책상에 두기 딱 · 40% 할인 특가, 가격 수시 변동" aria-label="홈플래닛 초미니 가습기, 블랙, HO-007 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p014.webp" alt="홈플래닛 초미니 가습기, 블랙, HO-007" loading="lazy" width="600" height="600">
+          <span class="badge">40%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">홈플래닛 초미니 가습기, 블랙, HO-007</p>
+          <p class="desc">원룸 책상에 두기 딱 · 40% 할인 특가, 가격 수시 변동</p>
+          <p class="price-row"><span class="price">5,990원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jrMWwpAhoG" target="_blank" rel="noopener noreferrer" data-name="양과말 무압박 수면양말 4켤레 발목까지 덮어 따뜻 · 발 시린 사람 · 79% 할인, 가격 수시 변동" aria-label="양과말 무압박 수면양말 4켤레 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p015.webp" alt="양과말 무압박 수면양말 4켤레" loading="lazy" width="600" height="600">
+          <span class="badge">79%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">양과말 무압박 수면양말 4켤레</p>
+          <p class="desc">발목까지 덮어 따뜻 · 발 시린 사람 · 79% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jloEC5oP2O" target="_blank" rel="noopener noreferrer" data-name="뉴발란스 중목 양말 5팩 겨울 중목 5팩 · 양말 필요한 사람 · 57% 할인, 가격 수시 변동" aria-label="뉴발란스 중목 양말 5팩 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p016.webp" alt="뉴발란스 중목 양말 5팩" loading="lazy" width="600" height="600">
+          <span class="badge">57%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">뉴발란스 중목 양말 5팩</p>
+          <p class="desc">겨울 중목 5팩 · 양말 필요한 사람 · 57% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jnQAzceRd6" target="_blank" rel="noopener noreferrer" data-name="로이잠 논슬립 회전형 옷걸이 20개 겨울 코트 어깨뿔 방지 · 20개 한 통 · 75% 할인, 가격 수시 변동" aria-label="로이잠 논슬립 회전형 옷걸이 20개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p017.webp" alt="로이잠 논슬립 회전형 옷걸이 20개" loading="lazy" width="600" height="600">
+          <span class="badge">75%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">로이잠 논슬립 회전형 옷걸이 20개</p>
+          <p class="desc">겨울 코트 어깨뿔 방지 · 20개 한 통 · 75% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jnva7vCBLo" target="_blank" rel="noopener noreferrer" data-name="지린키트 스텐 김치통 2.8L 2개 김장철 김치 보관 · 스텐 2.8L 두 개 · 최대 41% 할인, 가격 수시 변동" aria-label="지린키트 스텐 김치통 2.8L 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p018.webp" alt="지린키트 스텐 김치통 2.8L 2개" loading="lazy" width="600" height="600">
+          <span class="badge">41%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">지린키트 스텐 김치통 2.8L 2개</p>
+          <p class="desc">김장철 김치 보관 · 스텐 2.8L 두 개 · 최대 41% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-home" data-cats="home">
+    <div class="section-head">
+      <h2>🏠 주부 살림 추천템</h2>
+      <p class="sub">주방세제·고무장갑·정리함 — 아껴도 아까운 살림살이</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jr1di4k6pg" target="_blank" rel="noopener noreferrer" data-name="곰곰 감자샐러드 1kg 2개 샌드위치·식사대용 1kg 두 팩" aria-label="곰곰 감자샐러드 1kg 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p026.webp" alt="곰곰 감자샐러드 1kg 2개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 감자샐러드 1kg 2개</p>
+          <p class="desc">샌드위치·식사대용 1kg 두 팩</p>
+          <p class="price-row"><span class="price">15,590원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1DB6jivs" target="_blank" rel="noopener noreferrer" data-name="수납킹 다용도 정리함 12개 반투명 12개, 욕실·주방 수납 정리" aria-label="수납킹 다용도 정리함 12개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p027.webp" alt="수납킹 다용도 정리함 12개" loading="lazy" width="600" height="600">
+          <span class="badge">74%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">수납킹 다용도 정리함 12개</p>
+          <p class="desc">반투명 12개, 욕실·주방 수납 정리</p>
+          <p class="price-row"><span class="price">6,800원</span> <s>25,800원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jr1EvfjIey" target="_blank" rel="noopener noreferrer" data-name="코멧 키친 고무장갑 5세트 그레이 중(M) 5켤레, 설거지·청소용" aria-label="코멧 키친 고무장갑 5세트 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p028.webp" alt="코멧 키친 고무장갑 5세트" loading="lazy" width="600" height="600">
+          <span class="badge">60%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">코멧 키친 고무장갑 5세트</p>
+          <p class="desc">그레이 중(M) 5켤레, 설거지·청소용</p>
+          <p class="price-row"><span class="price">7,990원</span> <s>20,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jloDPhVUe4" target="_blank" rel="noopener noreferrer" data-name="피죤 섬유유연제 3.1L 4개 3.1L 네 통 대용량 · 정전기 고민 집 · 51% 할인, 가격 수시 변동" aria-label="피죤 섬유유연제 3.1L 4개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p029.webp" alt="피죤 섬유유연제 3.1L 4개" loading="lazy" width="600" height="600">
+          <span class="badge">51%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">피죤 섬유유연제 3.1L 4개</p>
+          <p class="desc">3.1L 네 통 대용량 · 정전기 고민 집 · 51% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jmbRFU3gn6" target="_blank" rel="noopener noreferrer" data-name="퍼실 딥클린 라벤더젤 리필 1.8L 2개 드럼용 1.8L 두 통 · 빨래 많은 집 · 최대 66% 할인, 가격 수시 변동" aria-label="퍼실 딥클린 라벤더젤 리필 1.8L 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p030.webp" alt="퍼실 딥클린 라벤더젤 리필 1.8L 2개" loading="lazy" width="600" height="600">
+          <span class="badge">66%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">퍼실 딥클린 라벤더젤 리필 1.8L 2개</p>
+          <p class="desc">드럼용 1.8L 두 통 · 빨래 많은 집 · 최대 66% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://www.coupang.com/vp/products/4970215252?itemId=6597007104&amp;vendorItemId=73890947476&amp;lptag=AF1984505" target="_blank" rel="noopener noreferrer" data-name="바겐슈타이거 스텐 사각 트레이 세트 밧드+랙 한 벌 · 튀김 요리 하는 집 · 48% 할인, 가격 수시 변동" aria-label="바겐슈타이거 스텐 사각 트레이 세트 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p031.webp" alt="바겐슈타이거 스텐 사각 트레이 세트" loading="lazy" width="600" height="600">
+          <span class="badge">48%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">바겐슈타이거 스텐 사각 트레이 세트</p>
+          <p class="desc">밧드+랙 한 벌 · 튀김 요리 하는 집 · 48% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jn8TRGBmSG" target="_blank" rel="noopener noreferrer" data-name="트리오 베이킹소다 주방세제 1.2L 3개 레몬향 1.2L 세 통 · 설거지 많은 집 · 48% 할인, 가격 수시 변동" aria-label="트리오 베이킹소다 주방세제 1.2L 3개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p032.webp" alt="트리오 베이킹소다 주방세제 1.2L 3개" loading="lazy" width="600" height="600">
+          <span class="badge">48%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">트리오 베이킹소다 주방세제 1.2L 3개</p>
+          <p class="desc">레몬향 1.2L 세 통 · 설거지 많은 집 · 48% 할인, 가격 수시 변동</p>
+          <p class="price-row"><span class="price tbd">쿠팡에서 가격 확인</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-diet" data-cats="diet">
+    <div class="section-head">
+      <h2>🥗 다이어트·건강식</h2>
+      <p class="sub">1회 섭취 가격으로 따져 봤다 — 영양성분·단백질 중심, 감량 효과는 약속하지 않는다</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jsKpUEvfc4" target="_blank" rel="noopener noreferrer" data-name="곰곰 알뜰두부 800g 800g, 100g에 약 240원 — 한 끼 200g이면 480원" aria-label="곰곰 알뜰두부 800g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p076.webp" alt="곰곰 알뜰두부 800g" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 알뜰두부 800g</p>
+          <p class="desc">800g, 100g에 약 240원 — 한 끼 200g이면 480원</p>
+          <p class="price-row"><span class="price">1,930원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKnE4aO7w" target="_blank" rel="noopener noreferrer" data-name="곰곰 맥반석 구운란 30구 30구, 한 개에 366원 — 껍질만 까면 되는 반찬" aria-label="곰곰 맥반석 구운란 30구 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p077.webp" alt="곰곰 맥반석 구운란 30구" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 맥반석 구운란 30구</p>
+          <p class="desc">30구, 한 개에 366원 — 껍질만 까면 되는 반찬</p>
+          <p class="price-row"><span class="price">10,980원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKlZ280Em" target="_blank" rel="noopener noreferrer" data-name="오트라이프 퀵오트밀 2kg 2kg, 100g에 약 370원 — 한 끼 40g이면 150원" aria-label="오트라이프 퀵오트밀 2kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p078.webp" alt="오트라이프 퀵오트밀 2kg" loading="lazy" width="600" height="600">
+          <span class="badge">37%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">오트라이프 퀵오트밀 2kg</p>
+          <p class="desc">2kg, 100g에 약 370원 — 한 끼 40g이면 150원</p>
+          <p class="price-row"><span class="price">7,480원</span> <s>11,900원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKjLIfumW" target="_blank" rel="noopener noreferrer" data-name="곰곰 얇은 곤약면 800g 곤약면 800g, 한 끼 200g이면 약 820원" aria-label="곰곰 얇은 곤약면 800g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p079.webp" alt="곰곰 얇은 곤약면 800g" loading="lazy" width="600" height="600">
+          <span class="badge">12%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 얇은 곤약면 800g</p>
+          <p class="desc">곤약면 800g, 한 끼 200g이면 약 820원</p>
+          <p class="price-row"><span class="price">3,290원</span> <s>3,760원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKiijYNQ4" target="_blank" rel="noopener noreferrer" data-name="매일바이오 그릭요거트 무가당 400g 2개 무가당 400g 두 통, 100g에 약 870원" aria-label="매일바이오 그릭요거트 무가당 400g 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p080.webp" alt="매일바이오 그릭요거트 무가당 400g 2개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">매일바이오 그릭요거트 무가당 400g 2개</p>
+          <p class="desc">무가당 400g 두 통, 100g에 약 870원</p>
+          <p class="price-row"><span class="price">6,980원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKfJ77QFE" target="_blank" rel="noopener noreferrer" data-name="셀렉스 프로틴 오리지널 190ml 24팩 190ml 24팩, 한 팩에 약 1,080원 — 마시는 단백질" aria-label="셀렉스 프로틴 오리지널 190ml 24팩 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p081.webp" alt="셀렉스 프로틴 오리지널 190ml 24팩" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">셀렉스 프로틴 오리지널 190ml 24팩</p>
+          <p class="desc">190ml 24팩, 한 팩에 약 1,080원 — 마시는 단백질</p>
+          <p class="price-row"><span class="price">25,900원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKbbPV7hQ" target="_blank" rel="noopener noreferrer" data-name="한강식품 IQF 무항생제 닭가슴살 1kg (냉동) 냉동 1kg, 100g에 1,000원 — 한 끼 100~150g" aria-label="한강식품 IQF 무항생제 닭가슴살 1kg (냉동) — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p082.webp" alt="한강식품 IQF 무항생제 닭가슴살 1kg (냉동)" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">한강식품 IQF 무항생제 닭가슴살 1kg (냉동)</p>
+          <p class="desc">냉동 1kg, 100g에 1,000원 — 한 끼 100~150g</p>
+          <p class="price-row"><span class="price">9,990원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsJ8t5qX6a" target="_blank" rel="noopener noreferrer" data-name="산과들에 한줌견과 순수다움 30p 600g 30봉 600g, 한 봉 20g이면 약 630원 — 하루 한 봉" aria-label="산과들에 한줌견과 순수다움 30p 600g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p083.webp" alt="산과들에 한줌견과 순수다움 30p 600g" loading="lazy" width="600" height="600">
+          <span class="badge">21%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">산과들에 한줌견과 순수다움 30p 600g</p>
+          <p class="desc">30봉 600g, 한 봉 20g이면 약 630원 — 하루 한 봉</p>
+          <p class="price-row"><span class="price">18,810원</span> <s>23,900원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsJ3SgbwVU" target="_blank" rel="noopener noreferrer" data-name="곰곰 곤약 도시락 6종 세트 1.2kg 곤약 6종 1.2kg, 200g 한 팩이면 약 3,000원" aria-label="곰곰 곤약 도시락 6종 세트 1.2kg — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p084.webp" alt="곰곰 곤약 도시락 6종 세트 1.2kg" loading="lazy" width="600" height="600">
+          <span class="badge">39%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">곰곰 곤약 도시락 6종 세트 1.2kg</p>
+          <p class="desc">곤약 6종 1.2kg, 200g 한 팩이면 약 3,000원</p>
+          <p class="price-row"><span class="price">18,150원</span> <s>29,900원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsJYYizVCe" target="_blank" rel="noopener noreferrer" data-name="청정원 저당 참깨 드레싱 310g 저당 참깨 드레싱, 1회 15g이면 약 160원 — 샐러드에 두르기 좋다" aria-label="청정원 저당 참깨 드레싱 310g — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p085.webp" alt="청정원 저당 참깨 드레싱 310g" loading="lazy" width="600" height="600">
+          <span class="badge">45%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">청정원 저당 참깨 드레싱 310g</p>
+          <p class="desc">저당 참깨 드레싱, 1회 15g이면 약 160원 — 샐러드에 두르기 좋다</p>
+          <p class="price-row"><span class="price">3,180원</span> <s>5,760원</s></p>
+        </div>
+      </a>
+    </div>
+  </section>
+  <section class="cat-section" id="sec-beauty" data-cats="beauty">
+    <div class="section-head">
+      <h2>💄 뷰티·스킨케어</h2>
+      <p class="sub">매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://link.coupang.com/a/jsKtgawA68" target="_blank" rel="noopener noreferrer" data-name="일리윤 히알루론 수분크림 100ml 100ml 대용량 수분크림, 지금 45% 할인가" aria-label="일리윤 히알루론 수분크림 100ml — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p086.webp" alt="일리윤 히알루론 수분크림 100ml" loading="lazy" width="600" height="600">
+          <span class="badge">45%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">일리윤 히알루론 수분크림 100ml</p>
+          <p class="desc">100ml 대용량 수분크림, 지금 45% 할인가</p>
+          <p class="price-row"><span class="price">8,190원</span> <s>14,900원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKw9AfQLk" target="_blank" rel="noopener noreferrer" data-name="라운드랩 1025 독도 선크림 50ml SPF50+ PA++++ 50ml, 지금 44% 할인가" aria-label="라운드랩 1025 독도 선크림 50ml — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p087.webp" alt="라운드랩 1025 독도 선크림 50ml" loading="lazy" width="600" height="600">
+          <span class="badge">44%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">라운드랩 1025 독도 선크림 50ml</p>
+          <p class="desc">SPF50+ PA++++ 50ml, 지금 44% 할인가</p>
+          <p class="price-row"><span class="price">13,990원</span> <s>25,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKA3SJ5pY" target="_blank" rel="noopener noreferrer" data-name="센카 퍼펙트 휩 클렌징폼 120g 2개 120g 두 개, 한 개에 5,190원 — 매일 세안" aria-label="센카 퍼펙트 휩 클렌징폼 120g 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p088.webp" alt="센카 퍼펙트 휩 클렌징폼 120g 2개" loading="lazy" width="600" height="600">
+          <span class="badge">41%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">센카 퍼펙트 휩 클렌징폼 120g 2개</p>
+          <p class="desc">120g 두 개, 한 개에 5,190원 — 매일 세안</p>
+          <p class="price-row"><span class="price">10,380원</span> <s>17,600원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKu6RuFtA" target="_blank" rel="noopener noreferrer" data-name="셀리맥스 어성초 BHA 필링 패드 60매 2개 패드 120매, 한 매에 약 157원 — 씻고 한 장" aria-label="셀리맥스 어성초 BHA 필링 패드 60매 2개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p089.webp" alt="셀리맥스 어성초 BHA 필링 패드 60매 2개" loading="lazy" width="600" height="600">
+          <span class="badge">45%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">셀리맥스 어성초 BHA 필링 패드 60매 2개</p>
+          <p class="desc">패드 120매, 한 매에 약 157원 — 씻고 한 장</p>
+          <p class="price-row"><span class="price">18,810원</span> <s>34,000원</s></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKzLikuhU" target="_blank" rel="noopener noreferrer" data-name="바세린 립테라피 스틱 4.8g 5개 5개 세트, 한 개에 1,938원 — 가방에 하나씩" aria-label="바세린 립테라피 스틱 4.8g 5개 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p090.webp" alt="바세린 립테라피 스틱 4.8g 5개" loading="lazy" width="600" height="600">
+          <span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">바세린 립테라피 스틱 4.8g 5개</p>
+          <p class="desc">5개 세트, 한 개에 1,938원 — 가방에 하나씩</p>
+          <p class="price-row"><span class="price">9,690원</span></p>
+        </div>
+      </a>
+      <a class="card" href="https://link.coupang.com/a/jsKDbnbK8a" target="_blank" rel="noopener noreferrer" data-name="메디힐 콜라겐 뮤신 마스크팩 15매 15매, 한 매에 약 715원 — 주 2~3번 저녁 팩" aria-label="메디힐 콜라겐 뮤신 마스크팩 15매 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="assets/img/p091.webp" alt="메디힐 콜라겐 뮤신 마스크팩 15매" loading="lazy" width="600" height="600">
+          <span class="badge">52%</span><span class="store">🛍 쿠팡</span>
+        </div>
+        <div class="body">
+          <p class="name">메디힐 콜라겐 뮤신 마스크팩 15매</p>
+          <p class="desc">15매, 한 매에 약 715원 — 주 2~3번 저녁 팩</p>
+          <p class="price-row"><span class="price">10,730원</span> <s>22,500원</s></p>
+        </div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="disclosure">이 페이지의 상품 링크는 모두 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  <p class="fine">표시된 가격·할인율은 인포크링크에 등록한 시점 기준이고 쿠팡에서 수시로 바뀐다 · 확인되지 않은 최저가는 표시하지 않았다 · 품절이면 링크에서 다른 판매처를 보면 된다</p>
+  <nav class="foot-links">
+    <a href="https://link.inpock.co.kr/lhss9066" target="_blank" rel="noopener noreferrer">인포크링크 원본</a>
+    <a href="https://www.threads.com/@help_so_s" target="_blank" rel="noopener noreferrer">스레드 @help_so_s</a>
+    <a href="https://www.instagram.com/m1214455" target="_blank" rel="noopener noreferrer">인스타 m1214455</a>
+    <a href="https://api.tuk.im/invite/ZgjsOxwt" target="_blank" rel="noopener noreferrer">툭(TUK) 초대</a>
+  </nav>
+  <p class="copy">상품 91개 · 인포크링크와 같은 목록 · 마지막 정리 2026-12-14</p>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
