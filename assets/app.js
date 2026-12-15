@@ -87,7 +87,7 @@
       match: function (p) { return p.category === 'beauty'; }
     },
     owner: {
-      emoji: '🛒', title: '사장님 추천템',
+      emoji: '🛒', title: '사장님 필수템',
       desc: '사장님 필수 · 카페 사장님 · 음식점 사장님',
       subs: OWNER_SUBS
     },
@@ -117,7 +117,7 @@
     { id: 'today', label: '오늘의 핫딜' },
     { id: 'review', label: '리뷰 베스트' },
     { id: 'value', label: '가성비 추천' },
-    { id: 'owner', label: '사장님 추천템' },
+    { id: 'owner', label: '사장님 필수템' },
     { id: 'menu', label: '오늘 뭐 먹지?' },
     { id: 'diet', label: '다이어트·건강식' },
     { id: 'beauty', label: '뷰티·스킨케어' },
