@@ -104,6 +104,7 @@
   }
   function isOff(p) { return p.soldOut || p.ended; }
   function byOffLast(a, b) { return (isOff(a) ? 1 : 0) - (isOff(b) ? 1 : 0); }
+  function offLast(list) { return list.slice().sort(byOffLast); }
 
   function matchesQuery(p, q) {
     if (!q) return true;
@@ -158,7 +159,6 @@
     return '<div class="empty"><div class="em">' + emoji + '</div><b>' + esc(title) + '</b><p>' + body + '</p>' +
       (ctaLabel ? '<a class="cta" href="#' + ctaTab + '">' + esc(ctaLabel) + '</a>' : '') + '</div>';
   }
-
   function tukHTML() {
     return '<div class="tuk">' +
       '<div class="tuk-tx"><b>💸 결제 전에 툭(TUK) 한 번 거쳐가기</b>' +
@@ -203,9 +203,9 @@
   /* ---------- 홈 ---------- */
   function homeHTML() {
     var ps = state.products;
-    var hot = ps.filter(SECTIONS.hot.match).slice().sort(SECTIONS.hot.sort).slice(0, 6);
-    var timing = ps.filter(SECTIONS.timing.match).slice(0, 4);
-    var reviewTop = ps.filter(SECTIONS.review.match).slice().sort(SECTIONS.review.sort).slice(0, 4);
+    var hot = offLast(ps.filter(SECTIONS.hot.match).slice().sort(SECTIONS.hot.sort)).slice(0, 6);
+    var timing = offLast(ps.filter(SECTIONS.timing.match)).slice(0, 4);
+    var reviewTop = offLast(ps.filter(SECTIONS.review.match).slice().sort(SECTIONS.review.sort)).slice(0, 4);
     var ownerN = ps.filter(function (p) { return CATS[p.category] && CATS[p.category].group === 'owner'; }).length;
     var livingN = ps.filter(function (p) { return CATS[p.category] && CATS[p.category].group === 'living'; }).length;
 
@@ -308,10 +308,9 @@
     var total = 0;
     groups.forEach(function (g) { total += applyOff(g.list).length; });
 
-    if (tab !== 'owner' && tab !== 'living') {
-      html += '<div class="toolbar"><span class="result">' + esc(s.title) + ' · <b>' + total + '</b>개</span>' + toggleHTML() + '</div>';
-      if (s.note) html += '<div class="sect-note">' + esc(s.note) + '</div>';
-    }
+    html += '<div class="toolbar"><span class="result">' + esc(s.title) +
+      (total ? ' · <b>' + total + '</b>개' : '') + '</span>' + toggleHTML() + '</div>';
+    if (s.note) html += '<div class="sect-note">' + esc(s.note) + '</div>';
 
     var anyRendered = false;
     groups.forEach(function (g) {
@@ -321,7 +320,7 @@
         if (tab === 'fresh') {
           html += emptyHTML('🥬', '로켓프레시로 확인된 상품이 아직 없어요',
             '로켓프레시 상품은 하루 만에 품절되기도 해서, 쿠팡에서 직접 확인한 것만 올립니다.<br>신선식품은 다이어트·건강식과 오늘 뭐 먹지? 코너에서 바로 볼 수 있어요.',
-            '다이어트·건강식 보기', 'living');
+            '다이어트·건강식 보기', 'living/diet');
           anyRendered = true;
         } else if (tab === 'goldbox') {
           html += emptyHTML('⏰', '골드박스에 확인된 상품이 없어요',
@@ -369,10 +368,12 @@
     window.scrollTo(0, 0);
   }
 
-  function go(tab) {
+  function go(tab, sub) {
+    var parts = String(tab || '').split('/');
+    tab = parts[0];
     if (!SECTIONS[tab] && tab !== 'home') tab = 'home';
     state.tab = tab;
-    state.sub = 'all';
+    state.sub = (tab === 'owner' || tab === 'living') && sub ? sub : (parts[1] || 'all');
     state.q = '';
     var input = document.getElementById('q');
     input.value = '';
@@ -387,7 +388,9 @@
     document.getElementById('updated').textContent = data.updatedAt ? '최근 정리: ' + data.updatedAt : '';
 
     var hash = (location.hash || '').replace('#', '');
-    state.tab = (hash && (hash === 'home' || SECTIONS[hash])) ? hash : 'home';
+    var hparts = hash.split('/');
+    state.tab = (hparts[0] && (hparts[0] === 'home' || SECTIONS[hparts[0]])) ? hparts[0] : 'home';
+    state.sub = hparts[1] || 'all';
     try { state.hideOff = localStorage.getItem('hideOff') === '1'; } catch (e) {}
 
     document.getElementById('tabs').addEventListener('click', function (e) {
@@ -433,7 +436,16 @@
 
     window.addEventListener('hashchange', function () {
       var h = (location.hash || '').replace('#', '');
-      if (h && h !== state.tab) go(h);
+      if (h && h.split('/')[0] !== state.tab) go(h);
+    });
+
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a.cta, .tile, .stat, a.more');
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      if (href.charAt(0) !== '#') return;
+      e.preventDefault();
+      go(href.slice(1));
     });
 
     render();
