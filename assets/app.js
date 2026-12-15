@@ -21,6 +21,25 @@
   var OWNER_SUBS = ['all', 'owner', 'cafe', 'restaurant'];
   var LIVING_SUBS = ['all', 'kitchen', 'clean', 'household', 'season', 'diet', 'beauty', 'menu'];
 
+  /* 오늘 뭐 먹지? — 배달·첫 장보기·1회 원가를 섞지 않고 따로 적는다 (2026-12-13 조사 기준) */
+  var MENU_INFO = [
+    { label: '① 마라탕', delivery: '20,000~30,000원', first: '22,500원', one: '약 5,600원' },
+    { label: '② 족발·보쌈', delivery: '33,000~41,000원', first: '39,200원', one: '약 10,000원' },
+    { label: '③ 치킨', delivery: '23,000~30,000원', first: '33,640원', one: '약 6,300원' },
+    { label: '④ 삼겹살 한상', delivery: '28,000~35,000원', first: '25,870원', one: '약 6,650원' },
+    { label: '⑤ 돈까스', delivery: '21,000~28,000원', first: '22,500원', one: '약 6,200원' }
+  ];
+
+  function menuStripHTML() {
+    return '<div class="menus">' + MENU_INFO.map(function (m) {
+      return '<div class="menu-card"><b>' + esc(m.label) + '</b>' +
+        '<span class="m-line">배달 <em>' + m.delivery + '</em></span>' +
+        '<span class="m-line">첫 장보기 ' + m.first + '</span>' +
+        '<span class="m-line">집밥 1회 ' + m.one + '</span></div>';
+    }).join('') + '</div>' +
+      '<p class="menu-caveat">첫 장보기와 1회 원가는 다른 지출입니다 · 남은 재료를 다시 쓸 때만 다음 끼니 절약으로 계산했습니다</p>';
+  }
+
   var SECTIONS = {
     hot: {
       emoji: '🔥', title: '초특급 핫딜',
@@ -324,7 +343,8 @@
       if (info) {
         html += '<section class="sect"><div class="sect-head"><h2>' + esc(info.label) +
           '<span class="n" style="font-weight:600;font-size:12px;color:#8a8395;margin-left:6px">' + list.length + '개</span></h2></div>' +
-          '<p class="sect-desc">' + esc(info.desc) + '</p>' + gridHTML(list) + '</section>';
+          '<p class="sect-desc">' + esc(info.desc) + '</p>' +
+          (g.key === 'menu' ? menuStripHTML() : '') + gridHTML(list) + '</section>';
       } else {
         html += gridHTML(list, tab === 'hot' || tab === 'timing');
       }
