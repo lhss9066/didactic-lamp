@@ -40,7 +40,8 @@
       "tip": "3겹 60롤이면 매장 화장지 걱정은 끝",
       "reviewCount": null,
       "tags": [
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -506,7 +507,8 @@
       "tags": [
         "goldbox",
         "review",
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -543,7 +545,9 @@
       "menuGroups": [],
       "tip": "반찬 담아 두기 딱 좋은 500ml, 열 개면 돌려 쓴다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "solo"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
@@ -561,7 +565,9 @@
       "menuGroups": [],
       "tip": "점보 랩은 한 번 사면 몇 달 간다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "solo"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
@@ -600,7 +606,9 @@
       "menuGroups": [],
       "tip": "세탁조는 계절 바뀔 때마다 한 번씩 돌린다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "solo"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
@@ -636,7 +644,9 @@
       "menuGroups": [],
       "tip": "수세미는 매달 갈아야 한다, 20개면 1년 넘게",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "solo"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
@@ -733,7 +743,8 @@
       "tip": "반투명이라 뭐가 들었는지 보여서 찾기 쉽다",
       "reviewCount": null,
       "tags": [
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -754,7 +765,8 @@
       "reviewCount": 23387,
       "tags": [
         "review",
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -774,7 +786,8 @@
       "tip": "설거지 장갑은 5켤레 묶음이 제일 싸다",
       "reviewCount": null,
       "tags": [
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -834,7 +847,8 @@
       "tip": "레몬향이라 손에 남는 냄새가 덜하다",
       "reviewCount": null,
       "tags": [
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -873,7 +887,8 @@
       "reviewCount": 353,
       "tags": [
         "review",
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -893,7 +908,8 @@
       "tip": "사무실 발밑이 시릴 때 이만한 게 없다",
       "reviewCount": null,
       "tags": [
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -913,7 +929,8 @@
       "tip": "코트 어깨뿔은 옷걸이 탓이 크다",
       "reviewCount": null,
       "tags": [
-        "today"
+        "today",
+        "solo"
       ],
       "soldOut": false,
       "ended": false,
@@ -990,10 +1007,52 @@
       "menuGroups": [],
       "tip": "원룸 책상 위엔 초미니가 자리 안 차린다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "solo"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
+    },
+    {
+      "id": "p103",
+      "name": "더단백 드링크 초코, 250ml, 18개",
+      "price": 24480,
+      "originalPrice": 34800,
+      "discount": 29,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juPP8alfqK",
+      "image": "assets/img/p103.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "한 팩 1,360원, 단백질 20g이라 아침 대용으로",
+      "reviewCount": null,
+      "tags": [
+        "today"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p104",
+      "name": "더단백 드링크 커피 A, 250ml, 18개",
+      "price": 24280,
+      "originalPrice": 34800,
+      "discount": 30,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juPRlUxvR6",
+      "image": "assets/img/p104.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "한 팩 1,349원, 커피맛이라 아침에 마시기 좋다",
+      "reviewCount": null,
+      "tags": [
+        "today"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     },
     {
       "id": "p098",
@@ -1272,7 +1331,9 @@
       "menuGroups": [],
       "tip": "껍질만 까면 반찬 하나 끝",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "solo"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false

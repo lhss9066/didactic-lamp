@@ -86,6 +86,12 @@
       desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교',
       match: function (p) { return p.category === 'beauty'; }
     },
+    solo: {
+      emoji: '🏠', title: '자취생 필수·절약템',
+      desc: '1인가구가 먼저 사는 살림 기본템 — 세제·수납·방한·식비 절약',
+      note: '자취 살림에 바로 쓰는 것만 골랐습니다 · 품절·종료는 흐리게 표시',
+      match: function (p) { return has(p, 'solo'); }
+    },
     owner: {
       emoji: '🛒', title: '사장님 필수템',
       desc: '사장님 필수 · 카페 사장님 · 음식점 사장님',
@@ -121,7 +127,7 @@
     { id: 'menu', label: '오늘 뭐 먹지?' },
     { id: 'diet', label: '다이어트·건강식' },
     { id: 'beauty', label: '뷰티·스킨케어' },
-    { id: 'tuk', label: '툭(TUK) 적립' }
+    { id: 'solo', label: '자취생 필수·절약템' }
   ];
 
   /* 하단 고정 탭바 */
@@ -229,10 +235,6 @@
 
   function appGridHTML() {
     return '<div class="appgrid">' + GRID_MENU.map(function (m) {
-      if (m.id === 'tuk') {
-        return '<a class="app" href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">' +
-          '<span class="app-ic">💸</span><span class="app-lb">' + esc(m.label) + '</span></a>';
-      }
       return '<a class="app" href="#' + m.id + '">' +
         '<span class="app-ic">' + SECTIONS[m.id].emoji + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
@@ -274,23 +276,6 @@
       '<span class="tb-btn">툭 적립 시작하기 →</span></a>';
   }
 
-  function linksHTML() {
-    return '<section class="sect"><div class="sect-head"><h2>🧺 기존 서비스 바로가기</h2></div>' +
-      '<div class="links">' +
-        '<a class="link-card primary" href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">' +
-          '<span class="lc-ic">💸</span>' +
-          '<span class="lc-tx"><b>툭(TUK) 적립</b>' +
-          '<span>쿠팡 최대 3% · 네이버쇼핑 1.5% · 토스쇼핑 최대 4.5%<br>적립률과 지급 조건은 툭 앱에서 확인하세요</span></span>' +
-          '<span class="tb-btn">툭 적립 시작하기 →</span></a>' +
-        '<div class="link-row">' +
-          '<a class="link-card" href="https://www.threads.com/@help_so_s" target="_blank" rel="noopener noreferrer">' +
-            '<span class="lc-ic">🧵</span><span class="lc-tx"><b>스레드</b><span>@help_so_s</span></span></a>' +
-          '<a class="link-card" href="https://www.instagram.com/m1214455/" target="_blank" rel="noopener noreferrer">' +
-            '<span class="lc-ic">📸</span><span class="lc-tx"><b>인스타그램</b><span>@m1214455</span></span></a>' +
-        '</div>' +
-      '</div></section>';
-  }
-
   function homeHTML() {
     var html = statsHTML() + appGridHTML() + tukBannerHTML();
 
@@ -307,7 +292,6 @@
       (newest.length ? listHTML(newest) : emptyHTML('🧺', '새로 올린 상품이 없어요', '상품을 올리면 여기에 먼저 보입니다.', '오늘의 핫딜 보기', 'today')) +
       '</section>';
 
-    html += linksHTML();
     return html;
   }
 
