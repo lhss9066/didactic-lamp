@@ -32,12 +32,15 @@
 
   function menuStripHTML() {
     return '<div class="menus">' + MENU_INFO.map(function (m) {
-      return '<div class="menu-card"><b>' + esc(m.label) + '</b>' +
+      var on = state.menu === m.label;
+      return '<button type="button" class="menu-card' + (on ? ' on' : '') + '" data-menu="' + esc(m.label) + '">' +
+        '<b>' + esc(m.label) + '</b>' +
         '<span class="m-line">배달 <em>' + m.delivery + '</em></span>' +
         '<span class="m-line">첫 장보기 ' + m.first + '</span>' +
-        '<span class="m-line">집밥 1회 ' + m.one + '</span></div>';
+        '<span class="m-line">집밥 1회 ' + m.one + '</span>' +
+        '<span class="m-more">' + (on ? '전체 재료 보기' : '재료 보기') + ' ›</span></button>';
     }).join('') + '</div>' +
-      '<p class="menu-caveat">첫 장보기와 1회 원가는 다른 지출입니다 · 남은 재료를 다시 쓸 때만 다음 끼니 절약으로 계산했습니다</p>';
+      '<p class="menu-caveat">첫 장보기와 1회 원가는 다른 지출입니다 · 남은 재료를 다시 쓸 때만 다음 끼니 절약으로 계산했습니다<br>카드를 누르면 그 메뉴 재료만 모아 보여 줍니다</p>';
   }
 
   var SECTIONS = {
@@ -78,8 +81,8 @@
       subs: OWNER_SUBS
     },
     menu: {
-      emoji: '🍳', title: '오늘 뭐 먹지?',
-      desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴',
+      emoji: '🍽️', title: '오늘 뭐 먹지?',
+      desc: '배달 대신 집에서 — 재료 원가로 비교한 5가지 메뉴',
       note: '배달비·첫 장보기·1회 원가를 섞지 않고 따로 적었습니다',
       match: function (p) { return p.category === 'menu'; }
     },
@@ -97,26 +100,26 @@
     }
   };
 
-  /* 홈 3×3 카테고리 칸 */
+  /* 홈 3×3 카테고리 칸 (2026-12-15 최종 확정) */
   var GRID_MENU = [
     { id: 'lowest', label: '역대급 최저가' },
     { id: 'today', label: '오늘의 핫딜' },
     { id: 'review', label: '리뷰 베스트' },
     { id: 'value', label: '가성비 추천' },
     { id: 'owner', label: '사장님 추천템' },
-    { id: 'fresh', label: '로켓프레시' },
-    { id: 'toss', label: '토스 핫딜' },
     { id: 'menu', label: '오늘 뭐 먹지?' },
-    { id: 'search', label: '상품 검색' }
+    { id: 'tuk', label: '툭(TUK) 적립' },
+    { id: 'fresh', label: '로켓프레시' },
+    { id: 'toss', label: '토스 핫딜' }
   ];
 
   /* 하단 고정 탭바 */
   var TABBAR = [
     { id: 'home',   emoji: '🏠', label: '홈' },
     { id: 'lowest', emoji: '🔥', label: '역대급' },
-    { id: 'today',  emoji: '⏰', label: '핫딜' },
-    { id: 'value',  emoji: '💰', label: '가성비' },
-    { id: 'owner',  emoji: '🛒', label: '사장님' }
+    { id: 'owner',  emoji: '🛒', label: '사장님' },
+    { id: 'menu',   emoji: '🍽️', label: '뭐먹지' },
+    { id: 'value',  emoji: '💰', label: '가성비' }
   ];
 
   /* 예전 주소(#hot·#timing·#living·#goldbox)도 새 칸으로 이어 줍니다 */
@@ -124,7 +127,7 @@
 
   var KEYWORDS = ['주방세제', '물티슈', '화장지', '테이크아웃컵', '마라탕', '김치통'];
 
-  var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home' };
+  var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null };
 
   function has(p, tag) { return (p.tags || []).indexOf(tag) !== -1; }
   function won(n) { return n.toLocaleString('ko-KR') + '원'; }
@@ -215,9 +218,9 @@
 
   function appGridHTML() {
     return '<div class="appgrid">' + GRID_MENU.map(function (m) {
-      if (m.id === 'search') {
-        return '<button class="app" type="button" data-search-open>' +
-          '<span class="app-ic">🔎</span><span class="app-lb">' + esc(m.label) + '</span></button>';
+      if (m.id === 'tuk') {
+        return '<a class="app" href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">' +
+          '<span class="app-ic">💸</span><span class="app-lb">' + esc(m.label) + '</span></a>';
       }
       return '<a class="app" href="#' + m.id + '">' +
         '<span class="app-ic">' + SECTIONS[m.id].emoji + '</span>' +
@@ -293,6 +296,9 @@
       });
     }
     var list = s.match ? ps.filter(s.match) : [];
+    if (tab === 'menu' && state.menu) {
+      list = list.filter(function (p) { return (p.menuGroups || []).indexOf(state.menu) !== -1; });
+    }
     if (s.sort) list = list.slice().sort(s.sort);
     return [{ key: null, list: list }];
   }
@@ -423,6 +429,7 @@
     if (tab !== 'home' && tab !== 'search' && !SECTIONS[tab]) tab = 'home';
     state.tab = tab;
     state.sub = (SECTIONS[tab] && SECTIONS[tab].subs) ? (parts[1] || 'all') : 'all';
+    if (tab !== 'menu') state.menu = null;
     if (tab !== 'search') { state.q = ''; syncSearchInput(); }
     if (location.hash !== '#' + tab) history.replaceState(null, '', '#' + tab);
     render();
@@ -467,6 +474,13 @@
         return;
       }
       if (t.closest('[data-back]')) { go('home'); return; }
+      var menuBtn = t.closest('[data-menu]');
+      if (menuBtn) {
+        var mk = menuBtn.dataset.menu;
+        state.menu = (state.menu === mk) ? null : mk;
+        document.getElementById('main').innerHTML = sectionHTML(state.tab);
+        return;
+      }
       if (t.closest('[data-search-open]')) {
         go('search');
         setTimeout(function () { document.getElementById('q').focus(); }, 60);
