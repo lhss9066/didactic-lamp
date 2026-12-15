@@ -369,7 +369,7 @@
   }
 
   function homeHTML() {
-    /* 토스 추천템은 위 아이콘 칸(11번)으로 올라갔다 — 아래 한 줄 배너는 중복이라 두지 않는다 */
+    /* 토스 혜택·추천템은 위 12칸 그리드의 마지막 칸으로 올라갔다 — 아래 한 줄 배너는 중복이라 두지 않는다 */
     var html = statsHTML() + appGridHTML() + tukBannerHTML();
 
     var pop = popularHTML();
@@ -451,7 +451,7 @@
       var tossList = applyOff(state.products.filter(s.match));
       html += toolbarHTML('토스 혜택·추천템', tossList.length);
       html += '<div class="sect-note">' + esc(s.note) + '</div>';
-      html += '<div class="sect-note">※ 토스 최저가 추천템은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</div>';
+      html += '<div class="sect-note">※ 토스 혜택·추천템은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</div>';
       html += tukHTML();
       html += '<div class="gap"></div>';
       html += tossList.length ? listHTML(tossList) : emptyHTML('toss', '토스 혜택·추천템은 아직 비어 있어요',
