@@ -1507,6 +1507,46 @@
       "new": false
     },
     {
+      "id": "p111",
+      "name": "삼현제약 바세린 오리지널 스킨 젤리 카카오버터, 100ml, 2개",
+      "price": 6830,
+      "originalPrice": 13800,
+      "discount": 50,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/ju6Teegfm0",
+      "image": "assets/img/p111.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "겨울에 트는 손등·발뒤꿈치 — 물기 살짝 남은 손에 얇게 발라",
+      "reviewCount": null,
+      "tags": [
+        "lowest"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p112",
+      "name": "닥터벨머 시카 수분 크림, 100ml, 2개",
+      "price": 20040,
+      "originalPrice": 78000,
+      "discount": 74,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/ju7MfILoZw",
+      "image": "assets/img/p112.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "건조한 겨울 장벽 크림 — 100ml 두 통이면 한 철 넉넉하다",
+      "reviewCount": null,
+      "tags": [
+        "lowest"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
       "id": "p101",
       "name": "아벤느 시칼파트 플러스 SOS 크림 100ml",
       "price": 18000,
