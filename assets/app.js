@@ -19,7 +19,7 @@
   };
 
   var OWNER_SUBS = ['all', 'owner', 'cafe', 'restaurant'];
-  var LIVING_SUBS = ['all', 'kitchen', 'clean', 'household', 'season', 'diet', 'beauty', 'menu'];
+  var VALUE_SUBS = ['all', 'kitchen', 'clean', 'household', 'season', 'diet', 'beauty'];
 
   /* 오늘 뭐 먹지? — 배달·첫 장보기·1회 원가를 섞지 않고 따로 적는다 (2026-12-13 조사 기준) */
   var MENU_INFO = [
@@ -47,30 +47,18 @@
       note: '품절·종료된 상품은 흐리게 표시되고 맨 뒤로 갑니다',
       match: function () { return true; }
     },
-    hot: {
-      emoji: '🔥', title: '초특급 핫딜',
-      desc: '쿠팡에서 45% 넘게 깎였거나 60일 최저가로 확인된 상품만 모았습니다',
+    lowest: {
+      emoji: '🔥', title: '역대급 최저가',
+      desc: '폴센트에서 60일 최저가·역대 최저가로 확인된 상품만 모았습니다',
+      note: '가격 기록은 확인한 시점 기준입니다 · 확인 안 된 상품은 넣지 않습니다',
+      match: function (p) { return has(p, 'lowest'); }
+    },
+    today: {
+      emoji: '⏰', title: '오늘의 핫딜',
+      desc: '오늘 확인한 할인 상품과 골드박스 상품입니다',
       note: '할인율은 상품을 확인한 시점의 쿠팡 표기 기준입니다',
-      match: function (p) { return has(p, 'hotdeal'); },
+      match: function (p) { return has(p, 'today'); },
       sort: function (a, b) { return (b.discount || 0) - (a.discount || 0); }
-    },
-    goldbox: {
-      emoji: '⏰', title: '쿠팡 골드박스',
-      desc: '골드박스에 실제로 올라온 것을 확인한 상품입니다',
-      note: '골드박스는 매일 7시·19시에 바뀝니다 · 확인된 상품만 올립니다',
-      match: function (p) { return has(p, 'goldbox'); }
-    },
-    fresh: {
-      emoji: '🥬', title: '로켓프레시',
-      desc: '신선식품 중 로켓프레시로 확인된 상품만 올립니다',
-      note: '로켓프레시 여부는 상품마다 쿠팡에서 직접 확인한 것만 적습니다',
-      match: function (p) { return has(p, 'fresh'); }
-    },
-    timing: {
-      emoji: '⏱️', title: '지금이 타이밍',
-      desc: '폴센트에서 60일 최저가로 확인된 상품입니다',
-      note: '60일 최저가 확인 · 가격은 수시로 바뀝니다',
-      match: function (p) { return has(p, 'timing'); }
     },
     review: {
       emoji: '🏆', title: '리뷰 베스트',
@@ -79,45 +67,60 @@
       match: function (p) { return p.reviewCount > 0; },
       sort: function (a, b) { return b.reviewCount - a.reviewCount; }
     },
+    value: {
+      emoji: '💰', title: '가성비 추천',
+      desc: '주방 · 청소/세탁 · 주부 살림 · 계절/방한 · 다이어트 · 뷰티',
+      subs: VALUE_SUBS
+    },
+    owner: {
+      emoji: '🛒', title: '사장님 추천템',
+      desc: '사장님 필수 · 카페 사장님 · 음식점 사장님',
+      subs: OWNER_SUBS
+    },
+    menu: {
+      emoji: '🍳', title: '오늘 뭐 먹지?',
+      desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴',
+      note: '배달비·첫 장보기·1회 원가를 섞지 않고 따로 적었습니다',
+      match: function (p) { return p.category === 'menu'; }
+    },
+    fresh: {
+      emoji: '🥬', title: '로켓프레시',
+      desc: '신선식품 중 로켓프레시로 확인된 상품만 올립니다',
+      note: '로켓프레시 여부는 상품마다 쿠팡에서 직접 확인한 것만 적습니다',
+      match: function (p) { return has(p, 'fresh'); }
+    },
     toss: {
       emoji: '🔵', title: '토스 핫딜',
       desc: '토스쇼핑 특가와 툭(TUK) 적립 안내',
       note: '토스쇼핑 특가는 확인된 상품만 올립니다',
       match: function (p) { return p.platform === 'toss'; }
-    },
-    owner: {
-      emoji: '🏪', title: '사장님 추천템',
-      desc: '사장님 필수 · 카페 사장님 · 음식점 사장님',
-      subs: OWNER_SUBS
-    },
-    living: {
-      emoji: '🍳', title: '살림·생활',
-      desc: '주방 · 청소/세탁 · 주부 살림 · 계절/방한 · 다이어트 · 뷰티 · 오늘 뭐 먹지?',
-      subs: LIVING_SUBS
     }
   };
 
   /* 홈 3×3 카테고리 칸 */
   var GRID_MENU = [
-    { id: 'owner', label: '사장님 추천템' },
-    { id: 'hot', label: '초특급 핫딜' },
-    { id: 'goldbox', label: '골드박스' },
-    { id: 'fresh', label: '로켓프레시' },
-    { id: 'timing', label: '지금이 타이밍' },
+    { id: 'lowest', label: '역대급 최저가' },
+    { id: 'today', label: '오늘의 핫딜' },
     { id: 'review', label: '리뷰 베스트' },
+    { id: 'value', label: '가성비 추천' },
+    { id: 'owner', label: '사장님 추천템' },
+    { id: 'fresh', label: '로켓프레시' },
     { id: 'toss', label: '토스 핫딜' },
-    { id: 'living', label: '살림·생활' },
+    { id: 'menu', label: '오늘 뭐 먹지?' },
     { id: 'search', label: '상품 검색' }
   ];
 
   /* 하단 고정 탭바 */
   var TABBAR = [
-    { id: 'home',  emoji: '🏠', label: '홈' },
-    { id: 'hot',   emoji: '🔥', label: '초특급' },
-    { id: 'owner', emoji: '🏪', label: '사장님' },
-    { id: 'timing', emoji: '⏱️', label: '타이밍' },
-    { id: 'living', emoji: '🍳', label: '살림' }
+    { id: 'home',   emoji: '🏠', label: '홈' },
+    { id: 'lowest', emoji: '🔥', label: '역대급' },
+    { id: 'today',  emoji: '⏰', label: '핫딜' },
+    { id: 'value',  emoji: '💰', label: '가성비' },
+    { id: 'owner',  emoji: '🛒', label: '사장님' }
   ];
+
+  /* 예전 주소(#hot·#timing·#living·#goldbox)도 새 칸으로 이어 줍니다 */
+  var ALIAS = { hot: 'today', goldbox: 'today', timing: 'lowest', living: 'value' };
 
   var KEYWORDS = ['주방세제', '물티슈', '화장지', '테이크아웃컵', '마라탕', '김치통'];
 
@@ -150,7 +153,7 @@
   /* ---------- 상품 카드 (왼쪽 정사각 썸네일 + 오른쪽 정보) ---------- */
   function basisTags(p) {
     var out = '';
-    if (has(p, 'timing')) out += '<span class="pb pb-timing">⏱️ 60일 최저가</span>';
+    if (has(p, 'lowest')) out += '<span class="pb pb-lowest">🔥 역대급 최저가</span>';
     if (has(p, 'goldbox')) out += '<span class="pb pb-gold">⏰ 골드박스</span>';
     if (p.reviewCount) out += '<span class="pb pb-review">⭐ 상품평 ' + p.reviewCount.toLocaleString('ko-KR') + '</span>';
     if (p.new) out += '<span class="pb pb-new">NEW</span>';
@@ -205,8 +208,8 @@
   function statsHTML() {
     return '<div class="stats">' +
       '<a class="stat" href="#all"><b>' + state.products.length + '</b><span>전체 상품</span></a>' +
-      '<a class="stat" href="#hot"><b>' + countSection('hot') + '</b><span>초특급 핫딜</span></a>' +
-      '<a class="stat" href="#timing"><b>' + countSection('timing') + '</b><span>60일 최저가</span></a>' +
+      '<a class="stat" href="#lowest"><b>' + countSection('lowest') + '</b><span>역대급 최저가</span></a>' +
+      '<a class="stat" href="#today"><b>' + countSection('today') + '</b><span>오늘의 핫딜</span></a>' +
       '</div>';
   }
 
@@ -224,21 +227,21 @@
 
   function homeHTML() {
     var ps = state.products;
-    var hot = offLast(ps.filter(SECTIONS.hot.match).slice().sort(SECTIONS.hot.sort)).slice(0, 6);
-    var timing = offLast(ps.filter(SECTIONS.timing.match)).slice(0, 4);
+    var lowest = offLast(ps.filter(SECTIONS.lowest.match)).slice(0, 4);
+    var today = offLast(ps.filter(SECTIONS.today.match).slice().sort(SECTIONS.today.sort)).slice(0, 6);
     var reviewTop = offLast(ps.filter(SECTIONS.review.match).slice().sort(SECTIONS.review.sort)).slice(0, 4);
 
     var html = statsHTML() + appGridHTML();
 
-    if (hot.length) {
-      html += '<section class="sect"><div class="sect-head"><h2>🔥 오늘 제일 싼 것</h2>' +
-        '<a class="more" href="#hot">전체 보기</a></div>' +
-        '<p class="sect-desc">할인율 높은 순서로 골랐어요</p>' + listHTML(hot) + '</section>';
+    if (lowest.length) {
+      html += '<section class="sect"><div class="sect-head"><h2>🔥 역대급 최저가</h2>' +
+        '<a class="more" href="#lowest">전체 보기</a></div>' +
+        '<p class="sect-desc">폴센트에서 60일 최저가로 확인된 상품</p>' + listHTML(lowest) + '</section>';
     }
-    if (timing.length) {
-      html += '<section class="sect"><div class="sect-head"><h2>⏱️ 60일 최저가</h2>' +
-        '<a class="more" href="#timing">전체 보기</a></div>' +
-        '<p class="sect-desc">폴센트에서 최저가로 확인된 상품</p>' + listHTML(timing) + '</section>';
+    if (today.length) {
+      html += '<section class="sect"><div class="sect-head"><h2>⏰ 오늘의 핫딜</h2>' +
+        '<a class="more" href="#today">전체 보기</a></div>' +
+        '<p class="sect-desc">오늘 확인한 할인·골드박스 · 할인율 높은 순서</p>' + listHTML(today) + '</section>';
     }
     if (reviewTop.length) {
       html += '<section class="sect"><div class="sect-head"><h2>🏆 많이 사 본 상품</h2>' +
@@ -281,14 +284,14 @@
   /* ---------- 코너 화면 ---------- */
   function selectFor(tab, sub) {
     var ps = state.products;
-    if (tab === 'owner' || tab === 'living') {
-      var keys = tab === 'owner' ? OWNER_SUBS.slice(1) : LIVING_SUBS.slice(1);
+    var s = SECTIONS[tab];
+    if (s.subs) {
+      var keys = s.subs.slice(1);
       if (sub && sub !== 'all' && keys.indexOf(sub) !== -1) keys = [sub];
       return keys.map(function (k) {
         return { key: k, list: ps.filter(function (p) { return p.category === k; }) };
       });
     }
-    var s = SECTIONS[tab];
     var list = s.match ? ps.filter(s.match) : [];
     if (s.sort) list = list.slice().sort(s.sort);
     return [{ key: null, list: list }];
@@ -313,7 +316,7 @@
       html += '<div class="gap"></div>';
       html += tossList.length ? listHTML(tossList) : emptyHTML('🔵', '토스쇼핑 특가는 아직 비어 있어요',
         '토스쇼핑 특가는 하루에도 여러 번 바뀌어서, 확인한 상품만 올립니다.<br>지금은 툭(TUK)으로 토스쇼핑 적립부터 챙기세요.',
-        '오늘 핫딜 보기', 'hot');
+        '오늘의 핫딜 보기', 'today');
       return html;
     }
 
@@ -321,6 +324,7 @@
     groups.forEach(function (g) { total += applyOff(g.list).length; });
     html += toolbarHTML(s.title, total);
     if (s.note) html += '<div class="sect-note">' + esc(s.note) + '</div>';
+    if (tab === 'menu') html += menuStripHTML();
 
     var anyRendered = false;
     groups.forEach(function (g) {
@@ -330,19 +334,19 @@
         if (tab === 'fresh') {
           html += emptyHTML('🥬', '로켓프레시로 확인된 상품이 아직 없어요',
             '로켓프레시 상품은 하루 만에 품절되기도 해서, 쿠팡에서 직접 확인한 것만 올립니다.<br>신선식품은 다이어트·건강식과 오늘 뭐 먹지? 코너에서 바로 볼 수 있어요.',
-            '다이어트·건강식 보기', 'living/diet');
+            '가성비 추천 보기', 'value/diet');
           anyRendered = true;
-        } else if (tab === 'goldbox') {
-          html += emptyHTML('⏰', '골드박스에 확인된 상품이 없어요',
-            '골드박스는 매일 7시·19시에 새로 열립니다.<br>다른 핫딜부터 둘러보세요.', '초특급 핫딜 보기', 'hot');
+        } else if (tab === 'lowest') {
+          html += emptyHTML('🔥', '역대급 최저가로 확인된 상품이 없어요',
+            '폴센트에서 60일·역대 최저가로 확인된 상품만 올립니다.<br>아직 확인된 게 없으면 비워 둡니다.', '오늘의 핫딜 보기', 'today');
           anyRendered = true;
-        } else if (tab === 'timing') {
-          html += emptyHTML('⏱️', '60일 최저가 상품이 없어요',
-            '폴센트에서 최저가로 확인된 상품이 아직 없습니다.', '오늘 핫딜 보기', 'hot');
+        } else if (tab === 'today') {
+          html += emptyHTML('⏰', '오늘 확인한 핫딜이 없어요',
+            '오늘 쿠팡에서 확인한 할인·골드박스 상품이 아직 없습니다.<br>역대급 최저가부터 둘러보세요.', '역대급 최저가 보기', 'lowest');
           anyRendered = true;
         } else if (tab === 'review') {
           html += emptyHTML('🏆', '리뷰 개수를 확인한 상품이 없어요',
-            '상품평 개수는 직접 확인한 것만 적습니다.', '오늘 핫딜 보기', 'hot');
+            '상품평 개수는 직접 확인한 것만 적습니다.', '오늘의 핫딜 보기', 'today');
           anyRendered = true;
         }
         return;
@@ -364,12 +368,11 @@
     }
     return html;
   }
-
   /* ---------- 검색 ---------- */
   function searchHTML() {
     var q = state.q;
     if (!q) {
-      var hot = offLast(state.products.filter(SECTIONS.hot.match).slice().sort(SECTIONS.hot.sort)).slice(0, 4);
+      var hot = offLast(state.products.filter(SECTIONS.lowest.match)).slice(0, 4);
       return '<div class="screen-head"><button class="back" type="button" data-back aria-label="뒤로">‹</button>' +
         '<div class="sh-tx"><h2>🔎 상품 검색</h2><p>상품 이름·할매 한 줄로 찾아보세요</p></div></div>' +
         '<div class="kw"><span class="kw-lb">자주 찾는 말</span>' +
@@ -383,7 +386,7 @@
       '<div class="sh-tx"><h2>🔎 "' + esc(q) + '" 검색 결과</h2></div></div>' +
       toolbarHTML('검색 결과', found.length) +
       (found.length ? listHTML(found) : emptyHTML('🔍', '찾는 상품이 없어요',
-        '다른 말로 한 번 더 찾아보세요 (예: 세제, 물티슈, 마라탕)', '오늘 핫딜 보기', 'hot'));
+        '다른 말로 한 번 더 찾아보세요 (예: 세제, 물티슈, 마라탕)', '오늘의 핫딜 보기', 'today'));
   }
 
   /* ---------- 하단 탭바 ---------- */
@@ -416,9 +419,10 @@
   function go(tab, sub) {
     var parts = String(tab || '').split('/');
     tab = parts[0] || 'home';
+    tab = ALIAS[tab] || tab;
     if (tab !== 'home' && tab !== 'search' && !SECTIONS[tab]) tab = 'home';
     state.tab = tab;
-    state.sub = (tab === 'owner' || tab === 'living') ? (parts[1] || 'all') : 'all';
+    state.sub = (SECTIONS[tab] && SECTIONS[tab].subs) ? (parts[1] || 'all') : 'all';
     if (tab !== 'search') { state.q = ''; syncSearchInput(); }
     if (location.hash !== '#' + tab) history.replaceState(null, '', '#' + tab);
     render();
@@ -441,8 +445,10 @@
 
     var hash = (location.hash || '').replace('#', '');
     var hparts = hash.split('/');
-    state.tab = (hparts[0] && (hparts[0] === 'home' || hparts[0] === 'search' || SECTIONS[hparts[0]])) ? hparts[0] : 'home';
+    var htab = ALIAS[hparts[0]] || hparts[0];
+    state.tab = (htab && (htab === 'home' || htab === 'search' || SECTIONS[htab])) ? htab : 'home';
     state.sub = hparts[1] || 'all';
+    if (location.hash && '#' + htab !== location.hash) history.replaceState(null, '', '#' + htab);
     try { state.hideOff = localStorage.getItem('hideOff') === '1'; } catch (e) {}
 
     /* 코너·서브·뒤로 */
