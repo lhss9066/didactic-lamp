@@ -24,6 +24,26 @@ body{
   line-height:1.45;-webkit-font-smoothing:antialiased;
   padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom) + 8px);
 }
+
+/* 스크롤 통: 데스크톱은 지금처럼 창 스크롤 그대로 */
+.app-shell{display:block}
+
+/* 모바일·인앱 브라우저: 창(document) 스크롤을 없애고 이 안에서만 스크롤한다.
+   맨 위에서 손가락을 아래로 당겨도 스레드 같은 인앱 바텀시트로 제스처가 새어 나가 닫히지 않게
+   overscroll 전파를 끊는다. 아래로 내려가는 스크롤은 그대로 둔다. */
+@media (max-width:1023px),(hover:none){
+  html,body{
+    height:100%;overflow:hidden;overscroll-behavior:none;
+  }
+  body{padding-bottom:0}
+  .app-shell{
+    position:fixed;top:0;right:0;bottom:0;left:0;
+    overflow-x:hidden;overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-y:contain;
+    padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom) + 8px);
+  }
+}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;color:inherit}
 img{max-width:100%}

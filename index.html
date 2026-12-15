@@ -16,6 +16,9 @@
 </head>
 <body>
 
+<!-- 실제 스크롤은 이 안에서 (인앱 브라우저에서 맨 위 당겨 닫히는 것 방지) -->
+<div class="app-shell" id="app">
+
 <!-- 쿠팡 파트너스 대가성 고지 (최상단 고정) -->
 <div class="notice" role="note">
   <strong>※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong>
@@ -56,6 +59,8 @@
     <p class="foot-disclosure">※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
   </div>
 </footer>
+
+</div><!-- /.app-shell -->
 
 <!-- 하단 고정 탭바 (앱 스타일) -->
 <nav class="tabbar" id="tabbar" aria-label="주요 메뉴"></nav>

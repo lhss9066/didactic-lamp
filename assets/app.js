@@ -156,6 +156,36 @@
   function isOff(p) { return p.soldOut || p.ended; }
   function byOffLast(a, b) { return (isOff(a) ? 1 : 0) - (isOff(b) ? 1 : 0); }
   function offLast(list) { return list.slice().sort(byOffLast); }
+
+  /* ---------- 스크롤 ---------- */
+  /* 모바일에서는 .app-shell 안에서 스크롤한다 — 화면을 바꾸면 그 통을 맨 위로 올린다 */
+  function scrollToTop() {
+    var shell = document.getElementById('app');
+    if (shell) shell.scrollTop = 0;
+    if (window.pageYOffset) window.scrollTo(0, 0);
+  }
+
+  /* 인앱 브라우저(스레드 등) 맨 위에서 아래로 당길 때 바텀시트로 제스처가 새지 않게 막는 가드.
+     .app-shell이 실제 스크롤 통인 화면(모바일 폭)에서만, 그리고 손가락이 아래로 가는 경우만 막는다. */
+  function guardPullGesture() {
+    var shell = document.getElementById('app');
+    if (!shell || typeof shell.addEventListener !== 'function') return;
+    var sy = 0, sx = 0, on = false;
+    shell.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) { on = false; return; }
+      sy = e.touches[0].clientY;
+      sx = e.touches[0].clientX;
+      try { on = getComputedStyle(shell).overflowY === 'auto'; } catch (err) { on = false; }
+    }, { passive: true });
+    shell.addEventListener('touchmove', function (e) {
+      if (!on || e.touches.length !== 1) return;
+      var dy = e.touches[0].clientY - sy;
+      var dx = e.touches[0].clientX - sx;
+      /* 맨 위에서 아래로 끄는 제스처만 막는다 (아래로 내려가는 스크롤은 그대로) */
+      if (dy > 0 && dy > Math.abs(dx) && shell.scrollTop <= 0 && e.cancelable) e.preventDefault();
+    }, { passive: false });
+  }
+
   function countSection(id) {
     var s = SECTIONS[id];
     if (!s) return 0;
@@ -457,7 +487,7 @@
     main.innerHTML = bodyFor();
     renderTabbar();
     centerSubs();
-    window.scrollTo(0, 0);
+    scrollToTop();
   }
 
   /* 서브 필터만 바꿀 때: 스크롤 위치를 지키며 그 자리에서 다시 그린다 */
@@ -663,6 +693,8 @@
     syncSearchInput();
     render();
   }
+
+  guardPullGesture();
 
   fetch(DATA_URL, { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
