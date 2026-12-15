@@ -12,6 +12,33 @@
       '<path fill="#0064FF" d="m16.423 6.31c2.072-.908 4.146-1.522 6.155-1.879.34-.065.631.226.568.549l-1.392 6.511c6.721-1.036 12.503.745 14.284 4.94 2.382 5.603-3.238 13.328-12.552 17.264-2.088.892-4.162 1.506-6.171 1.862-.34.065-.615-.226-.552-.549l1.376-6.495c-6.721 1.036-12.503-.761-14.284-4.94-2.363-5.603 3.257-13.328 12.569-17.264z"/>' +
     '</svg>';
 
+  /* 카테고리 아이콘 — 12칸 모두 같은 굵기(선 2px·둥근 끝)의 선 아이콘으로 통일하고
+     칸 색만 카테고리별 파스텔로 바꾼다 (2026-12-15 12개 개편) */
+  var ICONS = {
+    lowest: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+    today: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 2"/>',
+    review: '<path d="M12 3.2l2.6 5.4 5.9.8-4.3 4.2 1.1 5.9L12 16.7 6.7 19.5l1.1-5.9L3.5 9.4l5.9-.8z"/>',
+    value: '<path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H18a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M20 10h-3.2a2 2 0 0 0 0 4H20"/>',
+    owner: '<path d="M4 9h16v11H4z"/><path d="M4 9 6 4h12l2 5"/><path d="M9.5 20v-5h5v5"/>',
+    eat: '<path d="M3.2 11h17.6c0 4.4-3.6 8-8 8h-1.6c-4.4 0-8-3.6-8-8z"/><path d="M8.3 8.2c0-1.4 1.2-1.8 1.2-3.2"/><path d="M13 8.2c0-1.4 1.2-1.8 1.2-3.2"/>',
+    diet: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2.5 21c0-3 1.8-5.4 5.1-6C14 14.2 16.5 12 17.5 11"/>',
+    beauty: '<path d="M12 21.5a6.7 6.7 0 0 0 6.7-6.7c0-1.9-1-3.7-2.9-5.2-1.9-1.6-3.3-3.8-3.8-6.2-.5 2.4-1.9 4.6-3.8 6.2-1.9 1.5-2.9 3.3-2.9 5.2A6.7 6.7 0 0 0 12 21.5z"/><path d="M9.6 14.6a2.4 2.4 0 0 0 2.4 2.4"/>',
+    hair: '<circle cx="6" cy="6.5" r="2.7"/><circle cx="6" cy="17.5" r="2.7"/><path d="M20 3.5 8.2 15.3"/><path d="M14.2 14.4 20 20.5"/><path d="M8.2 8.7 11 11.5"/>',
+    solo: '<path d="M3.5 9.7 12 3.3l8.5 6.4V20a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M9.4 21v-7.4h5.2V21"/>',
+    pet: '<circle cx="7.3" cy="9.2" r="1.9"/><circle cx="12" cy="7.1" r="1.9"/><circle cx="16.7" cy="9.2" r="1.9"/><path d="M12 12.4c2.8 0 5 2.1 5 4.1 0 1.5-1.2 2.7-2.8 2.7-.9 0-1.3-.4-2.2-.4s-1.3.4-2.2.4c-1.6 0-2.8-1.2-2.8-2.7 0-2 2.2-4.1 5-4.1z"/>',
+    toss: '',
+    all: '<path d="M4.5 9.5h15l-1.2 9.4a2 2 0 0 1-2 1.8H7.7a2 2 0 0 1-2-1.8z"/><path d="M8.8 9.5V7a3.2 3.2 0 0 1 6.4 0v2.5"/>',
+    fresh: '<path d="M12 21v-7"/><path d="M12 14c-3.6 0-6.5-2.9-6.5-6.5C9.1 7.5 12 10.4 12 14z"/><path d="M12 14c3.6 0 6.5-2.9 6.5-6.5C14.9 7.5 12 10.4 12 14z"/>'
+  };
+
+  function iconSVG(id) {
+    if (id === 'toss') return TOSS_SYMBOL;
+    var paths = ICONS[id];
+    if (!paths) return '';
+    return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" ' +
+      'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + '</svg>';
+  }
+
   var CATS = {
     owner:      { label: '사장님 필수',        group: 'owner', desc: '물티슈·화장지·장갑·포장 — 매달 다시 사는 소모품' },
     cafe:       { label: '카페 사장님',        group: 'owner', desc: '테이크아웃 컵·식자재·시럽 — 매장에서 실제 쓰는 대용량' },
@@ -20,8 +47,9 @@
     clean:      { label: '청소·세탁',          group: 'living', desc: '세제·락스·청소포 — 빨래와 청소는 매주 돌아온다' },
     household:  { label: '주부 살림',          group: 'living', desc: '주방세제·고무장갑·정리함 — 아껴도 아까운 살림살이' },
     season:     { label: '계절·방한',          group: 'living', desc: '방한용품·가습기·김치통 — 이번 겨울 쓸 것' },
-    diet:       { label: '다이어트·건강식',     group: 'living', desc: '1회 섭취 가격으로 따져 봤다 — 감량 효과는 약속하지 않는다' },
-    beauty:     { label: '할매 예뻐지는 습관',    group: 'living', desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교' },
+    diet:       { label: '건강·다이어트',       group: 'living', desc: '1회 섭취 가격으로 따져 봤다 — 감량 효과는 약속하지 않는다' },
+    beauty:     { label: '할매 피부관리',        group: 'living', desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교' },
+    hair:       { label: '헤어관리',            group: 'living', desc: '샴푸·두피 케어 — 한 통·한 mL 단가로 비교' },
     menu:       { label: '오늘 뭐 먹지?',      group: 'living', desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴' },
     pet:        { label: '반려동물',           group: 'living', desc: '강아지·고양이 사료와 용품 — 확인한 상품만' },
     toss:       { label: '토스 최저가 추천템',   group: 'toss', desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품' }
@@ -61,52 +89,58 @@
       match: function () { return true; }
     },
     lowest: {
-      emoji: '🔥', title: '역대급 최저가',
+      emoji: '🔥', title: '역대급 핫딜',
       desc: '폴센트에서 60일 최저가·역대 최저가로 확인된 상품만 모았습니다',
       note: '가격 기록은 확인한 시점 기준입니다 · 확인 안 된 상품은 넣지 않습니다',
       match: function (p) { return has(p, 'lowest'); }
     },
     today: {
-      emoji: '⏰', title: '오늘의 핫딜',
+      emoji: '⏰', title: '오늘만 특가',
       desc: '오늘 확인한 할인 상품과 골드박스 상품입니다',
       note: '할인율은 상품을 확인한 시점의 쿠팡 표기 기준입니다',
       match: function (p) { return has(p, 'today'); },
       sort: function (a, b) { return (b.discount || 0) - (a.discount || 0); }
     },
     review: {
-      emoji: '🏆', title: '리뷰 베스트',
+      emoji: '🏆', title: '할매 추천템',
       desc: '상품평 개수를 직접 확인한 상품을 많은 순으로 보여드립니다',
       note: '상품평 개수는 확인 시점 기준입니다',
       match: function (p) { return p.reviewCount > 0; },
       sort: function (a, b) { return b.reviewCount - a.reviewCount; }
     },
     value: {
-      emoji: '💰', title: '가성비 추천',
+      emoji: '💰', title: '가성비 꿀템',
       desc: '주방 · 청소/세탁 · 주부 살림 · 계절/방한',
       subs: VALUE_SUBS
     },
     diet: {
-      emoji: '🥗', title: '다이어트·건강식',
+      emoji: '🥗', title: '건강·다이어트',
       desc: '1회 섭취 가격으로 따져 봤습니다 — 감량 효과는 약속하지 않습니다',
       match: function (p) { return p.category === 'diet'; }
     },
     beauty: {
-      emoji: '💄', title: '할매 예뻐지는 습관',
+      emoji: '💄', title: '할매 피부관리',
       desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교',
       match: function (p) { return p.category === 'beauty'; }
     },
+    hair: {
+      emoji: '✂️', title: '할매 헤어관리',
+      desc: '매일 쓰는 샴푸·두피 케어 — 확인한 상품만 올립니다',
+      note: '가격·할인율은 확인한 시점 기준입니다 · 상품평 수는 확인된 것만 적습니다',
+      match: function (p) { return p.category === 'hair' || has(p, 'hair'); }
+    },
     solo: {
-      emoji: '🏠', title: '자취생 필수·절약템',
+      emoji: '🏠', title: '자취생 절약템',
       desc: '1인가구가 먼저 사는 살림 기본템 — 세제·수납·방한·식비 절약',
       note: '자취 살림에 바로 쓰는 것만 골랐습니다 · 품절·종료는 흐리게 표시',
       match: function (p) { return has(p, 'solo'); }
     },
     owner: {
-      emoji: '🛒', title: '사장님 필수템',
+      emoji: '🛒', title: '사장님 장사템',
       desc: '사장님 필수 · 카페 사장님 · 음식점 사장님',
       subs: OWNER_SUBS
     },
-    menu: {
+    eat: {
       emoji: '🍽️', title: '오늘 뭐 먹지?',
       desc: '배달 대신 집에서 — 재료 원가로 비교한 5가지 메뉴',
       note: '배달비·첫 장보기·1회 원가를 섞지 않고 따로 적었습니다',
@@ -119,52 +153,57 @@
       match: function (p) { return has(p, 'fresh'); }
     },
     pet: {
-      emoji: '🐾', title: '반려동물',
+      emoji: '🐾', title: '댕냥이 추천템',
       desc: '강아지·고양이 사료와 용품 — 할매가 직접 확인한 상품만 모았습니다',
       note: '확인한 상품만 올립니다 · 품절·종료된 상품은 흐리게 표시되고 맨 뒤로 갑니다',
       match: function (p) { return p.category === 'pet' || has(p, 'pet'); }
     },
     toss: {
-      emoji: '🔵', title: '토스 최저가 추천템',
+      emoji: '🔵', title: '토스 혜택·추천템',
       desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품만 모았습니다',
       note: '쉐어링크를 실제로 발급받은 상품만 올립니다 · 토스에서 가격이 확인되지 않는 상품은 \'가격은 토스에서 확인\'으로 적습니다',
       match: function (p) { return p.platform === 'toss'; }
     }
   };
 
-  /* 홈 카테고리 칸 — 기존 9칸 + 10번 반려동물 + 11번 토스 최저가 추천템 (2026-12-15) */
+  /* 홈 카테고리 칸 — 12개 (3열×4줄) 2026-12-15 사용자 지정 순서 */
   var GRID_MENU = [
-    { id: 'lowest', label: '역대급 최저가' },
-    { id: 'today', label: '오늘의 핫딜' },
-    { id: 'review', label: '리뷰 베스트' },
-    { id: 'value', label: '가성비 추천' },
-    { id: 'owner', label: '사장님 필수템' },
-    { id: 'menu', label: '오늘 뭐 먹지?' },
-    { id: 'diet', label: '다이어트·건강식' },
-    { id: 'beauty', label: '할매 예뻐지는 습관' },
-    { id: 'solo', label: '자취생 필수·절약템' },
-    { id: 'pet', label: '반려동물', cls: 'pet' },
-    { id: 'toss', label: '토스 최저가 추천템', cls: 'toss' }
+    { id: 'lowest', label: '역대급 핫딜' },
+    { id: 'today',  label: '오늘만 특가' },
+    { id: 'review', label: '할매 추천템' },
+    { id: 'value',  label: '가성비 꿀템' },
+    { id: 'owner',  label: '사장님 장사템' },
+    { id: 'eat',    label: '오늘 뭐 먹지?' },
+    { id: 'diet',   label: '건강·다이어트' },
+    { id: 'beauty', label: '할매 피부관리' },
+    { id: 'hair',   label: '할매 헤어관리' },
+    { id: 'solo',   label: '자취생 절약템' },
+    { id: 'pet',    label: '댕냥이 추천템' },
+    { id: 'toss',   label: '토스 혜택·추천템' }
   ];
 
   /* 하단 고정 탭바 */
   var TABBAR = [
     { id: 'home',   emoji: '🏠', label: '홈' },
     { id: 'lowest', emoji: '🔥', label: '역대급' },
-    { id: 'today',  emoji: '⏰', label: '핫딜' },
+    { id: 'today',  emoji: '⏰', label: '특가' },
     { id: 'owner',  emoji: '🛒', label: '사장님' },
-    { id: 'menu',   emoji: '🍽️', label: '뭐먹지' }
+    { id: 'eat',    emoji: '🍽️', label: '뭐먹지' }
   ];
 
-  /* 예전 주소(#hot·#timing·#living·#goldbox)도 새 칸으로 이어 줍니다 */
-  var ALIAS = { hot: 'today', goldbox: 'today', timing: 'lowest', living: 'value' };
+  /* 예전 주소(#hot·#timing·#living·#goldbox·#menu)도 새 칸으로 이어 줍니다 */
+  var ALIAS = { hot: 'today', goldbox: 'today', timing: 'lowest', living: 'value', menu: 'eat' };
 
   var KEYWORDS = ['주방세제', '물티슈', '화장지', '테이크아웃컵', '마라탕', '김치통'];
 
   var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null };
 
-  /* 아이콘: 토스만 SVG 심볼, 나머지는 이모지 그대로 */
-  function catIcon(id, emoji) { return id === 'toss' ? TOSS_SYMBOL : emoji; }
+  /* 아이콘: 12칸 모두 같은 선 아이콘 세트(토스만 공식 심볼) */
+  function catIcon(id) { return iconSVG(id); }
+  function iconChip(id) {
+    var svg = iconSVG(id);
+    return svg ? '<span class="ic-chip cat-' + id + '">' + svg + '</span>' : id;
+  }
 
   function has(p, tag) { return (p.tags || []).indexOf(tag) !== -1; }
   function won(n) { return n.toLocaleString('ko-KR') + '원'; }
@@ -264,8 +303,8 @@
     return '<div class="plist">' + list.map(cardHTML).join('') + '</div>';
   }
 
-  function emptyHTML(emoji, title, body, ctaLabel, ctaTab) {
-    return '<div class="empty"><div class="em">' + emoji + '</div><b>' + esc(title) + '</b><p>' + body + '</p>' +
+  function emptyHTML(icon, title, body, ctaLabel, ctaTab) {
+    return '<div class="empty"><div class="em">' + (iconChip(icon) || icon) + '</div><b>' + esc(title) + '</b><p>' + body + '</p>' +
       (ctaLabel ? '<a class="cta" href="#' + ctaTab + '">' + esc(ctaLabel) + '</a>' : '') + '</div>';
   }
   function tukHTML() {
@@ -280,21 +319,16 @@
   function statsHTML() {
     return '<div class="stats">' +
       '<a class="stat" href="#all"><b>' + state.products.length + '</b><span>전체 상품</span></a>' +
-      '<a class="stat" href="#lowest"><b>' + countSection('lowest') + '</b><span>역대급 최저가</span></a>' +
-      '<a class="stat" href="#today"><b>' + countSection('today') + '</b><span>오늘의 핫딜</span></a>' +
+      '<a class="stat" href="#lowest"><b>' + countSection('lowest') + '</b><span>역대급 핫딜</span></a>' +
+      '<a class="stat" href="#today"><b>' + countSection('today') + '</b><span>오늘만 특가</span></a>' +
       '</div>';
   }
 
-  /* 3칸씩 놓고 맨 아랫줄이 2칸일 때는 가운데로 모은다 (11칸 → 3·3·3·2) */
+  /* 3칸씩 4줄 — 12칸이라 마지막 줄도 꽉 찬다 */
   function appGridHTML() {
-    var n = GRID_MENU.length;
-    var tail = n % 3;
-    return '<div class="appgrid">' + GRID_MENU.map(function (m, i) {
-      var cls = 'app' + (m.cls ? ' app-' + m.cls : '');
-      if (tail === 2 && i === n - 2) cls += ' tail-a';
-      if (tail === 2 && i === n - 1) cls += ' tail-b';
-      return '<a class="' + cls + '" href="#' + m.id + '">' +
-        '<span class="app-ic">' + catIcon(m.id, SECTIONS[m.id].emoji) + '</span>' +
+    return '<div class="appgrid">' + GRID_MENU.map(function (m) {
+      return '<a class="app cat-' + m.id + '" href="#' + m.id + '">' +
+        '<span class="app-ic">' + iconSVG(m.id) + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
     }).join('') + '</div>';
   }
@@ -348,7 +382,7 @@
     var newest = newestHTML();
     html += '<section class="sect"><div class="sect-head"><h2>🆕 최신 핫딜</h2>' + toggleHTML() + '</div>' +
       '<p class="sect-desc">새로 올린 상품부터 · 품절·종료는 흐리게 표시</p>' +
-      (newest.length ? listHTML(newest) : emptyHTML('🧺', '새로 올린 상품이 없어요', '상품을 올리면 여기에 먼저 보입니다.', '오늘의 핫딜 보기', 'today')) +
+      (newest.length ? listHTML(newest) : emptyHTML('🧺', '새로 올린 상품이 없어요', '상품을 올리면 여기에 먼저 보입니다.', '오늘만 특가 보기', 'today')) +
       '</section>';
 
     return html;
@@ -361,7 +395,7 @@
   function screenHeadHTML(tab) {
     var s = SECTIONS[tab];
     return '<div class="screen-head">' +
-      '<div class="sh-tx"><h2>' + catIcon(tab, s.emoji) + ' ' + esc(s.title) + '</h2>' +
+      '<div class="sh-tx"><h2>' + iconChip(tab) + ' ' + esc(s.title) + '</h2>' +
       (s.desc ? '<p>' + esc(s.desc) + '</p>' : '') + '</div>' + HOME_BTN + '</div>';
   }
 
@@ -395,7 +429,7 @@
       });
     }
     var list = s.match ? ps.filter(s.match) : [];
-    if (tab === 'menu' && state.menu) {
+    if (tab === 'eat' && state.menu) {
       list = list.filter(function (p) { return (p.menuGroups || []).indexOf(state.menu) !== -1; });
     }
     if (s.sort) list = list.slice().sort(s.sort);
@@ -415,14 +449,14 @@
 
     if (tab === 'toss') {
       var tossList = applyOff(state.products.filter(s.match));
-      html += toolbarHTML('토스 최저가 추천템', tossList.length);
+      html += toolbarHTML('토스 혜택·추천템', tossList.length);
       html += '<div class="sect-note">' + esc(s.note) + '</div>';
       html += '<div class="sect-note">※ 토스 최저가 추천템은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</div>';
       html += tukHTML();
       html += '<div class="gap"></div>';
-      html += tossList.length ? listHTML(tossList) : emptyHTML(catIcon('toss', '🔵'), '토스 최저가 추천템은 아직 비어 있어요',
+      html += tossList.length ? listHTML(tossList) : emptyHTML('toss', '토스 혜택·추천템은 아직 비어 있어요',
         '토스쇼핑 쉐어링크를 실제로 발급받은 상품만 올립니다.<br>지금은 툭(TUK)으로 토스쇼핑 적립부터 챙기세요.',
-        '오늘의 핫딜 보기', 'today');
+        '오늘만 특가 보기', 'today');
       return html;
     }
 
@@ -430,7 +464,7 @@
     groups.forEach(function (g) { total += applyOff(g.list).length; });
     html += toolbarHTML(s.title, total);
     if (s.note) html += '<div class="sect-note">' + esc(s.note) + '</div>';
-    if (tab === 'menu') html += menuStripHTML();
+    if (tab === 'eat') html += menuStripHTML();
 
     var anyRendered = false;
     groups.forEach(function (g) {
@@ -438,21 +472,21 @@
       var info = g.key ? CATS[g.key] : null;
       if (!list.length && !info) {
         if (tab === 'fresh') {
-          html += emptyHTML('🥬', '로켓프레시로 확인된 상품이 아직 없어요',
-            '로켓프레시 상품은 하루 만에 품절되기도 해서, 쿠팡에서 직접 확인한 것만 올립니다.<br>신선식품은 다이어트·건강식과 오늘 뭐 먹지? 코너에서 바로 볼 수 있어요.',
-            '가성비 추천 보기', 'value/kitchen');
+          html += emptyHTML('fresh', '로켓프레시로 확인된 상품이 아직 없어요',
+            '로켓프레시 상품은 하루 만에 품절되기도 해서, 쿠팡에서 직접 확인한 것만 올립니다.<br>신선식품은 건강·다이어트와 오늘 뭐 먹지? 코너에서 바로 볼 수 있어요.',
+            '가성비 꿀템 보기', 'value/kitchen');
           anyRendered = true;
         } else if (tab === 'lowest') {
-          html += emptyHTML('🔥', '역대급 최저가로 확인된 상품이 없어요',
-            '폴센트에서 60일·역대 최저가로 확인된 상품만 올립니다.<br>아직 확인된 게 없으면 비워 둡니다.', '오늘의 핫딜 보기', 'today');
+          html += emptyHTML('lowest', '역대급 핫딜로 확인된 상품이 없어요',
+            '폴센트에서 60일·역대 최저가로 확인된 상품만 올립니다.<br>아직 확인된 게 없으면 비워 둡니다.', '오늘만 특가 보기', 'today');
           anyRendered = true;
         } else if (tab === 'today') {
-          html += emptyHTML('⏰', '오늘 확인한 핫딜이 없어요',
-            '오늘 쿠팡에서 확인한 할인·골드박스 상품이 아직 없습니다.<br>역대급 최저가부터 둘러보세요.', '역대급 최저가 보기', 'lowest');
+          html += emptyHTML('today', '오늘 올린 특가가 없어요',
+            '오늘 쿠팡에서 확인한 할인·골드박스 상품이 아직 없습니다.<br>역대급 핫딜부터 둘러보세요.', '역대급 핫딜 보기', 'lowest');
           anyRendered = true;
         } else if (tab === 'review') {
-          html += emptyHTML('🏆', '리뷰 개수를 확인한 상품이 없어요',
-            '상품평 개수는 직접 확인한 것만 적습니다.', '오늘의 핫딜 보기', 'today');
+          html += emptyHTML('review', '할매 추천템이 아직 없어요',
+            '상품평 개수를 직접 확인한 상품만 추천템으로 올립니다.', '오늘만 특가 보기', 'today');
           anyRendered = true;
         }
         return;
@@ -571,7 +605,7 @@
     var same = location.hash === h && state.tab === v.tab && state.sub === v.sub && !state.menu && !state.q;
     state.tab = v.tab;
     state.sub = v.sub;
-    if (v.tab !== 'menu') state.menu = null;
+    if (v.tab !== 'eat') state.menu = null;
     if (v.tab !== 'search') { state.q = ''; syncSearchInput(); }
     record(same ? 'replace' : 'push');
     render();

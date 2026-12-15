@@ -2212,6 +2212,46 @@
       "soldOut": false,
       "ended": false,
       "new": true
+    },
+    {
+      "id": "p109",
+      "name": "려 청아 딥 클렌징 앤 쿨링 탈모증상완화 샴푸 시트러스향, 480ml, 1개",
+      "price": 8060,
+      "originalPrice": 19900,
+      "discount": 59,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/ju0LTfWK1Q",
+      "image": "assets/img/p109.webp",
+      "category": "hair",
+      "menuGroups": [],
+      "tip": "두피 열감·기름기 많은 날 — 쿨링 탈모증상완화 샴푸",
+      "reviewCount": null,
+      "tags": [
+        "today"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p110",
+      "name": "케라시스 데일리 두피 케어 샴푸, 1.5L, 2개",
+      "price": 13100,
+      "originalPrice": 23200,
+      "discount": 43,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/ju0NsFQwFg",
+      "image": "assets/img/p110.webp",
+      "category": "hair",
+      "menuGroups": [],
+      "tip": "1.5L 두 통 — 온 가족이 오래 쓰는 대용량 두피 케어",
+      "reviewCount": null,
+      "tags": [
+        "today"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     }
   ]
 }
