@@ -356,6 +356,24 @@
       "new": false
     },
     {
+      "id": "p097",
+      "name": "업소용 전기튀김기 자동승강 14L 1구 · 220V 3500W",
+      "price": 463600,
+      "originalPrice": 545400,
+      "discount": 14,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juIXuWumlg",
+      "image": "assets/img/p097.webp",
+      "category": "restaurant",
+      "menuGroups": [],
+      "tip": "혼자 돌리는 매장 작업 동선을 줄여줄 14L 자동 승강 (전용 회로 확인)",
+      "reviewCount": null,
+      "tags": [],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
       "id": "p048",
       "name": "대천김 재래김 22g 10봉",
       "price": null,
