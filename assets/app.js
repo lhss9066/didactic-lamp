@@ -12,8 +12,15 @@
       '<path fill="#0064FF" d="m16.423 6.31c2.072-.908 4.146-1.522 6.155-1.879.34-.065.631.226.568.549l-1.392 6.511c6.721-1.036 12.503.745 14.284 4.94 2.382 5.603-3.238 13.328-12.552 17.264-2.088.892-4.162 1.506-6.171 1.862-.34.065-.615-.226-.552-.549l1.376-6.495c-6.721 1.036-12.503-.761-14.284-4.94-2.363-5.603 3.257-13.328 12.569-17.264z"/>' +
     '</svg>';
 
-  /* 카테고리 아이콘 — 12칸 모두 같은 굵기(선 2px·둥근 끝)의 선 아이콘으로 통일하고
-     칸 색만 카테고리별 파스텔로 바꾼다 (2026-12-15 12개 개편) */
+  /* 카테고리 아이콘 — 사용자가 그려 보낸 할매 캐릭터 아이콘 11종(cat_01~cat_11.webp)을 그대로 쓰고,
+     12번 토스 칸만 같은 규격의 둥근 사각 박스 안에 토스 공식 심볼을 넣는다 (2026-12-15 최종 적용).
+     아래 선 아이콘 세트는 캐릭터 그림이 없는 칸(전체 상품·새 상품 등)의 대체용으로만 남긴다. */
+  var CAT_IMG = {
+    lowest: 'cat_01', today: 'cat_02', review: 'cat_03', value: 'cat_04',
+    owner: 'cat_05', eat: 'cat_06', diet: 'cat_07', beauty: 'cat_08',
+    hair: 'cat_09', solo: 'cat_10', pet: 'cat_11'
+  };
+
   var ICONS = {
     lowest: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
     today: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 2"/>',
@@ -199,10 +206,17 @@
   var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null };
 
   /* 아이콘: 12칸 모두 같은 선 아이콘 세트(토스만 공식 심볼) */
-  function catIcon(id) { return iconSVG(id); }
+  function catIcon(id) {
+    if (id === 'toss') return TOSS_SYMBOL;
+    var f = CAT_IMG[id];
+    if (!f) return iconSVG(id);
+    return '<img class="ic-cat" src="assets/img/' + f + '.webp" alt="" width="116" height="116" decoding="async">';
+  }
   function iconChip(id) {
-    var svg = iconSVG(id);
-    return svg ? '<span class="ic-chip cat-' + id + '">' + svg + '</span>' : id;
+    var icon = catIcon(id);
+    if (!icon) return id;
+    var mod = id === 'toss' ? ' ic-chip-toss' : (CAT_IMG[id] ? ' ic-chip-img' : '');
+    return '<span class="ic-chip' + mod + ' cat-' + id + '">' + icon + '</span>';
   }
 
   function has(p, tag) { return (p.tags || []).indexOf(tag) !== -1; }
@@ -328,7 +342,7 @@
   function appGridHTML() {
     return '<div class="appgrid">' + GRID_MENU.map(function (m) {
       return '<a class="app cat-' + m.id + '" href="#' + m.id + '">' +
-        '<span class="app-ic">' + iconSVG(m.id) + '</span>' +
+        '<span class="app-ic' + (m.id === 'toss' ? ' app-ic-toss' : '') + '">' + catIcon(m.id) + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
     }).join('') + '</div>';
   }

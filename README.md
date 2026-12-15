@@ -7,7 +7,7 @@ GitHub에 파일을 올리면 Cloudflare Pages가 자동으로 새 사이트를 
 index.html            화면 틀 (손으로 고칠 일 거의 없음)
 assets/style.css      디자인 (색·글씨 크기)
 assets/app.js         검색·탭·품절 표시 기능·12개 카테고리 설정
-assets/img/           상품 사진 (p001.webp~ , menu_01~05.webp) + 대표 로고(halmae-logo.webp)
+assets/img/           상품 사진 (p001.webp~ , menu_01~05.webp) + 대표 로고(halmae-logo.webp) + 카테고리 아이콘(cat_01~cat_11.webp)
 data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바뀝니다
 ```
 
