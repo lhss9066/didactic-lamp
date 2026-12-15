@@ -14,9 +14,10 @@
     household:  { label: '주부 살림',          group: 'living', desc: '주방세제·고무장갑·정리함 — 아껴도 아까운 살림살이' },
     season:     { label: '계절·방한',          group: 'living', desc: '방한용품·가습기·김치통 — 이번 겨울 쓸 것' },
     diet:       { label: '다이어트·건강식',     group: 'living', desc: '1회 섭취 가격으로 따져 봤다 — 감량 효과는 약속하지 않는다' },
-    beauty:     { label: '뷰티·스킨케어',       group: 'living', desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교' },
+    beauty:     { label: '할매 예뻐지는 습관',    group: 'living', desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교' },
     menu:       { label: '오늘 뭐 먹지?',      group: 'living', desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴' },
-    toss:       { label: '토스 추천템',        group: 'toss', desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품' }
+    pet:        { label: '반려동물',           group: 'living', desc: '강아지·고양이 사료와 용품 — 확인한 상품만' },
+    toss:       { label: '토스 최저가 추천템',   group: 'toss', desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품' }
   };
 
   var OWNER_SUBS = ['all', 'owner', 'cafe', 'restaurant'];
@@ -83,7 +84,7 @@
       match: function (p) { return p.category === 'diet'; }
     },
     beauty: {
-      emoji: '💄', title: '뷰티·스킨케어',
+      emoji: '💄', title: '할매 예뻐지는 습관',
       desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교',
       match: function (p) { return p.category === 'beauty'; }
     },
@@ -110,15 +111,21 @@
       note: '로켓프레시 여부는 상품마다 쿠팡에서 직접 확인한 것만 적습니다',
       match: function (p) { return has(p, 'fresh'); }
     },
+    pet: {
+      emoji: '🐾', title: '반려동물',
+      desc: '강아지·고양이 사료와 용품 — 할매가 직접 확인한 상품만 모았습니다',
+      note: '확인한 상품만 올립니다 · 품절·종료된 상품은 흐리게 표시되고 맨 뒤로 갑니다',
+      match: function (p) { return p.category === 'pet' || has(p, 'pet'); }
+    },
     toss: {
-      emoji: '🔵', title: '토스 추천템',
+      emoji: '🔵', title: '토스 최저가 추천템',
       desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품만 모았습니다',
-      note: '쉐어링크를 실제로 발급받은 상품만 올립니다 · 가격은 토스 앱에서 확인됩니다',
+      note: '쉐어링크를 실제로 발급받은 상품만 올립니다 · 토스에서 가격이 확인되지 않는 상품은 \'가격은 토스에서 확인\'으로 적습니다',
       match: function (p) { return p.platform === 'toss'; }
     }
   };
 
-  /* 홈 3×3 카테고리 칸 (2026-12-15 최종 확정) */
+  /* 홈 카테고리 칸 — 기존 9칸 + 10번 반려동물 + 11번 토스 최저가 추천템 (2026-12-15) */
   var GRID_MENU = [
     { id: 'lowest', label: '역대급 최저가' },
     { id: 'today', label: '오늘의 핫딜' },
@@ -127,8 +134,10 @@
     { id: 'owner', label: '사장님 필수템' },
     { id: 'menu', label: '오늘 뭐 먹지?' },
     { id: 'diet', label: '다이어트·건강식' },
-    { id: 'beauty', label: '뷰티·스킨케어' },
-    { id: 'solo', label: '자취생 필수·절약템' }
+    { id: 'beauty', label: '할매 예뻐지는 습관' },
+    { id: 'solo', label: '자취생 필수·절약템' },
+    { id: 'pet', label: '반려동물', cls: 'pet' },
+    { id: 'toss', label: '토스 최저가 추천템', cls: 'toss' }
   ];
 
   /* 하단 고정 탭바 */
@@ -266,9 +275,15 @@
       '</div>';
   }
 
+  /* 3칸씩 놓고 맨 아랫줄이 2칸일 때는 가운데로 모은다 (11칸 → 3·3·3·2) */
   function appGridHTML() {
-    return '<div class="appgrid">' + GRID_MENU.map(function (m) {
-      return '<a class="app" href="#' + m.id + '">' +
+    var n = GRID_MENU.length;
+    var tail = n % 3;
+    return '<div class="appgrid">' + GRID_MENU.map(function (m, i) {
+      var cls = 'app' + (m.cls ? ' app-' + m.cls : '');
+      if (tail === 2 && i === n - 2) cls += ' tail-a';
+      if (tail === 2 && i === n - 1) cls += ' tail-b';
+      return '<a class="' + cls + '" href="#' + m.id + '">' +
         '<span class="app-ic">' + SECTIONS[m.id].emoji + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
     }).join('') + '</div>';
@@ -309,18 +324,9 @@
       '<span class="tb-btn">툭 적립 시작하기 →</span></a>';
   }
 
-  /* 토스 추천템 — 3×3 그리드(9칸)는 그대로 두고, 그 아래 한 줄로만 붙인다 */
-  function tossEntryHTML() {
-    var n = countSection('toss');
-    return '<a class="toss-entry" href="#toss">' +
-      '<span class="te-ic" aria-hidden="true">🔵</span>' +
-      '<span class="te-tx"><b>토스 추천템</b>' +
-      '<span>토스쇼핑 쉐어링크로 할매가 직접 발급한 상품만</span></span>' +
-      '<span class="te-n">' + (n ? n + '개' : '보기') + ' ›</span></a>';
-  }
-
   function homeHTML() {
-    var html = statsHTML() + appGridHTML() + tossEntryHTML() + tukBannerHTML();
+    /* 토스 추천템은 위 아이콘 칸(11번)으로 올라갔다 — 아래 한 줄 배너는 중복이라 두지 않는다 */
+    var html = statsHTML() + appGridHTML() + tukBannerHTML();
 
     var pop = popularHTML();
     if (pop.length) {
@@ -399,12 +405,12 @@
 
     if (tab === 'toss') {
       var tossList = applyOff(state.products.filter(s.match));
-      html += toolbarHTML('토스 추천템', tossList.length);
+      html += toolbarHTML('토스 최저가 추천템', tossList.length);
       html += '<div class="sect-note">' + esc(s.note) + '</div>';
-      html += '<div class="sect-note">※ 토스 추천템은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</div>';
+      html += '<div class="sect-note">※ 토스 최저가 추천템은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</div>';
       html += tukHTML();
       html += '<div class="gap"></div>';
-      html += tossList.length ? listHTML(tossList) : emptyHTML('🔵', '토스 추천템은 아직 비어 있어요',
+      html += tossList.length ? listHTML(tossList) : emptyHTML('🔵', '토스 최저가 추천템은 아직 비어 있어요',
         '토스쇼핑 쉐어링크를 실제로 발급받은 상품만 올립니다.<br>지금은 툭(TUK)으로 토스쇼핑 적립부터 챙기세요.',
         '오늘의 핫딜 보기', 'today');
       return html;

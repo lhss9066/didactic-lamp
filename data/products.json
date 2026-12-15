@@ -104,11 +104,13 @@
       "platform": "toss",
       "url": "https://toss.shopping/_m/BumbrRxa",
       "image": "assets/img/t006.webp",
-      "category": "toss",
+      "category": "pet",
       "menuGroups": [],
       "tip": "기능성 사료 3위 — 평점 4.8·리뷰 1,137, 하림펫푸드 공식",
       "reviewCount": 1137,
-      "tags": [],
+      "tags": [
+        "pet"
+      ],
       "soldOut": false,
       "ended": false,
       "new": true
@@ -2170,6 +2172,46 @@
       "soldOut": false,
       "ended": false,
       "new": false
+    },
+    {
+      "id": "p107",
+      "name": "탐사 전연령 강아지 더 클래식 사료, 5kg, 1개, 가수분해 닭",
+      "price": 10160,
+      "originalPrice": 14000,
+      "discount": 27,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juZxu5atVc",
+      "image": "assets/img/p107.webp",
+      "category": "pet",
+      "menuGroups": [],
+      "tip": "쿠팡 PB 탐사 전연령 사료 — 가수분해 닭 5kg, 어른 강아지 기본 사료",
+      "reviewCount": null,
+      "tags": [
+        "pet"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p108",
+      "name": "탐사 가는 입자 고양이 두부모래 1.5mm, 10L, 3팩, 오리지널",
+      "price": 15990,
+      "originalPrice": 26900,
+      "discount": 40,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juZyPVrO0a",
+      "image": "assets/img/p108.webp",
+      "category": "pet",
+      "menuGroups": [],
+      "tip": "가는 입자 두부모래 10L 3팩 — 매달 다시 사는 모래, 먼지 적은 타입",
+      "reviewCount": null,
+      "tags": [
+        "pet"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     }
   ]
 }
