@@ -996,6 +996,84 @@
       "new": false
     },
     {
+      "id": "p098",
+      "name": "라라스윗 바닐라빈 아이스밀크 474ml (냉동)",
+      "price": 5900,
+      "originalPrice": 11900,
+      "discount": 50,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juO3Q8bqRE",
+      "image": "assets/img/p098.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "474ml 큰 통이 5,900원, 60일 최저가 찍었다",
+      "reviewCount": null,
+      "tags": [
+        "lowest"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p099",
+      "name": "라라스윗 생우유 모나카 아이스크림 140ml 4개입 (냉동)",
+      "price": 6690,
+      "originalPrice": null,
+      "discount": null,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juO8Jccav6",
+      "image": "assets/img/p099.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "한 개 1,673원, 4개입이라 부담 없다",
+      "reviewCount": null,
+      "tags": [],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p102",
+      "name": "맛있닭 스팀 닭가슴살 오리지널 100g 6팩 (냉동)",
+      "price": 14400,
+      "originalPrice": null,
+      "discount": null,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juPinYtvEa",
+      "image": "assets/img/p102.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "100g 2,400원, 전자레인지 1분이면 한 끼 끝",
+      "reviewCount": null,
+      "tags": [
+        "lowest"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p100",
+      "name": "곰곰 무항생제 인증 닭가슴살 400g (냉장)",
+      "price": 4900,
+      "originalPrice": 7190,
+      "discount": 31,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juO6vExMfQ",
+      "image": "assets/img/p100.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "100g에 1,225원, 무항생제라 더 반갑다",
+      "reviewCount": null,
+      "tags": [
+        "today"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
       "id": "p095",
       "name": "락토핏 다이어트 유산균 60p 120g",
       "price": 13670,
@@ -1216,6 +1294,26 @@
       "soldOut": false,
       "ended": false,
       "new": false
+    },
+    {
+      "id": "p101",
+      "name": "아벤느 시칼파트 플러스 SOS 크림 100ml",
+      "price": 18000,
+      "originalPrice": 30000,
+      "discount": 40,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juPawZk4VE",
+      "image": "assets/img/p101.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "손 트는 철엔 100ml 큰 걸로 넉넉히 바르자",
+      "reviewCount": null,
+      "tags": [
+        "today"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     },
     {
       "id": "p091",
