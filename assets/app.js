@@ -23,17 +23,18 @@
 
   /* 오늘 뭐 먹지? — 배달·첫 장보기·1회 원가를 섞지 않고 따로 적는다 (2026-12-13 조사 기준) */
   var MENU_INFO = [
-    { label: '① 마라탕', delivery: '20,000~30,000원', first: '22,500원', one: '약 5,600원' },
-    { label: '② 족발·보쌈', delivery: '33,000~41,000원', first: '39,200원', one: '약 10,000원' },
-    { label: '③ 치킨', delivery: '23,000~30,000원', first: '33,640원', one: '약 6,300원' },
-    { label: '④ 삼겹살 한상', delivery: '28,000~35,000원', first: '25,870원', one: '약 6,650원' },
-    { label: '⑤ 돈까스', delivery: '21,000~28,000원', first: '22,500원', one: '약 6,200원' }
+    { label: '① 마라탕', photo: 'menu_01', alt: '마라탕 완성 사진', delivery: '20,000~30,000원', first: '22,500원', one: '약 5,600원' },
+    { label: '② 족발·보쌈', photo: 'menu_02', alt: '족발·보쌈 완성 사진', delivery: '33,000~41,000원', first: '39,200원', one: '약 10,000원' },
+    { label: '③ 치킨', photo: 'menu_03', alt: '치킨 완성 사진', delivery: '23,000~30,000원', first: '33,640원', one: '약 6,300원' },
+    { label: '④ 삼겹살 한상', photo: 'menu_04', alt: '삼겹살 한상 완성 사진', delivery: '28,000~35,000원', first: '25,870원', one: '약 6,650원' },
+    { label: '⑤ 돈까스', photo: 'menu_05', alt: '돈까스 완성 사진', delivery: '21,000~28,000원', first: '22,500원', one: '약 6,200원' }
   ];
 
   function menuStripHTML() {
     return '<div class="menus">' + MENU_INFO.map(function (m) {
       var on = state.menu === m.label;
       return '<button type="button" class="menu-card' + (on ? ' on' : '') + '" data-menu="' + esc(m.label) + '">' +
+        '<img class="m-photo" src="assets/img/' + m.photo + '.webp" alt="' + esc(m.alt) + '" loading="lazy" decoding="async" width="800" height="600">' +
         '<b>' + esc(m.label) + '</b>' +
         '<span class="m-line">배달 <em>' + m.delivery + '</em></span>' +
         '<span class="m-line">첫 장보기 ' + m.first + '</span>' +
@@ -311,13 +312,14 @@
   }
 
   /* ---------- 화면 상단 ---------- */
+  /* 코너 화면마다 눈에 보이는 '← 홈' 버튼 (인앱 브라우저에서도 바로 홈으로) */
+  var HOME_BTN = '<button class="back-home" type="button" data-back aria-label="홈으로">← 홈</button>';
+
   function screenHeadHTML(tab) {
     var s = SECTIONS[tab];
-    var back = TABBAR.some(function (t) { return t.id === tab; }) ? '' :
-      '<button class="back" type="button" data-back aria-label="뒤로">‹</button>';
-    return '<div class="screen-head">' + back +
+    return '<div class="screen-head">' +
       '<div class="sh-tx"><h2>' + s.emoji + ' ' + esc(s.title) + '</h2>' +
-      (s.desc ? '<p>' + esc(s.desc) + '</p>' : '') + '</div></div>';
+      (s.desc ? '<p>' + esc(s.desc) + '</p>' : '') + '</div>' + HOME_BTN + '</div>';
   }
 
   function subsHTML(tab) {
@@ -433,8 +435,8 @@
     var q = state.q;
     if (!q) {
       var hot = offLast(state.products.filter(SECTIONS.lowest.match)).slice(0, 4);
-      return '<div class="screen-head"><button class="back" type="button" data-back aria-label="뒤로">‹</button>' +
-        '<div class="sh-tx"><h2>🔎 상품 검색</h2><p>상품 이름·할매 한 줄로 찾아보세요</p></div></div>' +
+      return '<div class="screen-head">' +
+        '<div class="sh-tx"><h2>🔎 상품 검색</h2><p>상품 이름·할매 한 줄로 찾아보세요</p></div>' + HOME_BTN + '</div>' +
         '<div class="kw"><span class="kw-lb">자주 찾는 말</span>' +
         KEYWORDS.map(function (k) {
           return '<button class="chip" type="button" data-kw="' + esc(k) + '">' + esc(k) + '</button>';
@@ -442,8 +444,8 @@
         '<section class="sect"><div class="sect-head"><h2>🔥 지금 많이 보는 상품</h2></div>' + listHTML(hot) + '</section>';
     }
     var found = applyOff(state.products.filter(function (p) { return matchesQuery(p, q); }));
-    return '<div class="screen-head"><button class="back" type="button" data-back aria-label="뒤로">‹</button>' +
-      '<div class="sh-tx"><h2>🔎 "' + esc(q) + '" 검색 결과</h2></div></div>' +
+    return '<div class="screen-head">' +
+      '<div class="sh-tx"><h2>🔎 "' + esc(q) + '" 검색 결과</h2></div>' + HOME_BTN + '</div>' +
       toolbarHTML('검색 결과', found.length) +
       (found.length ? listHTML(found) : emptyHTML('🔍', '찾는 상품이 없어요',
         '다른 말로 한 번 더 찾아보세요 (예: 세제, 물티슈, 마라탕)', '오늘의 핫딜 보기', 'today'));
@@ -470,22 +472,64 @@
     var main = document.getElementById('main');
     main.innerHTML = bodyFor();
     renderTabbar();
-    var subs = document.getElementById('subs');
-    var active = subs && subs.querySelector('[aria-pressed="true"]');
-    if (active) subs.scrollLeft = Math.max(0, active.offsetLeft - (subs.clientWidth - active.offsetWidth) / 2);
+    centerSubs();
     window.scrollTo(0, 0);
   }
 
-  function go(tab, sub) {
+  /* 서브 필터만 바꿀 때: 스크롤 위치를 지키며 그 자리에서 다시 그린다 */
+  function renderSectionInPlace() {
+    document.getElementById('main').innerHTML = sectionHTML(state.tab);
+    centerSubs();
+  }
+
+  function centerSubs() {
+    var subs = document.getElementById('subs');
+    var active = subs && subs.querySelector('[aria-pressed="true"]');
+    if (active) subs.scrollLeft = Math.max(0, active.offsetLeft - (subs.clientWidth - active.offsetWidth) / 2);
+  }
+
+  /* ---------- 주소(해시)와 history — 뒤로가기가 사이트를 나가지 않게 ---------- */
+  var HOME_HASH = '#home';
+
+  function normalize(tab, sub) {
     var parts = String(tab || '').split('/');
-    tab = parts[0] || 'home';
-    tab = ALIAS[tab] || tab;
-    if (tab !== 'home' && tab !== 'search' && !SECTIONS[tab]) tab = 'home';
-    state.tab = tab;
-    state.sub = (SECTIONS[tab] && SECTIONS[tab].subs) ? (parts[1] || 'all') : 'all';
-    if (tab !== 'menu') state.menu = null;
-    if (tab !== 'search') { state.q = ''; syncSearchInput(); }
-    if (location.hash !== '#' + tab) history.replaceState(null, '', '#' + tab);
+    var t = parts[0] || 'home';
+    t = ALIAS[t] || t;
+    if (t !== 'home' && t !== 'search' && !SECTIONS[t]) t = 'home';
+    var want = sub || parts[1] || '';
+    var s = 'all';
+    if (t !== 'home' && t !== 'search' && SECTIONS[t] && SECTIONS[t].subs &&
+        want && SECTIONS[t].subs.indexOf(want) !== -1) s = want;
+    return { tab: t, sub: s };
+  }
+
+  function hashOf(tab, sub) {
+    if (!tab || tab === 'home') return HOME_HASH;
+    if (tab === 'search') return '#search';
+    if (SECTIONS[tab] && SECTIONS[tab].subs && sub && sub !== 'all') return '#' + tab + '/' + sub;
+    return '#' + tab;
+  }
+
+  function snapshot() {
+    return { tab: state.tab, sub: state.sub, menu: state.menu, q: state.q, prevTab: state.prevTab };
+  }
+
+  function record(mode) {
+    var h = hashOf(state.tab, state.sub);
+    var s = snapshot();
+    if (mode === 'push') history.pushState(s, '', h);
+    else history.replaceState(s, '', h);
+  }
+
+  function go(tab, sub) {
+    var v = normalize(tab, sub);
+    var h = hashOf(v.tab, v.sub);
+    var same = location.hash === h && state.tab === v.tab && state.sub === v.sub && !state.menu && !state.q;
+    state.tab = v.tab;
+    state.sub = v.sub;
+    if (v.tab !== 'menu') state.menu = null;
+    if (v.tab !== 'search') { state.q = ''; syncSearchInput(); }
+    record(same ? 'replace' : 'push');
     render();
   }
 
@@ -504,12 +548,11 @@
     document.getElementById('tagline').textContent = data.tagline || '할매가 매일 가격 보고 싼 것만 추렸어요';
     document.getElementById('updated').textContent = data.updatedAt ? '최근 정리: ' + data.updatedAt : '';
 
-    var hash = (location.hash || '').replace('#', '');
-    var hparts = hash.split('/');
-    var htab = ALIAS[hparts[0]] || hparts[0];
-    state.tab = (htab && (htab === 'home' || htab === 'search' || SECTIONS[htab])) ? htab : 'home';
-    state.sub = hparts[1] || 'all';
-    if (location.hash && '#' + htab !== location.hash) history.replaceState(null, '', '#' + htab);
+    var v0 = normalize((location.hash || '').replace('#', ''));
+    state.tab = v0.tab;
+    state.sub = v0.sub;
+    /* 첫 화면도 history 한 칸으로 남긴다 — 첫 화면에서 뒤로가기를 누르면 사이트를 나가는 게 맞다 */
+    record('replace');
     try { state.hideOff = localStorage.getItem('hideOff') === '1'; } catch (e) {}
 
     /* 코너·서브·뒤로 */
@@ -517,14 +560,9 @@
       var t = e.target;
       var sub = t.closest('[data-sub]');
       if (sub) {
-        state.sub = sub.dataset.sub;
-        document.getElementById('main').innerHTML = sectionHTML(state.tab);
-        document.querySelectorAll('[data-sub]').forEach(function (b) {
-          b.setAttribute('aria-pressed', String(b.dataset.sub === state.sub));
-        });
-        var subs = document.getElementById('subs');
-        var active = subs.querySelector('[aria-pressed="true"]');
-        if (active) subs.scrollLeft = Math.max(0, active.offsetLeft - (subs.clientWidth - active.offsetWidth) / 2);
+        var wantSub = sub.dataset.sub;
+        if (wantSub !== state.sub) { state.sub = wantSub; record('push'); }
+        renderSectionInPlace();
         return;
       }
       if (t.closest('[data-back]')) { go('home'); return; }
@@ -532,7 +570,8 @@
       if (menuBtn) {
         var mk = menuBtn.dataset.menu;
         state.menu = (state.menu === mk) ? null : mk;
-        document.getElementById('main').innerHTML = sectionHTML(state.tab);
+        record('replace');
+        renderSectionInPlace();
         return;
       }
       if (t.closest('[data-search-open]')) {
@@ -550,7 +589,7 @@
         state.tab = 'search';
         state.q = kw.dataset.kw;
         document.getElementById('q-clear').hidden = false;
-        history.replaceState(null, '', '#search');
+        record('replace');
         render();
         return;
       }
@@ -583,11 +622,13 @@
       timer = setTimeout(function () {
         var q = input.value.trim();
         if (q === state.q) return;
-        if (q && state.tab !== 'search') state.prevTab = state.tab;
+        var fresh = q && state.tab !== 'search';
+        if (fresh) state.prevTab = state.tab;
         state.q = q;
         state.tab = q ? 'search' : (state.prevTab || 'home');
         if (!q) input.value = '';
-        history.replaceState(null, '', '#' + state.tab);
+        /* 검색을 처음 시작할 때만 history를 새로 쌓고, 글자를 고치는 동안은 같은 칸을 갱신 */
+        record(fresh ? 'push' : 'replace');
         render();
       }, 180);
     });
@@ -595,14 +636,40 @@
       input.value = ''; clear.hidden = true;
       state.q = '';
       state.tab = state.prevTab || 'home';
-      history.replaceState(null, '', '#' + state.tab);
+      record('replace');
       render();
       input.focus();
     });
 
+    function applySnapshot(s) {
+      state.tab = s.tab;
+      state.sub = s.sub || 'all';
+      state.menu = s.menu || null;
+      state.q = s.q || '';
+      state.prevTab = s.prevTab || 'home';
+      syncSearchInput();
+      render();
+    }
+
+    /* 폰 뒤로가기: 사이트 밖으로 나가지 않고 그 화면(모르면 홈)으로 돌아온다 */
+    function restore(st) {
+      closeSheet();
+      if (st && typeof st === 'object' && st.tab) { applySnapshot(st); return; }
+      var v = normalize((location.hash || '').replace('#', ''));
+      if (v.tab === state.tab && v.sub === state.sub && !state.menu && !state.q) return;
+      state.tab = v.tab;
+      state.sub = v.sub;
+      state.menu = null;
+      state.q = '';
+      syncSearchInput();
+      render();
+      record('replace');
+    }
+
+    window.addEventListener('popstate', function (e) { restore(e.state); });
     window.addEventListener('hashchange', function () {
-      var h = (location.hash || '').replace('#', '');
-      if (h.split('/')[0] !== state.tab) go(h);
+      if ((location.hash || '') === hashOf(state.tab, state.sub)) return;
+      restore(null);
     });
 
     document.addEventListener('keydown', function (e) {
