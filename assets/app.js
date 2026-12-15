@@ -287,7 +287,7 @@
     }
 
     var total = 0;
-    groups.forEach(function (g) { total += g.list.length; });
+    groups.forEach(function (g) { total += applyOff(g.list).length; });
 
     if (tab !== 'owner' && tab !== 'living') {
       html += '<div class="toolbar"><span class="result">' + esc(s.title) + ' · <b>' + total + '</b>개</span>' + toggleHTML() + '</div>';
