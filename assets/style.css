@@ -35,11 +35,7 @@ button{font:inherit;cursor:pointer}
 }
 
 /* 헤더 */
-.site-head{
-  position:sticky;top:0;z-index:30;background:rgba(255,251,245,.96);
-  backdrop-filter:saturate(140%) blur(8px);
-  border-bottom:1px solid var(--line);
-}
+.site-head{background:var(--cream)}
 .head-inner{padding:12px 14px 8px}
 .brand{display:flex;align-items:center;gap:10px}
 .brand-mark{
@@ -62,10 +58,16 @@ button{font:inherit;cursor:pointer}
 .search input::placeholder{color:#a9a2b3}
 .search input::-webkit-search-cancel-button{display:none}
 #q-clear{border:0;background:var(--lilac);color:var(--purple);width:22px;height:22px;border-radius:50%;font-size:12px;display:grid;place-items:center;padding:0}
+#q-clear[hidden]{display:none}
 
-/* 코너 탭 */
+/* 코너 탭 (스크롤해도 위에 붙어 있음) */
+.tabsbar{
+  position:sticky;top:0;z-index:30;background:rgba(255,251,245,.97);
+  backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line);
+  padding-top:6px;
+}
 .tabs{
-  display:flex;gap:7px;overflow-x:auto;padding:4px 14px 10px;
+  display:flex;gap:7px;overflow-x:auto;padding:2px 14px 9px;
   scrollbar-width:none;-webkit-overflow-scrolling:touch;
 }
 .tabs::-webkit-scrollbar{display:none}
