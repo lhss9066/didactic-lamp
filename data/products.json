@@ -6,6 +6,26 @@
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
   "products": [
     {
+      "id": "p106",
+      "name": "코멧 비닐봉투 30L 200개",
+      "price": 10300,
+      "originalPrice": 25180,
+      "discount": 59,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juRN6fCJae",
+      "image": "assets/img/p106.webp",
+      "category": "owner",
+      "menuGroups": [],
+      "tip": "매장 쓰레기봉투는 30L 200매가 단가가 제일 낮다",
+      "reviewCount": null,
+      "tags": [
+        "lowest"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
       "id": "p023",
       "name": "아이깨끗해 항균 폼 핸드솝 490ml 3개",
       "price": null,
@@ -149,6 +169,26 @@
       "category": "owner",
       "menuGroups": [],
       "tip": "화장실 손 닦을 일 많은 매장은 5000매 한 박스가 제일 싸다",
+      "reviewCount": null,
+      "tags": [
+        "lowest"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p105",
+      "name": "스카치브라이트 3M 버블버블 일회용 롤 수세미 28개입 2개",
+      "price": 7990,
+      "originalPrice": 19800,
+      "discount": 59,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/juRKfrXmIS",
+      "image": "assets/img/p105.webp",
+      "category": "cafe",
+      "menuGroups": [],
+      "tip": "한 장씩 뜯어 쓰니 수세미 냄새 걱정이 없다",
       "reviewCount": null,
       "tags": [
         "lowest"
