@@ -98,7 +98,17 @@
   };
 
   /* 홈 3×3 카테고리 칸 */
-  var GRID_MENU = ['owner', 'hot', 'goldbox', 'fresh', 'timing', 'review', 'toss', 'living', 'search'];
+  var GRID_MENU = [
+    { id: 'owner', label: '사장님 추천템' },
+    { id: 'hot', label: '초특급 핫딜' },
+    { id: 'goldbox', label: '골드박스' },
+    { id: 'fresh', label: '로켓프레시' },
+    { id: 'timing', label: '지금이 타이밍' },
+    { id: 'review', label: '리뷰 베스트' },
+    { id: 'toss', label: '토스 핫딜' },
+    { id: 'living', label: '살림·생활' },
+    { id: 'search', label: '상품 검색' }
+  ];
 
   /* 하단 고정 탭바 */
   var TABBAR = [
@@ -201,15 +211,14 @@
   }
 
   function appGridHTML() {
-    return '<div class="appgrid">' + GRID_MENU.map(function (id) {
-      if (id === 'search') {
+    return '<div class="appgrid">' + GRID_MENU.map(function (m) {
+      if (m.id === 'search') {
         return '<button class="app" type="button" data-search-open>' +
-          '<span class="app-ic">🔎</span><span class="app-lb">상품 검색</span></button>';
+          '<span class="app-ic">🔎</span><span class="app-lb">' + esc(m.label) + '</span></button>';
       }
-      var s = SECTIONS[id];
-      return '<a class="app" href="#' + id + '">' +
-        '<span class="app-ic">' + s.emoji + '</span><span class="app-lb">' +
-        esc(id === 'living' ? '살림·생활' : (id === 'owner' ? '사장님 추천템' : s.title)) + '</span></a>';
+      return '<a class="app" href="#' + m.id + '">' +
+        '<span class="app-ic">' + SECTIONS[m.id].emoji + '</span>' +
+        '<span class="app-lb">' + esc(m.label) + '</span></a>';
     }).join('') + '</div>';
   }
 
@@ -379,12 +388,12 @@
 
   /* ---------- 하단 탭바 ---------- */
   function renderTabbar() {
-    document.getElementById('tabbar').innerHTML = TABBAR.map(function (t) {
+    document.getElementById('tabbar').innerHTML = '<div class="tabbar-in">' + TABBAR.map(function (t) {
       var on = state.tab === t.id;
       return '<a href="#' + t.id + '"' + (on ? ' aria-current="page"' : '') + '>' +
         '<span class="tb-ic" aria-hidden="true">' + t.emoji + '</span>' +
         '<span class="tb-lb">' + esc(t.label) + '</span></a>';
-    }).join('');
+    }).join('') + '</div>';
   }
 
   /* ---------- 렌더 ---------- */

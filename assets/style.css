@@ -281,11 +281,14 @@ img{max-width:100%}
 /* 하단 고정 탭바 */
 .tabbar{
   position:fixed;left:0;right:0;bottom:0;z-index:40;
-  display:grid;grid-template-columns:repeat(5,1fr);
   background:rgba(255,251,245,.97);backdrop-filter:saturate(160%) blur(10px);
   border-top:1px solid var(--line);
   padding:6px 0 calc(6px + env(safe-area-inset-bottom));
   box-shadow:0 -2px 14px rgba(108,74,182,.06);
+}
+.tabbar-in{
+  display:grid;grid-template-columns:repeat(5,1fr);
+  max-width:520px;margin:0 auto;
 }
 .tabbar a{
   display:flex;flex-direction:column;align-items:center;gap:2px;
