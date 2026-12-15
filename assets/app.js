@@ -198,6 +198,8 @@
       var label = key === 'all' ? '전체' : CATS[key].label;
       return '<button class="chip" data-sub="' + key + '" aria-pressed="' + (state.sub === key) + '">' + esc(label) + '</button>';
     }).join('');
+    var active = box.querySelector('[aria-pressed="true"]');
+    if (active) box.scrollLeft = Math.max(0, active.offsetLeft - (box.clientWidth - active.offsetWidth) / 2);
   }
 
   /* ---------- 홈 ---------- */
@@ -292,7 +294,7 @@
 
     if (tab === 'toss') {
       var tossList = applyOff(state.products.filter(s.match));
-      html += '<div class="toolbar"><span class="result">토스 핫딜 · <b>' + tossList.length + '</b>개</span>' + toggleHTML() + '</div>';
+      html += '<div class="toolbar"><span class="result">토스 핫딜' + (tossList.length ? ' · <b>' + tossList.length + '</b>개' : '') + '</span>' + toggleHTML() + '</div>';
       html += '<div class="sect-note">' + esc(s.note) + '</div>';
       html += tukHTML();
       if (tossList.length) {
