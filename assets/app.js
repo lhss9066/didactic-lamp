@@ -5,6 +5,13 @@
   var DATA_URL = 'data/products.json';
   var TUK_URL = 'https://api.tuk.im/invite/ZgjsOxwt';
 
+  /* 토스 공식 심볼 (토스 브랜드 리소스 CDN static.toss.im/logos/svg/logo-toss-symbol-black.svg 의 path 그대로,
+     색만 토스 블루 #0064FF). 홈 아이콘 칸·코너 제목의 파란 동그라미(🔵)를 이 심볼로 바꾼다 (2026-12-15) */
+  var TOSS_SYMBOL =
+    '<svg class="ic-toss" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="토스">' +
+      '<path fill="#0064FF" d="m16.423 6.31c2.072-.908 4.146-1.522 6.155-1.879.34-.065.631.226.568.549l-1.392 6.511c6.721-1.036 12.503.745 14.284 4.94 2.382 5.603-3.238 13.328-12.552 17.264-2.088.892-4.162 1.506-6.171 1.862-.34.065-.615-.226-.552-.549l1.376-6.495c-6.721 1.036-12.503-.761-14.284-4.94-2.363-5.603 3.257-13.328 12.569-17.264z"/>' +
+    '</svg>';
+
   var CATS = {
     owner:      { label: '사장님 필수',        group: 'owner', desc: '물티슈·화장지·장갑·포장 — 매달 다시 사는 소모품' },
     cafe:       { label: '카페 사장님',        group: 'owner', desc: '테이크아웃 컵·식자재·시럽 — 매장에서 실제 쓰는 대용량' },
@@ -156,6 +163,9 @@
 
   var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null };
 
+  /* 아이콘: 토스만 SVG 심볼, 나머지는 이모지 그대로 */
+  function catIcon(id, emoji) { return id === 'toss' ? TOSS_SYMBOL : emoji; }
+
   function has(p, tag) { return (p.tags || []).indexOf(tag) !== -1; }
   function won(n) { return n.toLocaleString('ko-KR') + '원'; }
   function esc(s) {
@@ -284,7 +294,7 @@
       if (tail === 2 && i === n - 2) cls += ' tail-a';
       if (tail === 2 && i === n - 1) cls += ' tail-b';
       return '<a class="' + cls + '" href="#' + m.id + '">' +
-        '<span class="app-ic">' + SECTIONS[m.id].emoji + '</span>' +
+        '<span class="app-ic">' + catIcon(m.id, SECTIONS[m.id].emoji) + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
     }).join('') + '</div>';
   }
@@ -351,7 +361,7 @@
   function screenHeadHTML(tab) {
     var s = SECTIONS[tab];
     return '<div class="screen-head">' +
-      '<div class="sh-tx"><h2>' + s.emoji + ' ' + esc(s.title) + '</h2>' +
+      '<div class="sh-tx"><h2>' + catIcon(tab, s.emoji) + ' ' + esc(s.title) + '</h2>' +
       (s.desc ? '<p>' + esc(s.desc) + '</p>' : '') + '</div>' + HOME_BTN + '</div>';
   }
 
@@ -410,7 +420,7 @@
       html += '<div class="sect-note">※ 토스 최저가 추천템은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</div>';
       html += tukHTML();
       html += '<div class="gap"></div>';
-      html += tossList.length ? listHTML(tossList) : emptyHTML('🔵', '토스 최저가 추천템은 아직 비어 있어요',
+      html += tossList.length ? listHTML(tossList) : emptyHTML(catIcon('toss', '🔵'), '토스 최저가 추천템은 아직 비어 있어요',
         '토스쇼핑 쉐어링크를 실제로 발급받은 상품만 올립니다.<br>지금은 툭(TUK)으로 토스쇼핑 적립부터 챙기세요.',
         '오늘의 핫딜 보기', 'today');
       return html;

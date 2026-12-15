@@ -150,6 +150,9 @@ img{max-width:100%}
 .app-pet .app-lb{color:#8a5a2b}
 .app-toss .app-ic{background:linear-gradient(160deg,#fff 0%,#e3eefc 120%);border-color:#d5e6fb}
 .app-toss .app-lb{color:#1a4b8c}
+/* 토스 칸만 이모지 대신 토스 공식 심볼 SVG (칸 크기에 맞춰 광학 크기 보정) */
+.ic-toss{display:block;width:34px;height:34px}
+.app-ic .ic-toss{width:30px;height:30px}
 .app-lb{
   font-size:11.5px;font-weight:600;color:#4a4453;letter-spacing:-.03em;
   text-align:center;line-height:1.25;word-break:keep-all;
@@ -172,6 +175,7 @@ img{max-width:100%}
 .screen-head .back-home:active{background:var(--purple);color:#fff}
 .sh-tx{min-width:0}
 .screen-head h2{margin:0;font-size:18px;font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.screen-head h2 .ic-toss{display:inline-block;width:19px;height:19px;vertical-align:-3px;margin-right:1px}
 .screen-head p{margin:3px 0 0;font-size:12px;color:var(--ink-soft);letter-spacing:-.01em;line-height:1.4}
 
 /* 코너 섹션 */
@@ -299,6 +303,7 @@ img{max-width:100%}
   padding:26px 18px;text-align:center;
 }
 .empty .em{font-size:26px}
+.empty .em .ic-toss{display:inline-block;width:28px;height:28px;vertical-align:-5px}
 .empty b{display:block;margin:8px 0 4px;font-size:14px;letter-spacing:-.02em}
 .empty p{margin:0;font-size:12.5px;color:var(--ink-soft);line-height:1.6}
 .empty .cta{
@@ -427,6 +432,7 @@ img{max-width:100%}
   /* 11칸이 한 줄에 다 들어가므로 마지막 줄 가운데 정렬은 필요 없다 */
   .appgrid .app.tail-a,.appgrid .app.tail-b{grid-column:auto}
   .app-ic{width:56px;height:56px;border-radius:16px;font-size:26px;margin:0 auto}
+  .app-ic .ic-toss{width:28px;height:28px}
   .app-lb{font-size:11px}
   .head-inner{padding:16px 16px 12px}
   .main{padding:6px 16px 34px}
