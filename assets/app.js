@@ -34,7 +34,7 @@
     return '<div class="menus">' + MENU_INFO.map(function (m) {
       var on = state.menu === m.label;
       return '<button type="button" class="menu-card' + (on ? ' on' : '') + '" data-menu="' + esc(m.label) + '">' +
-        '<img class="m-photo" src="assets/img/' + m.photo + '.webp" alt="' + esc(m.alt) + '" loading="lazy" decoding="async" width="800" height="600">' +
+        '<img class="m-photo" src="assets/img/' + m.photo + '.webp" alt="' + esc(m.alt) + '" loading="lazy" decoding="async">' +
         '<b>' + esc(m.label) + '</b>' +
         '<span class="m-line">배달 <em>' + m.delivery + '</em></span>' +
         '<span class="m-line">첫 장보기 ' + m.first + '</span>' +
