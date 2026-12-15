@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://lhss9066.github.io/sitemap.xml
