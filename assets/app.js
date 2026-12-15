@@ -100,26 +100,23 @@
     }
   };
 
-  /* 홈 3×3 카테고리 칸 (2026-12-15 최종 확정) */
+  /* 홈 3×2 카테고리 칸 (2026-12-15 최종 확정 — 빈 칸 없이 6개) */
   var GRID_MENU = [
     { id: 'lowest', label: '역대급 최저가' },
     { id: 'today', label: '오늘의 핫딜' },
     { id: 'review', label: '리뷰 베스트' },
     { id: 'value', label: '가성비 추천' },
     { id: 'owner', label: '사장님 추천템' },
-    { id: 'menu', label: '오늘 뭐 먹지?' },
-    { id: 'tuk', label: '툭(TUK) 적립' },
-    { id: 'fresh', label: '로켓프레시' },
-    { id: 'toss', label: '토스 핫딜' }
+    { id: 'menu', label: '오늘 뭐 먹지?' }
   ];
 
   /* 하단 고정 탭바 */
   var TABBAR = [
     { id: 'home',   emoji: '🏠', label: '홈' },
     { id: 'lowest', emoji: '🔥', label: '역대급' },
+    { id: 'today',  emoji: '⏰', label: '핫딜' },
     { id: 'owner',  emoji: '🛒', label: '사장님' },
-    { id: 'menu',   emoji: '🍽️', label: '뭐먹지' },
-    { id: 'value',  emoji: '💰', label: '가성비' }
+    { id: 'menu',   emoji: '🍽️', label: '뭐먹지' }
   ];
 
   /* 예전 주소(#hot·#timing·#living·#goldbox)도 새 칸으로 이어 줍니다 */
@@ -218,41 +215,81 @@
 
   function appGridHTML() {
     return '<div class="appgrid">' + GRID_MENU.map(function (m) {
-      if (m.id === 'tuk') {
-        return '<a class="app" href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">' +
-          '<span class="app-ic">💸</span><span class="app-lb">' + esc(m.label) + '</span></a>';
-      }
       return '<a class="app" href="#' + m.id + '">' +
         '<span class="app-ic">' + SECTIONS[m.id].emoji + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
     }).join('') + '</div>';
   }
 
+  function popularHTML() {
+    var score = function (p) {
+      var s = 0;
+      if (has(p, 'lowest')) s += 3;
+      if (p.reviewCount) s += 2;
+      if ((p.discount || 0) >= 40) s += 1;
+      return s;
+    };
+    var list = state.products.slice().sort(function (a, b) {
+      var d = score(b) - score(a);
+      if (d) return d;
+      d = (b.reviewCount || 0) - (a.reviewCount || 0);
+      if (d) return d;
+      return (b.discount || 0) - (a.discount || 0);
+    });
+    return offLast(list).slice(0, 6);
+  }
+
+  function newestHTML() {
+    var list = state.products.slice().sort(function (a, b) {
+      var d = (b.new ? 1 : 0) - (a.new ? 1 : 0);
+      if (d) return d;
+      return String(b.id).localeCompare(String(a.id));
+    });
+    return applyOff(list).slice(0, 8);
+  }
+
+  function tukBannerHTML() {
+    return '<a class="tuk-banner" href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="tb-tx"><b>💸 결제 전 툭(TUK) 한 번만 거쳐가기</b>' +
+      '<span class="tb-sub">쿠팡 최대 3% · 네이버 1.5% · 토스 최대 4.5% 적립</span>' +
+      '<span class="tb-fine">적립률과 지급 조건은 툭 앱에서 확인하세요</span></span>' +
+      '<span class="tb-btn">툭 적립 시작하기 →</span></a>';
+  }
+
+  function linksHTML() {
+    return '<section class="sect"><div class="sect-head"><h2>🧺 기존 서비스 바로가기</h2></div>' +
+      '<div class="links">' +
+        '<a class="link-card primary" href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">' +
+          '<span class="lc-ic">💸</span>' +
+          '<span class="lc-tx"><b>툭(TUK) 적립</b>' +
+          '<span>쿠팡 최대 3% · 네이버쇼핑 1.5% · 토스쇼핑 최대 4.5%<br>적립률과 지급 조건은 툭 앱에서 확인하세요</span></span>' +
+          '<span class="tb-btn">툭 적립 시작하기 →</span></a>' +
+        '<div class="link-row">' +
+          '<a class="link-card" href="https://www.threads.com/@help_so_s" target="_blank" rel="noopener noreferrer">' +
+            '<span class="lc-ic">🧵</span><span class="lc-tx"><b>스레드</b><span>@help_so_s</span></span></a>' +
+          '<a class="link-card" href="https://www.instagram.com/m1214455/" target="_blank" rel="noopener noreferrer">' +
+            '<span class="lc-ic">📸</span><span class="lc-tx"><b>인스타그램</b><span>@m1214455</span></span></a>' +
+        '</div>' +
+      '</div></section>';
+  }
+
   function homeHTML() {
-    var ps = state.products;
-    var lowest = offLast(ps.filter(SECTIONS.lowest.match)).slice(0, 4);
-    var today = offLast(ps.filter(SECTIONS.today.match).slice().sort(SECTIONS.today.sort)).slice(0, 6);
-    var reviewTop = offLast(ps.filter(SECTIONS.review.match).slice().sort(SECTIONS.review.sort)).slice(0, 4);
+    var html = statsHTML() + appGridHTML() + tukBannerHTML();
 
-    var html = statsHTML() + appGridHTML();
-
-    if (lowest.length) {
-      html += '<section class="sect"><div class="sect-head"><h2>🔥 역대급 최저가</h2>' +
-        '<a class="more" href="#lowest">전체 보기</a></div>' +
-        '<p class="sect-desc">폴센트에서 60일 최저가로 확인된 상품</p>' + listHTML(lowest) + '</section>';
-    }
-    if (today.length) {
-      html += '<section class="sect"><div class="sect-head"><h2>⏰ 오늘의 핫딜</h2>' +
-        '<a class="more" href="#today">전체 보기</a></div>' +
-        '<p class="sect-desc">오늘 확인한 할인·골드박스 · 할인율 높은 순서</p>' + listHTML(today) + '</section>';
-    }
-    if (reviewTop.length) {
-      html += '<section class="sect"><div class="sect-head"><h2>🏆 많이 사 본 상품</h2>' +
-        '<a class="more" href="#review">전체 보기</a></div>' +
-        '<p class="sect-desc">상품평 개수를 확인한 상품</p>' + listHTML(reviewTop) + '</section>';
+    var pop = popularHTML();
+    if (pop.length) {
+      html += '<section class="sect"><div class="sect-head"><h2>🔥 인기 상품</h2>' +
+        '<a class="more" href="#review">리뷰 많은 순</a></div>' +
+        '<p class="sect-desc">리뷰·할인율·최저가로 골라 봤어요</p>' + listHTML(pop) + '</section>';
     }
 
-    html += '<section class="sect">' + tukHTML() + '</section>';
+    var newest = newestHTML();
+    html += '<section class="sect"><div class="sect-head"><h2>🆕 최신 핫딜</h2>' + toggleHTML() + '</div>' +
+      '<p class="sect-desc">새로 올린 상품부터 · 품절·종료는 흐리게 표시</p>' +
+      (newest.length ? listHTML(newest) : emptyHTML('🧺', '새로 올린 상품이 없어요', '상품을 올리면 여기에 먼저 보입니다.', '오늘의 핫딜 보기', 'today')) +
+      '</section>';
+
+    html += linksHTML();
     return html;
   }
 
@@ -447,7 +484,7 @@
 
   function boot(data) {
     state.products = (data.products || []).filter(function (p) { return p && p.name; });
-    document.getElementById('tagline').textContent = data.tagline || '매일 확인한 알뜰 상품만 골라 놓았습니다';
+    document.getElementById('tagline').textContent = data.tagline || '할매가 매일 가격 보고 싼 것만 추렸어요';
     document.getElementById('updated').textContent = data.updatedAt ? '최근 정리: ' + data.updatedAt : '';
 
     var hash = (location.hash || '').replace('#', '');

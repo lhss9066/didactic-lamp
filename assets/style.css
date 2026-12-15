@@ -140,7 +140,7 @@ img{max-width:100%}
 
 /* 코너 섹션 */
 .sect{margin:0 0 22px}
-.sect-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:3px}
+.sect-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:3px}
 .sect-head h2{margin:0;font-size:16px;font-weight:800;letter-spacing:-.03em;line-height:1.3}
 .sect-head .cnt{font-size:12px;font-weight:600;color:#8a8395;margin-left:6px}
 .sect-head .more{font-size:12px;color:var(--purple);font-weight:700;white-space:nowrap}
@@ -263,6 +263,48 @@ img{max-width:100%}
   font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:999px;
 }
 
+/* 툭 강조 배너 */
+.tuk-banner{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  background:linear-gradient(135deg,#553a9e 0%,#7c4dd6 55%,#9d70f2 100%);
+  color:#fff;border-radius:18px;padding:15px 16px;margin:0 0 22px;
+  box-shadow:0 10px 24px rgba(108,74,182,.28);
+  transition:transform .12s;
+}
+.tuk-banner:active{transform:scale(.99)}
+.tuk-banner b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
+.tuk-banner .tb-sub{display:block;margin-top:4px;font-size:11.5px;font-weight:700;color:#f1ecff}
+.tuk-banner .tb-fine{display:block;margin-top:2px;font-size:10.5px;color:#cfc2f3}
+.tb-btn{
+  flex:0 0 auto;background:#fff;color:var(--purple-dark);font-weight:800;
+  font-size:12.5px;border-radius:999px;padding:9px 14px;white-space:nowrap;
+  box-shadow:0 2px 8px rgba(38,34,44,.14);
+}
+
+/* 기존 서비스 바로가기 */
+.links{display:flex;flex-direction:column;gap:8px}
+.link-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.link-card{
+  display:flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line);
+  border-radius:14px;padding:11px 12px;box-shadow:var(--shadow);min-width:0;
+}
+.link-card.primary{
+  background:linear-gradient(135deg,#553a9e 0%,#7c4dd6 60%,#9d70f2 100%);
+  border:0;color:#fff;padding:14px;box-shadow:0 8px 22px rgba(108,74,182,.26);
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px 11px;
+}
+.link-card.primary .tb-btn{grid-column:1 / -1;text-align:center;padding:10px 14px}
+.lc-ic{
+  width:38px;height:38px;border-radius:12px;background:var(--lilac);
+  display:grid;place-items:center;font-size:19px;flex:0 0 auto;
+}
+.link-card.primary .lc-ic{background:rgba(255,255,255,.2)}
+.lc-tx{min-width:0;display:flex;flex-direction:column;gap:1px}
+.lc-tx b{font-size:13px;font-weight:800;letter-spacing:-.02em}
+.lc-tx span{font-size:11px;color:var(--ink-soft);line-height:1.4}
+.link-card.primary .lc-tx b{color:#fff;font-size:14.5px}
+.link-card.primary .lc-tx span{color:#e8dfff;font-size:11px}
+
 /* 툭 안내 */
 .tuk{
   background:var(--ink);color:#fff;border-radius:16px;padding:15px 16px;
@@ -337,7 +379,7 @@ img{max-width:100%}
 
 /* 데스크톱 */
 @media (min-width:720px){
-  .appgrid{grid-template-columns:repeat(9,minmax(0,1fr));gap:8px}
+  .appgrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
   .app-ic{width:56px;height:56px;border-radius:16px;font-size:26px;margin:0 auto}
   .app-lb{font-size:11px}
   .head-inner{padding:16px 16px 12px}
