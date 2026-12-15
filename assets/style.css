@@ -66,7 +66,7 @@ img{max-width:100%}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 /* 대표 로고 — 장바구니 든 할매 (2026-12-15) */
 .brand-mark{
-  width:48px;height:48px;border-radius:50%;overflow:hidden;
+  width:56px;height:56px;border-radius:50%;overflow:hidden;
   flex:0 0 auto;display:grid;place-items:center;
   box-shadow:0 2px 8px rgba(108,74,182,.16);
 }
@@ -455,7 +455,7 @@ img{max-width:100%}
   .app-ic .ic-toss{width:27px;height:27px}
   .app-lb{font-size:11.5px}
   .head-inner{padding:16px 16px 12px}
-  .brand-mark{width:54px;height:54px}
+  .brand-mark{width:60px;height:60px}
   .brand-text h1{font-size:21px}
   .main{padding:6px 16px 34px}
   .subbar{margin:0 -16px 10px}
