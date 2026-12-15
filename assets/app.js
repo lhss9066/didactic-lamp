@@ -15,7 +15,8 @@
     season:     { label: '계절·방한',          group: 'living', desc: '방한용품·가습기·김치통 — 이번 겨울 쓸 것' },
     diet:       { label: '다이어트·건강식',     group: 'living', desc: '1회 섭취 가격으로 따져 봤다 — 감량 효과는 약속하지 않는다' },
     beauty:     { label: '뷰티·스킨케어',       group: 'living', desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교' },
-    menu:       { label: '오늘 뭐 먹지?',      group: 'living', desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴' }
+    menu:       { label: '오늘 뭐 먹지?',      group: 'living', desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴' },
+    toss:       { label: '토스 추천템',        group: 'toss', desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품' }
   };
 
   var OWNER_SUBS = ['all', 'owner', 'cafe', 'restaurant'];
@@ -110,9 +111,9 @@
       match: function (p) { return has(p, 'fresh'); }
     },
     toss: {
-      emoji: '🔵', title: '토스 핫딜',
-      desc: '토스쇼핑 특가와 툭(TUK) 적립 안내',
-      note: '토스쇼핑 특가는 확인된 상품만 올립니다',
+      emoji: '🔵', title: '토스 추천템',
+      desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품만 모았습니다',
+      note: '쉐어링크를 실제로 발급받은 상품만 올립니다 · 가격은 토스 앱에서 확인됩니다',
       match: function (p) { return p.platform === 'toss'; }
     }
   };
@@ -207,8 +208,10 @@
     if (has(p, 'goldbox')) out += '<span class="pb pb-gold">⏰ 골드박스</span>';
     if (p.reviewCount) out += '<span class="pb pb-review">⭐ 상품평 ' + p.reviewCount.toLocaleString('ko-KR') + '</span>';
     if (p.new) out += '<span class="pb pb-new">NEW</span>';
-    var shop = p.platform === 'toss' ? '토스' : (p.platform === 'naver' ? '네이버' : '쿠팡');
-    out += '<span class="pb pb-shop">' + shop + '</span>';
+    var shop = p.platform === 'toss'
+      ? ['토스', 'pb-toss']
+      : (p.platform === 'naver' ? ['네이버', 'pb-naver'] : ['쿠팡', 'pb-coupang']);
+    out += '<span class="pb pb-shop ' + shop[1] + '">' + shop[0] + '</span>';
     return out;
   }
 
@@ -220,7 +223,7 @@
         (p.originalPrice && p.originalPrice > p.price ? '<s class="pp-orig">' + won(p.originalPrice) + '</s>' : '') +
         (p.discount ? '<em class="pp-disc">-' + p.discount + '%</em>' : '');
     } else {
-      price = '<b class="pp-now ask">가격은 쿠팡에서 확인</b>';
+      price = '<b class="pp-now ask">' + (p.platform === 'toss' ? '가격은 토스에서 확인' : '가격은 쿠팡에서 확인') + '</b>';
     }
     return '' +
       '<a class="pcard' + (off ? ' is-off' : '') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' +
@@ -306,8 +309,18 @@
       '<span class="tb-btn">툭 적립 시작하기 →</span></a>';
   }
 
+  /* 토스 추천템 — 3×3 그리드(9칸)는 그대로 두고, 그 아래 한 줄로만 붙인다 */
+  function tossEntryHTML() {
+    var n = countSection('toss');
+    return '<a class="toss-entry" href="#toss">' +
+      '<span class="te-ic" aria-hidden="true">🔵</span>' +
+      '<span class="te-tx"><b>토스 추천템</b>' +
+      '<span>토스쇼핑 쉐어링크로 할매가 직접 발급한 상품만</span></span>' +
+      '<span class="te-n">' + (n ? n + '개' : '보기') + ' ›</span></a>';
+  }
+
   function homeHTML() {
-    var html = statsHTML() + appGridHTML() + tukBannerHTML();
+    var html = statsHTML() + appGridHTML() + tossEntryHTML() + tukBannerHTML();
 
     var pop = popularHTML();
     if (pop.length) {
@@ -386,12 +399,13 @@
 
     if (tab === 'toss') {
       var tossList = applyOff(state.products.filter(s.match));
-      html += toolbarHTML('토스 핫딜', tossList.length);
+      html += toolbarHTML('토스 추천템', tossList.length);
       html += '<div class="sect-note">' + esc(s.note) + '</div>';
+      html += '<div class="sect-note">※ 토스 추천템은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</div>';
       html += tukHTML();
       html += '<div class="gap"></div>';
-      html += tossList.length ? listHTML(tossList) : emptyHTML('🔵', '토스쇼핑 특가는 아직 비어 있어요',
-        '토스쇼핑 특가는 하루에도 여러 번 바뀌어서, 확인한 상품만 올립니다.<br>지금은 툭(TUK)으로 토스쇼핑 적립부터 챙기세요.',
+      html += tossList.length ? listHTML(tossList) : emptyHTML('🔵', '토스 추천템은 아직 비어 있어요',
+        '토스쇼핑 쉐어링크를 실제로 발급받은 상품만 올립니다.<br>지금은 툭(TUK)으로 토스쇼핑 적립부터 챙기세요.',
         '오늘의 핫딜 보기', 'today');
       return html;
     }

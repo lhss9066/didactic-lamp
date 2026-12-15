@@ -421,3 +421,24 @@ img{max-width:100%}
   .subbar{margin:0 -16px 10px}
   .subs{padding:0 16px}
 }
+
+/* ---- 토스 추천템 (2026-12-15 추가 · 기존 9칸 그리드·카드 디자인은 그대로) ---- */
+.toss-entry{
+  display:flex;align-items:center;gap:10px;margin:0 0 16px;
+  background:linear-gradient(120deg,#eaf3ff 0%,#f6f9ff 100%);
+  border:1px solid #d5e6fb;border-radius:14px;padding:11px 13px;
+  text-decoration:none;color:inherit;
+}
+.toss-entry:active{background:#e3eefc}
+.te-ic{
+  flex:0 0 auto;width:34px;height:34px;border-radius:11px;background:#fff;
+  border:1px solid #d5e6fb;display:grid;place-items:center;font-size:17px;line-height:1;
+}
+.te-tx{display:flex;flex-direction:column;gap:1px;min-width:0}
+.te-tx b{font-size:12.5px;font-weight:800;color:#1a4b8c;letter-spacing:-.03em}
+.te-tx span{font-size:10.5px;font-weight:600;color:#5b6b80;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.te-n{flex:0 0 auto;margin-left:auto;font-size:11px;font-weight:800;color:#1a4b8c;white-space:nowrap}
+/* 쿠팡 / 토스 / 네이버 뱃지 색 구분 */
+.pb-coupang{background:#fdeeee;color:#c0392b}
+.pb-toss{background:#e7f0ff;color:#1a4b8c}
+.pb-naver{background:#e8f6ea;color:#1f7a3a}
