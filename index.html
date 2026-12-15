@@ -6,6 +6,9 @@
 <title>짠순이 할매 핫딜 · 오늘 확인한 알뜰 상품</title>
 <meta name="description" content="쿠팡·토스 핫딜을 매일 직접 확인하고 골라 놓은 알뜰 쇼핑 큐레이션. 초특급 핫딜, 골드박스, 로켓프레시, 60일 최저가, 리뷰 베스트, 사장님 추천템.">
 <meta name="theme-color" content="#fffbf5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="할매 핫딜">
 <meta property="og:title" content="짠순이 할매 핫딜">
 <meta property="og:description" content="매일 확인한 알뜰 상품만 골라 놓았습니다">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👵</text></svg>">
@@ -20,27 +23,26 @@
 
 <header class="site-head">
   <div class="head-inner">
-    <div class="brand">
-      <span class="brand-mark" aria-hidden="true">👵</span>
-      <div class="brand-text">
-        <h1>짠순이 할매 핫딜</h1>
-        <p id="tagline">매일 확인한 알뜰 상품만 골라 놓았습니다</p>
+    <div class="brand-row">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">👵</span>
+        <div class="brand-text">
+          <h1>짠순이 할매 핫딜</h1>
+          <p id="tagline">매일 확인한 알뜰 상품만 골라 놓았습니다</p>
+        </div>
       </div>
+      <button class="add-home" id="add-home" type="button">+ 홈화면</button>
     </div>
     <div class="search-wrap">
       <label class="search">
         <span class="sr-only">상품 검색</span>
+        <span class="search-ic" aria-hidden="true">🔎</span>
         <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="상품 검색 (예: 세제, 마라탕, 물티슈)">
         <button id="q-clear" type="button" hidden aria-label="검색어 지우기">✕</button>
       </label>
     </div>
   </div>
 </header>
-
-<div class="tabsbar">
-  <nav id="tabs" class="tabs" aria-label="코너"></nav>
-  <div id="subs" class="subs" hidden></div>
-</div>
 
 <main id="main" class="main">
   <div class="loading">상품을 불러오는 중…</div>
@@ -59,6 +61,25 @@
     <p class="foot-disclosure">※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
   </div>
 </footer>
+
+<!-- 하단 고정 탭바 (앱 스타일) -->
+<nav class="tabbar" id="tabbar" aria-label="주요 메뉴"></nav>
+
+<!-- 홈 화면 추가 안내 -->
+<div class="sheet-wrap" id="home-sheet" hidden>
+  <div class="sheet-bg" data-sheet-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <span class="sheet-grab" aria-hidden="true"></span>
+    <h2 id="sheet-title">홈 화면에 추가</h2>
+    <p class="sheet-sub">바탕화면 아이콘으로 두고 앱처럼 바로 열 수 있어요.</p>
+    <ul class="sheet-list">
+      <li><b>안드로이드 (Chrome)</b><span>오른쪽 위 ⋮ → <b>홈 화면에 추가</b></span></li>
+      <li><b>아이폰 (Safari)</b><span>아래 <b>공유</b> 버튼 → <b>홈 화면에 추가</b></span></li>
+      <li><b>삼성 인터넷</b><span>오른쪽 아래 ≡ → <b>현재 페이지 추가</b></span></li>
+    </ul>
+    <button class="sheet-close" type="button" data-sheet-close>닫기</button>
+  </div>
+</div>
 
 <script src="assets/app.js"></script>
 </body>
