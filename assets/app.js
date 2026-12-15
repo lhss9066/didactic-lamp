@@ -19,7 +19,7 @@
   };
 
   var OWNER_SUBS = ['all', 'owner', 'cafe', 'restaurant'];
-  var VALUE_SUBS = ['all', 'kitchen', 'clean', 'household', 'season', 'diet', 'beauty'];
+  var VALUE_SUBS = ['all', 'kitchen', 'clean', 'household', 'season'];
 
   /* 오늘 뭐 먹지? — 배달·첫 장보기·1회 원가를 섞지 않고 따로 적는다 (2026-12-13 조사 기준) */
   var MENU_INFO = [
@@ -72,8 +72,18 @@
     },
     value: {
       emoji: '💰', title: '가성비 추천',
-      desc: '주방 · 청소/세탁 · 주부 살림 · 계절/방한 · 다이어트 · 뷰티',
+      desc: '주방 · 청소/세탁 · 주부 살림 · 계절/방한',
       subs: VALUE_SUBS
+    },
+    diet: {
+      emoji: '🥗', title: '다이어트·건강식',
+      desc: '1회 섭취 가격으로 따져 봤습니다 — 감량 효과는 약속하지 않습니다',
+      match: function (p) { return p.category === 'diet'; }
+    },
+    beauty: {
+      emoji: '💄', title: '뷰티·스킨케어',
+      desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교',
+      match: function (p) { return p.category === 'beauty'; }
     },
     owner: {
       emoji: '🛒', title: '사장님 추천템',
@@ -100,14 +110,17 @@
     }
   };
 
-  /* 홈 3×2 카테고리 칸 (2026-12-15 최종 확정 — 빈 칸 없이 6개) */
+  /* 홈 3×3 카테고리 칸 (2026-12-15 최종 확정) */
   var GRID_MENU = [
     { id: 'lowest', label: '역대급 최저가' },
     { id: 'today', label: '오늘의 핫딜' },
     { id: 'review', label: '리뷰 베스트' },
     { id: 'value', label: '가성비 추천' },
     { id: 'owner', label: '사장님 추천템' },
-    { id: 'menu', label: '오늘 뭐 먹지?' }
+    { id: 'menu', label: '오늘 뭐 먹지?' },
+    { id: 'diet', label: '다이어트·건강식' },
+    { id: 'beauty', label: '뷰티·스킨케어' },
+    { id: 'tuk', label: '툭(TUK) 적립' }
   ];
 
   /* 하단 고정 탭바 */
@@ -215,6 +228,10 @@
 
   function appGridHTML() {
     return '<div class="appgrid">' + GRID_MENU.map(function (m) {
+      if (m.id === 'tuk') {
+        return '<a class="app" href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">' +
+          '<span class="app-ic">💸</span><span class="app-lb">' + esc(m.label) + '</span></a>';
+      }
       return '<a class="app" href="#' + m.id + '">' +
         '<span class="app-ic">' + SECTIONS[m.id].emoji + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
@@ -377,7 +394,7 @@
         if (tab === 'fresh') {
           html += emptyHTML('🥬', '로켓프레시로 확인된 상품이 아직 없어요',
             '로켓프레시 상품은 하루 만에 품절되기도 해서, 쿠팡에서 직접 확인한 것만 올립니다.<br>신선식품은 다이어트·건강식과 오늘 뭐 먹지? 코너에서 바로 볼 수 있어요.',
-            '가성비 추천 보기', 'value/diet');
+            '가성비 추천 보기', 'value/kitchen');
           anyRendered = true;
         } else if (tab === 'lowest') {
           html += emptyHTML('🔥', '역대급 최저가로 확인된 상품이 없어요',
