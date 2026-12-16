@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 390 frame (임시 — 확인 후 삭제)</title>
+<style>
+html,body{margin:0;padding:0;background:#fff}
+#f{display:block;width:390px;border:0;background:#fff}
+</style>
+</head>
+<body>
+<iframe id="f" title="390 QA frame"></iframe>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var f = document.getElementById('f');
+  f.style.height = (p.get('h') || '844') + 'px';
+  f.src = p.get('src') || '/';
+  f.addEventListener('load', function () {
+    var y = parseInt(p.get('scroll') || '0', 10);
+    if (!y) return;
+    setTimeout(function () {
+      try {
+        var d = f.contentDocument, w = f.contentWindow;
+        var sh = d.getElementById('app');
+        if (sh && getComputedStyle(sh).overflowY === 'auto') sh.scrollTop = y;
+        else w.scrollTo(0, y);
+      } catch (e) {}
+    }, 600);
+  });
+})();
+</script>
+</body>
+</html>
