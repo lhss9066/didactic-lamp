@@ -1,7 +1,7 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
   "products": [
@@ -620,6 +620,27 @@
       "new": false
     },
     {
+      "id": "p113",
+      "name": "쿠킨 키친플라워 인덕션 꼬꼬 경량 뚝배기 냄비, 옐로우, 1개, 20cm",
+      "price": 15740,
+      "originalPrice": 21800,
+      "discount": 28,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jv9eZRDVjU",
+      "image": "assets/img/p113.webp",
+      "category": "kitchen",
+      "menuGroups": [],
+      "tip": "겨울 찌개가 식지 않게 — 20cm 한 그릇, 인덕션에도 올라가는 경량 뚝배기",
+      "reviewCount": null,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
       "id": "p005",
       "name": "코멧 키친 스테인레스 찜기 22.5cm",
       "price": null,
@@ -878,6 +899,27 @@
       "soldOut": false,
       "ended": false,
       "new": false
+    },
+    {
+      "id": "p114",
+      "name": "코멧 홈 이불정리 압축 파우치, 1세트, 2개입",
+      "price": 11890,
+      "originalPrice": 25000,
+      "discount": 52,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jv9klUxSkC",
+      "image": "assets/img/p114.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "겨울 이불·패딩 자리 만들기 — 두 장 한 세트, 옷장 위에 올려 두면 끝",
+      "reviewCount": null,
+      "tags": [
+        "today",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     },
     {
       "id": "p027",
