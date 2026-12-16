@@ -4,7 +4,7 @@
   "updatedAt": "2026-12-16",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 123,
+  "nextNo": 124,
   "products": [
     {
       "no": 1,
@@ -938,6 +938,28 @@
       "soldOut": false,
       "ended": false,
       "new": false
+    },
+    {
+      "no": 123,
+      "id": "p118",
+      "name": "롯데웰푸드 칸쵸 초코, 54g, 12개",
+      "price": 10440,
+      "originalPrice": 11220,
+      "discount": 7,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jwTPEnN1VY",
+      "image": "assets/img/p118.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "54g 열두 갑 한 번에 — 한 갑 870원꼴, 커피랑 먹기 좋은 초코 과자",
+      "reviewCount": null,
+      "tags": [
+        "today",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     },
     {
       "no": 122,
