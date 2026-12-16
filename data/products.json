@@ -901,6 +901,48 @@
       "new": false
     },
     {
+      "id": "p115",
+      "name": "코멧 오리지널 유아용 아기물티슈 캡형, 50g, 100매, 10개",
+      "price": 8990,
+      "originalPrice": 18000,
+      "discount": 50,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jwwT4jPcke",
+      "image": "assets/img/p115.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "얇아서 두 장씩 쓰는 집 — 열 팩이 한 팩당 제일 싸고 60일 최저가",
+      "reviewCount": null,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "id": "p116",
+      "name": "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지, 30m, 30개입, 1개",
+      "price": 16920,
+      "originalPrice": 32900,
+      "discount": 48,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jwwYUxteQS",
+      "image": "assets/img/p116.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "30m 30롤 한 번에 — 60일 평균보다 17% 빠진 지금이 최저가",
+      "reviewCount": null,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
       "id": "p114",
       "name": "코멧 홈 이불정리 압축 파우치, 1세트, 2개입",
       "price": 11890,
