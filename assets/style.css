@@ -260,6 +260,17 @@ img{max-width:100%}
   background:#f6f2fb;flex:0 0 auto;
 }
 .pthumb img{width:100%;height:100%;object-fit:cover;display:block}
+/* 상품 번호 배지 — 썸네일 왼쪽 위에 작게 (2026-12-16) */
+.pno{
+  position:absolute;left:4px;top:4px;z-index:1;
+  background:rgba(255,251,245,.94);color:var(--purple-dark);
+  border:1px solid var(--lilac-2);border-radius:6px;
+  padding:1px 5px;font-size:10px;font-weight:800;letter-spacing:-.02em;
+  line-height:1.35;white-space:nowrap;
+  box-shadow:0 1px 3px rgba(38,34,44,.08);
+}
+/* 번호 검색으로 찾은 상품 강조 */
+.pcard.num-hit{border-color:var(--purple);box-shadow:0 0 0 2px rgba(108,74,182,.18),var(--shadow)}
 .pbody{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:4px}
 .pname{
   margin:0;font-size:13px;font-weight:600;line-height:1.33;letter-spacing:-.02em;color:var(--ink);

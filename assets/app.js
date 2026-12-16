@@ -268,9 +268,25 @@
 
   function matchesQuery(p, q) {
     if (!q) return true;
-    var hay = [p.name, p.tip, (CATS[p.category] || {}).label, (p.menuGroups || []).join(' ')]
+    var hay = [p.name, p.tip, (CATS[p.category] || {}).label, (p.menuGroups || []).join(' '),
+      p.no == null ? '' : p.no + ' ' + p.no + '번']
       .join(' ').toLowerCase().replace(/\s+/g, '');
-    return hay.indexOf(q.replace(/\s+/g, '')) !== -1;
+    return hay.indexOf(q.replace(/\s+/g, '').toLowerCase()) !== -1;
+  }
+
+  /* 상품 번호 검색: "113", "113번", "015", "#113", "no.113", "번호 113" → 113.
+     숫자만 있는 검색어일 때만 번호로 본다 ("물티슈 113" 같은 말은 일반 검색). */
+  function numberFromQuery(q) {
+    var s = String(q || '').toLowerCase().replace(/\s+/g, '');
+    s = s.replace(/^#+/, '').replace(/^no\.?/, '').replace(/^번호/, '').replace(/번$/, '');
+    if (!/^\d{1,6}$/.test(s)) return null;
+    var n = parseInt(s, 10);
+    return n > 0 ? n : null;
+  }
+  function numberHits(q) {
+    var n = numberFromQuery(q);
+    if (n === null) return [];
+    return state.products.filter(function (p) { return Number(p.no) === n; });
   }
 
   /* ---------- 상품 카드 (왼쪽 정사각 썸네일 + 오른쪽 정보) ---------- */
@@ -287,7 +303,7 @@
     return out;
   }
 
-  function cardHTML(p) {
+  function cardHTML(p, numHit) {
     var off = isOff(p);
     var price;
     if (p.price) {
@@ -298,9 +314,10 @@
       price = '<b class="pp-now ask">' + (p.platform === 'toss' ? '가격은 토스에서 확인' : '가격은 쿠팡에서 확인') + '</b>';
     }
     return '' +
-      '<a class="pcard' + (off ? ' is-off' : '') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' +
+      '<a class="pcard' + (off ? ' is-off' : '') + (numHit ? ' num-hit' : '') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' +
         '<div class="pthumb">' +
           '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" width="176" height="176">' +
+          (p.no != null ? '<span class="pno">' + esc(p.no) + '번</span>' : '') +
           (off ? '<span class="off-mark">' + (p.soldOut ? '품절' : '핫딜 종료') + '</span>' : '') +
         '</div>' +
         '<div class="pbody">' +
@@ -312,9 +329,11 @@
       '</a>';
   }
 
-  function listHTML(list) {
+  function listHTML(list, numHitNo) {
     if (!list.length) return '';
-    return '<div class="plist">' + list.map(cardHTML).join('') + '</div>';
+    return '<div class="plist">' + list.map(function (p) {
+      return cardHTML(p, numHitNo != null && Number(p.no) === numHitNo);
+    }).join('') + '</div>';
   }
 
   function emptyHTML(icon, title, body, ctaLabel, ctaTab) {
@@ -528,19 +547,24 @@
     if (!q) {
       var hot = offLast(state.products.filter(SECTIONS.lowest.match)).slice(0, 4);
       return '<div class="screen-head">' +
-        '<div class="sh-tx"><h2>🔎 상품 검색</h2><p>상품 이름·할매 한 줄로 찾아보세요</p></div>' + HOME_BTN + '</div>' +
+        '<div class="sh-tx"><h2>🔎 상품 검색</h2><p>상품 이름·번호로 찾아보세요 (예: 물티슈, 113번)</p></div>' + HOME_BTN + '</div>' +
         '<div class="kw"><span class="kw-lb">자주 찾는 말</span>' +
         KEYWORDS.map(function (k) {
           return '<button class="chip" type="button" data-kw="' + esc(k) + '">' + esc(k) + '</button>';
         }).join('') + '</div>' +
         '<section class="sect"><div class="sect-head"><h2>🔥 지금 많이 보는 상품</h2></div>' + listHTML(hot) + '</section>';
     }
-    var found = applyOff(state.products.filter(function (p) { return matchesQuery(p, q); }));
+    /* 번호 검색이면 정확히 그 번호 상품만 맨 위에 보여 준다 */
+    var noHits = numberHits(q);
+    var byNo = noHits.length > 0;
+    var hitNo = byNo ? numberFromQuery(q) : null;
+    var found = byNo ? noHits : applyOff(state.products.filter(function (p) { return matchesQuery(p, q); }));
     return '<div class="screen-head">' +
-      '<div class="sh-tx"><h2>🔎 "' + esc(q) + '" 검색 결과</h2></div>' + HOME_BTN + '</div>' +
-      toolbarHTML('검색 결과', found.length) +
-      (found.length ? listHTML(found) : emptyHTML('🔍', '찾는 상품이 없어요',
-        '다른 말로 한 번 더 찾아보세요 (예: 세제, 물티슈, 마라탕)', '오늘의 핫딜 보기', 'today'));
+      '<div class="sh-tx"><h2>🔎 "' + esc(q) + '" 검색 결과</h2>' +
+      (byNo ? '<p>' + esc(hitNo) + '번 상품을 번호로 바로 찾았어요</p>' : '') + '</div>' + HOME_BTN + '</div>' +
+      toolbarHTML(byNo ? hitNo + '번 상품' : '검색 결과', found.length) +
+      (found.length ? listHTML(found, hitNo) : emptyHTML('🔍', '찾는 상품이 없어요',
+        '다른 말로 한 번 더 찾아보세요 (예: 세제, 물티슈, 113번)', '오늘의 핫딜 보기', 'today'));
   }
 
   /* ---------- 하단 탭바 ---------- */
@@ -643,8 +667,23 @@
     var v0 = normalize((location.hash || '').replace('#', ''));
     state.tab = v0.tab;
     state.sub = v0.sub;
+    /* ?no=113 또는 ?q=113 으로 들어오면 바로 그 번호를 검색한 화면을 띄운다 */
+    var initQ = '';
+    try {
+      var params = new URLSearchParams(location.search || '');
+      initQ = (params.get('no') || params.get('q') || '').trim();
+      if (initQ) {
+        state.q = initQ;
+        state.tab = 'search';
+        state.prevTab = 'home';
+      }
+    } catch (err) {}
     /* 첫 화면도 history 한 칸으로 남긴다 — 첫 화면에서 뒤로가기를 누르면 사이트를 나가는 게 맞다 */
     record('replace');
+    /* 주소에 남은 ?no=?q= 는 한 번 읽고 지운다 (다른 화면으로 간 뒤 새로고침해도 검색이 다시 뜨지 않게) */
+    if (initQ) {
+      try { history.replaceState(snapshot(), '', location.pathname + hashOf(state.tab, state.sub)); } catch (err) {}
+    }
     try { state.hideOff = localStorage.getItem('hideOff') === '1'; } catch (e) {}
 
     /* 코너·서브·뒤로 */
