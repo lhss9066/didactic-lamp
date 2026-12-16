@@ -4,7 +4,7 @@
   "updatedAt": "2026-12-16",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 124,
+  "nextNo": 125,
   "products": [
     {
       "no": 1,
@@ -1347,6 +1347,28 @@
       "soldOut": false,
       "ended": false,
       "new": false
+    },
+    {
+      "no": 124,
+      "id": "p119",
+      "name": "라라스윗 바스크치즈케이크, 474ml, 1개입, 1개",
+      "price": 5900,
+      "originalPrice": null,
+      "discount": null,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jwT0Yt8v2i",
+      "image": "assets/img/p119.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "당류 5g 저당 아이스크림 — 치즈케이크 땡길 때 474ml 한 통 퍼먹기",
+      "reviewCount": null,
+      "tags": [
+        "today",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     },
     {
       "no": 65,
