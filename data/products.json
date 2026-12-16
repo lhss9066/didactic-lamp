@@ -296,9 +296,7 @@
       "menuGroups": [],
       "tip": "화장실 손 닦을 일 많은 매장은 5000매 한 박스가 제일 싸다",
       "reviewCount": null,
-      "tags": [
-        "lowest"
-      ],
+      "tags": [],
       "soldOut": false,
       "ended": false,
       "new": true
@@ -307,9 +305,9 @@
       "no": 16,
       "id": "p105",
       "name": "스카치브라이트 3M 버블버블 일회용 롤 수세미 28개입 2개",
-      "price": 7990,
+      "price": 15300,
       "originalPrice": 19800,
-      "discount": 59,
+      "discount": 23,
       "platform": "coupang",
       "url": "https://link.coupang.com/a/juRKfrXmIS",
       "image": "assets/img/p105.webp",
@@ -317,9 +315,7 @@
       "menuGroups": [],
       "tip": "한 장씩 뜯어 쓰니 수세미 냄새 걱정이 없다",
       "reviewCount": null,
-      "tags": [
-        "lowest"
-      ],
+      "tags": [],
       "soldOut": false,
       "ended": false,
       "new": true
@@ -657,9 +653,9 @@
       "no": 34,
       "id": "p113",
       "name": "쿠킨 키친플라워 인덕션 꼬꼬 경량 뚝배기 냄비, 옐로우, 1개, 20cm",
-      "price": 15740,
+      "price": 18700,
       "originalPrice": 21800,
-      "discount": 28,
+      "discount": 14,
       "platform": "coupang",
       "url": "https://link.coupang.com/a/jv9eZRDVjU",
       "image": "assets/img/p113.webp",
@@ -668,7 +664,6 @@
       "tip": "겨울 찌개가 식지 않게 — 20cm 한 그릇, 인덕션에도 올라가는 경량 뚝배기",
       "reviewCount": null,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -787,9 +782,9 @@
       "no": 40,
       "id": "p006",
       "name": "리큐 진한겔 하이브리드 드럼세탁기용 액상세제 리필 2.1L 4개",
-      "price": 11520,
+      "price": 17950,
       "originalPrice": 35600,
-      "discount": 68,
+      "discount": 50,
       "platform": "coupang",
       "url": "https://link.coupang.com/a/jsPyr1CnTw",
       "image": "assets/img/p006.webp",
@@ -798,7 +793,6 @@
       "tip": "드럼 쓰는 집은 2.1L 네 통이면 반년은 간다",
       "reviewCount": 64275,
       "tags": [
-        "lowest",
         "review"
       ],
       "soldOut": false,
@@ -870,9 +864,9 @@
       "no": 44,
       "id": "p094",
       "name": "페브리즈 항균플러스 섬유탈취제 360ml 3개",
-      "price": 11990,
+      "price": 14580,
       "originalPrice": 19100,
-      "discount": 37,
+      "discount": 24,
       "platform": "coupang",
       "url": "https://link.coupang.com/a/juunuPBJ92",
       "image": "assets/img/p094.webp",
@@ -881,7 +875,6 @@
       "tip": "겨울엔 창문 못 열어 패딩·소파 냄새가 남는다, 세 통이면 봄까지",
       "reviewCount": 83971,
       "tags": [
-        "lowest",
         "goldbox",
         "review"
       ],
@@ -893,9 +886,9 @@
       "no": 45,
       "id": "p093",
       "name": "코멧 사선컷팅 테이프 클리너 리필 15개",
-      "price": 9990,
+      "price": 10890,
       "originalPrice": 15000,
-      "discount": 33,
+      "discount": 27,
       "platform": "coupang",
       "url": "https://link.coupang.com/a/juDeRzT9hs",
       "image": "assets/img/p093.webp",
@@ -903,9 +896,7 @@
       "menuGroups": [],
       "tip": "돌돌이 리필은 15개 묶음이 단가가 제일 낮다",
       "reviewCount": null,
-      "tags": [
-        "lowest"
-      ],
+      "tags": [],
       "soldOut": false,
       "ended": false,
       "new": true
@@ -997,18 +988,17 @@
       "no": 49,
       "id": "p116",
       "name": "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지, 30m, 30개입, 1개",
-      "price": 16920,
+      "price": 21500,
       "originalPrice": 32900,
-      "discount": 48,
+      "discount": 35,
       "platform": "coupang",
       "url": "https://link.coupang.com/a/jwwYUxteQS",
       "image": "assets/img/p116.webp",
       "category": "household",
       "menuGroups": [],
-      "tip": "30m 30롤 한 번에 — 60일 평균보다 17% 빠진 지금이 최저가",
+      "tip": "30m 30롤 한 번에 — 한 번 채우면 오래 가는 30롤 묶음",
       "reviewCount": null,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -1432,9 +1422,7 @@
       "menuGroups": [],
       "tip": "100g 2,400원, 전자레인지 1분이면 한 끼 끝",
       "reviewCount": null,
-      "tags": [
-        "lowest"
-      ],
+      "tags": [],
       "soldOut": false,
       "ended": false,
       "new": true
@@ -1700,9 +1688,9 @@
       "no": 83,
       "id": "p111",
       "name": "삼현제약 바세린 오리지널 스킨 젤리 카카오버터, 100ml, 2개",
-      "price": 6830,
+      "price": 5700,
       "originalPrice": 13800,
-      "discount": 50,
+      "discount": 59,
       "platform": "coupang",
       "url": "https://link.coupang.com/a/ju6Teegfm0",
       "image": "assets/img/p111.webp",
@@ -1710,9 +1698,7 @@
       "menuGroups": [],
       "tip": "겨울에 트는 손등·발뒤꿈치 — 물기 살짝 남은 손에 얇게 발라",
       "reviewCount": null,
-      "tags": [
-        "lowest"
-      ],
+      "tags": [],
       "soldOut": false,
       "ended": false,
       "new": true
@@ -1721,7 +1707,7 @@
       "no": 84,
       "id": "p112",
       "name": "닥터벨머 시카 수분 크림, 100ml, 2개",
-      "price": 20040,
+      "price": 20450,
       "originalPrice": 78000,
       "discount": 74,
       "platform": "coupang",
@@ -1731,9 +1717,7 @@
       "menuGroups": [],
       "tip": "건조한 겨울 장벽 크림 — 100ml 두 통이면 한 철 넉넉하다",
       "reviewCount": null,
-      "tags": [
-        "lowest"
-      ],
+      "tags": [],
       "soldOut": false,
       "ended": false,
       "new": true
@@ -2137,9 +2121,7 @@
       ],
       "tip": "2인분 원가 1,100원, 소스가 반이다",
       "reviewCount": null,
-      "tags": [
-        "lowest"
-      ],
+      "tags": [],
       "soldOut": false,
       "ended": false,
       "new": false
