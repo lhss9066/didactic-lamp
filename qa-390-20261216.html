@@ -19,15 +19,22 @@ html,body{margin:0;padding:0;background:#fff}
   f.src = p.get('src') || '/';
   f.addEventListener('load', function () {
     var y = parseInt(p.get('scroll') || '0', 10);
-    if (!y) return;
-    setTimeout(function () {
-      try {
-        var d = f.contentDocument, w = f.contentWindow;
-        var sh = d.getElementById('app');
-        if (sh && getComputedStyle(sh).overflowY === 'auto') sh.scrollTop = y;
-        else w.scrollTo(0, y);
-      } catch (e) {}
-    }, 600);
+    try {
+      var d = f.contentDocument, w = f.contentWindow;
+      /* 휴대폰처럼 스크롤바 숨김 */
+      var st = d.createElement('style');
+      st.textContent = '*::-webkit-scrollbar{display:none!important}*{scrollbar-width:none!important}';
+      d.head.appendChild(st);
+      if (y) {
+        setTimeout(function () {
+          try {
+            var sh = d.getElementById('app');
+            if (sh && getComputedStyle(sh).overflowY === 'auto') sh.scrollTop = y;
+            else w.scrollTo(0, y);
+          } catch (e) {}
+        }, 600);
+      }
+    } catch (e) {}
   });
 })();
 </script>
