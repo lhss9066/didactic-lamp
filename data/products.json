@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-17",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 127,
+  "nextNo": 129,
   "products": [
+    {
+      "no": 127,
+      "id": "p122",
+      "name": "팬틴 극손상케어 컨디셔너, 1.8L, 1개",
+      "price": 13900,
+      "originalPrice": 18900,
+      "discount": 26,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jybVaYP5Pw",
+      "image": "assets/img/p122.webp",
+      "category": "hair",
+      "menuGroups": [],
+      "tip": "겨울에 머리카락 부스스해 빗이 안 지날 때 — 1.8L 큰 통, 60일 최저가",
+      "reviewCount": null,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 128,
+      "id": "p123",
+      "name": "헤어플러스 단백질 본드 앰플 헤어에센스, 145ml, 1개",
+      "price": 9900,
+      "originalPrice": 12400,
+      "discount": 20,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jybVZ2tdbo",
+      "image": "assets/img/p123.webp",
+      "category": "hair",
+      "menuGroups": [],
+      "tip": "겨울 끝머리 갈라짐 — 감고 나서 두 방울, 145ml 한 병",
+      "reviewCount": null,
+      "tags": [
+        "today",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 1,
       "id": "t001",
