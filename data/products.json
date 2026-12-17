@@ -1,10 +1,10 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 125,
+  "nextNo": 127,
   "products": [
     {
       "no": 1,
@@ -988,18 +988,17 @@
       "no": 48,
       "id": "p115",
       "name": "코멧 오리지널 유아용 아기물티슈 캡형, 50g, 100매, 10개",
-      "price": 8990,
+      "price": 10890,
       "originalPrice": 18000,
-      "discount": 50,
+      "discount": 39,
       "platform": "coupang",
       "url": "https://link.coupang.com/a/jwwT4jPcke",
       "image": "assets/img/p115.webp",
       "category": "household",
       "menuGroups": [],
-      "tip": "얇아서 두 장씩 쓰는 집 — 열 팩이 한 팩당 제일 싸고 60일 최저가",
+      "tip": "얇아서 두 장씩 쓰는 집 — 100매 열 팩이라 한동안 안 걱정",
       "reviewCount": null,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -1200,6 +1199,28 @@
       "new": false
     },
     {
+      "no": 125,
+      "id": "p120",
+      "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, L (135 x 180 cm)",
+      "price": 21900,
+      "originalPrice": 82300,
+      "discount": 73,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jxOqSBskUu",
+      "image": "assets/img/p120.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "겨울 밤 발끝이 시린 집 — 요 밑에 한 장 깔면 보일러 덜 틀어도 된다",
+      "reviewCount": null,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
       "no": 58,
       "id": "p015",
       "name": "양과말 무압박 수면양말 4켤레",
@@ -1347,6 +1368,28 @@
       "soldOut": false,
       "ended": false,
       "new": false
+    },
+    {
+      "no": 126,
+      "id": "p121",
+      "name": "뉴케어 올프로틴 고소한맛, 245ml, 24개",
+      "price": 34650,
+      "originalPrice": 79200,
+      "discount": 56,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jxOwmTzptI",
+      "image": "assets/img/p121.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "아침 거르는 날 한 팩 — 245ml 고단백 24팩이면 한 달 출근길이 든든하다",
+      "reviewCount": null,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     },
     {
       "no": 124,
