@@ -136,7 +136,7 @@ img{max-width:100%}
   display:flex;flex-direction:column;align-items:center;gap:7px;
   background:none;border:0;padding:0;min-width:0;
 }
-/* 아이콘 그림(cat_01~cat_11)은 둥근 모서리·테두리가 그림 안에 들어 있어
+/* 아이콘 그림(cat_01~cat_12)은 둥근 모서리·테두리가 그림 안에 들어 있어
    칸은 여백·이중 테두리 없이 그림만 꽉 채운다 */
 .app-ic{
   width:58px;height:58px;
@@ -151,7 +151,7 @@ img{max-width:100%}
   text-align:center;line-height:1.28;word-break:keep-all;
   max-width:100%;
 }
-/* 칸별 파스텔 (보라·아이보리 톤과 어울리는 11색) */
+/* 칸별 파스텔 (보라·아이보리 톤과 어울리는 12색) */
 .cat-lowest{--ac:#e2663f;--ab:#ffece4;--ab2:#ffd6c5}
 .cat-today{--ac:#bd8400;--ab:#fff3d6;--ab2:#ffe6a8}
 .cat-review{--ac:#bd5583;--ab:#fce8f1;--ab2:#f6d0e0}
@@ -163,6 +163,7 @@ img{max-width:100%}
 .cat-hair{--ac:#4f5cc0;--ab:#ececfb;--ab2:#d9daf6}
 .cat-solo{--ac:#3f78c7;--ab:#e8f0fc;--ab2:#d1e0f8}
 .cat-pet{--ac:#a1733d;--ab:#fbeee0;--ab2:#f1dbc2}
+.cat-homecafe{--ac:#8a5a3b;--ab:#f7ece2;--ab2:#ecd6c4}
 .cat-all{--ac:#6c4ab6;--ab:#efe9fc;--ab2:#e3d8fb}
 .cat-fresh{--ac:#3d8f5f;--ab:#e7f5ec;--ab2:#cbe8d6}
 /* 코너 화면 제목 옆 아이콘 칩 */

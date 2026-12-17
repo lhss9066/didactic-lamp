@@ -6,8 +6,8 @@ GitHub에 파일을 올리면 Cloudflare Pages가 자동으로 새 사이트를 
 ```
 index.html            화면 틀 (손으로 고칠 일 거의 없음)
 assets/style.css      디자인 (색·글씨 크기)
-assets/app.js         검색·탭·품절 표시 기능·11개 카테고리 설정
-assets/img/           상품 사진 (p001.webp~ , menu_01~05.webp) + 대표 로고(halmae-logo.webp) + 카테고리 아이콘(cat_01~cat_11.webp)
+assets/app.js         검색·탭·품절 표시 기능·12개 카테고리 설정
+assets/img/           상품 사진 (p001.webp~ , menu_01~05.webp) + 대표 로고(halmae-logo.webp) + 카테고리 아이콘(cat_01~cat_12.webp)
 data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바뀝니다
 ```
 
@@ -78,7 +78,7 @@ data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바
 
 ### category (코너)
 
-홈은 **11칸(3열, 마지막 줄 2칸)** 입니다. `assets/app.js` 의 `SECTIONS`·`GRID_MENU` 에서 순서·이름을 바꿉니다.
+홈은 **12칸(폰 3열×4줄 · PC 6열×2줄)** 입니다. `assets/app.js` 의 `SECTIONS`·`GRID_MENU` 에서 순서·이름을 바꿉니다.
 
 | 홈 칸 이름 | 코너 ID | 무엇이 보이나 |
 |---|---|---|
@@ -93,6 +93,7 @@ data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바
 | ✂️ 할매 헤어관리 | `hair` | `category: hair` 또는 `tags: hair` (샴푸·두피 케어) |
 | 🏠 자취생 절약템 | `solo` | `tags: solo` (1인가구 살림템) |
 | 🐾 댕냥이 추천템 | `pet` | `category: pet` 또는 `tags: pet` (강아지·고양이) |
+| ☕ 홈카페·티타임 | `homecafe` | `category: homecafe` 또는 `tags: homecafe` (커피·차·디저트) |
 
 `category` 값(상품이 속한 곳):
 
@@ -110,6 +111,7 @@ data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바
 | `hair` | ✂️ 할매 헤어관리 (샴푸·트리트먼트·두피 케어) |
 | `menu` | 🍽️ 오늘 뭐 먹지? |
 | `pet` | 🐾 댕냥이 추천템 |
+| `homecafe` | ☕ 홈카페·티타임 (커피·차·디저트) |
 
 ### tags (특별 코너에 같이 보이게)
 
@@ -123,6 +125,7 @@ data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바
 | `solo` | 🏠 자취생 절약템 (1인가구 살림템 — 원래 코너에도 같이 보임) |
 | `pet` | 🐾 댕냥이 추천템 (강아지·고양이 사료·용품) |
 | `hair` | ✂️ 할매 헤어관리 (샴푸·두피 케어 — 원래 코너에도 같이 보임) |
+| `homecafe` | ☕ 홈카페·티타임 (디저트·음료·차 — 원래 코너에도 같이 보임) |
 
 > 태그는 **직접 확인한 것만** 붙입니다. 역대 최저가(`lowest`)는 폴센트에서 실제로 본 상품만, 골드박스·로켓프레시는 쿠팡에서 실제로 본 것만 해당됩니다.
 > 최저가가 확인되지 않은 단순 할인 상품은 `lowest`가 아니라 `today`에 넣습니다.

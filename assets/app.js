@@ -5,12 +5,13 @@
   var DATA_URL = 'data/products.json';
   var TUK_URL = 'https://api.tuk.im/invite/ZgjsOxwt';
 
-  /* 카테고리 아이콘 — 사용자가 그려 보낸 할매 캐릭터 아이콘 11종(cat_01~cat_11.webp)을 그대로 쓴다.
-     아래 선 아이콘 세트는 캐릭터 그림이 없는 칸(전체 상품·새 상품 등)의 대체용으로만 남긴다. */
+  /* 카테고리 아이콘 — 할매 캐릭터 아이콘 12종(cat_01~cat_12.webp)을 그대로 쓴다.
+     cat_12는 홈카페·티타임용(커피와 케이크를 든 할매). 아래 선 아이콘 세트는 캐릭터 그림이 없는
+     칸(전체 상품·새 상품 등)의 대체용으로만 남긴다. */
   var CAT_IMG = {
     lowest: 'cat_01', today: 'cat_02', review: 'cat_03', value: 'cat_04',
     owner: 'cat_05', eat: 'cat_06', diet: 'cat_07', beauty: 'cat_08',
-    hair: 'cat_09', solo: 'cat_10', pet: 'cat_11'
+    hair: 'cat_09', solo: 'cat_10', pet: 'cat_11', homecafe: 'cat_12'
   };
 
   var ICONS = {
@@ -25,6 +26,7 @@
     hair: '<circle cx="6" cy="6.5" r="2.7"/><circle cx="6" cy="17.5" r="2.7"/><path d="M20 3.5 8.2 15.3"/><path d="M14.2 14.4 20 20.5"/><path d="M8.2 8.7 11 11.5"/>',
     solo: '<path d="M3.5 9.7 12 3.3l8.5 6.4V20a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M9.4 21v-7.4h5.2V21"/>',
     pet: '<circle cx="7.3" cy="9.2" r="1.9"/><circle cx="12" cy="7.1" r="1.9"/><circle cx="16.7" cy="9.2" r="1.9"/><path d="M12 12.4c2.8 0 5 2.1 5 4.1 0 1.5-1.2 2.7-2.8 2.7-.9 0-1.3-.4-2.2-.4s-1.3.4-2.2.4c-1.6 0-2.8-1.2-2.8-2.7 0-2 2.2-4.1 5-4.1z"/>',
+    homecafe: '<path d="M4.5 8.5h11v5.2a4 4 0 0 1-4 4h-3a4 4 0 0 1-4-4z"/><path d="M15.5 10h1.8a2.2 2.2 0 0 1 0 4.4h-1.8"/><path d="M4 21h13"/>',
     all: '<path d="M4.5 9.5h15l-1.2 9.4a2 2 0 0 1-2 1.8H7.7a2 2 0 0 1-2-1.8z"/><path d="M8.8 9.5V7a3.2 3.2 0 0 1 6.4 0v2.5"/>',
     fresh: '<path d="M12 21v-7"/><path d="M12 14c-3.6 0-6.5-2.9-6.5-6.5C9.1 7.5 12 10.4 12 14z"/><path d="M12 14c3.6 0 6.5-2.9 6.5-6.5C14.9 7.5 12 10.4 12 14z"/>'
   };
@@ -48,7 +50,8 @@
     beauty:     { label: '할매 피부관리',        group: 'living', desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교' },
     hair:       { label: '헤어관리',            group: 'living', desc: '샴푸·두피 케어 — 한 통·한 mL 단가로 비교' },
     menu:       { label: '오늘 뭐 먹지?',      group: 'living', desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴' },
-    pet:        { label: '반려동물',           group: 'living', desc: '강아지·고양이 사료와 용품 — 확인한 상품만' }
+    pet:        { label: '반려동물',           group: 'living', desc: '강아지·고양이 사료와 용품 — 확인한 상품만' },
+    homecafe:   { label: '홈카페·티타임',      group: 'living', desc: '커피·차·디저트 — 집에서 마시는 한 잔의 값으로 비교' }
   };
 
   var OWNER_SUBS = ['all', 'owner', 'cafe', 'restaurant'];
@@ -75,6 +78,13 @@
         '<span class="m-more">' + (on ? '전체 재료 보기' : '재료 보기') + ' ›</span></button>';
     }).join('') + '</div>' +
       '<p class="menu-caveat">첫 장보기와 1회 원가는 다른 지출입니다 · 남은 재료를 다시 쓸 때만 다음 끼니 절약으로 계산했습니다<br>카드를 누르면 그 메뉴 재료만 모아 보여 줍니다</p>';
+  }
+
+  /* 홈카페·티타임 노출 순서 — 디저트 → 마실 것 → 곁들임. 여기 없는 새 상품은 맨 앞에 온다. */
+  var HOME_CAFE_ORDER = [124, 67, 68, 122, 123, 66, 24, 22, 23, 20, 79];
+  function cafeRank(p) {
+    var i = HOME_CAFE_ORDER.indexOf(Number(p.no));
+    return i === -1 ? -1 : i;
   }
 
   var SECTIONS = {
@@ -153,10 +163,18 @@
       desc: '강아지·고양이 사료와 용품 — 할매가 직접 확인한 상품만 모았습니다',
       note: '확인한 상품만 올립니다 · 품절·종료된 상품은 흐리게 표시되고 맨 뒤로 갑니다',
       match: function (p) { return p.category === 'pet' || has(p, 'pet'); }
+    },
+    homecafe: {
+      emoji: '☕', title: '홈카페·티타임',
+      desc: '커피·차·디저트 — 집에서 한 잔 마실 때 아끼는 값으로 골랐습니다',
+      note: '디저트·음료는 원래 코너에도 그대로 남아 있습니다 · 가격·할인율은 확인한 시점 기준',
+      match: function (p) { return p.category === 'homecafe' || has(p, 'homecafe'); },
+      sort: function (a, b) { return cafeRank(a) - cafeRank(b); }
     }
   };
 
-  /* 홈 카테고리 칸 — 11개 (3열, 마지막 줄 2칸) 2026-12-15 사용자 지정 순서에서 토스 칸 제외 */
+  /* 홈 카테고리 칸 — 12개 (폰 3열×4줄 · PC 6열×2줄)
+     2026-12-15 사용자 지정 순서에서 토스 칸을 빼고, 2026-12-18 홈카페·티타임을 12번째로 추가 */
   var GRID_MENU = [
     { id: 'lowest', label: '역대급 핫딜' },
     { id: 'today',  label: '오늘만 특가' },
@@ -168,7 +186,8 @@
     { id: 'beauty', label: '할매 피부관리' },
     { id: 'hair',   label: '할매 헤어관리' },
     { id: 'solo',   label: '자취생 절약템' },
-    { id: 'pet',    label: '댕냥이 추천템' }
+    { id: 'pet',    label: '댕냥이 추천템' },
+    { id: 'homecafe', label: '홈카페·티타임' }
   ];
 
   /* 하단 고정 탭바 */
@@ -335,7 +354,7 @@
       '</div>';
   }
 
-  /* 3칸씩 — 11칸이라 마지막 줄은 2칸 */
+  /* 3칸씩 — 12칸이라 폰에서는 4줄이 꽉 찬다 */
   function appGridHTML() {
     return '<div class="appgrid">' + GRID_MENU.map(function (m) {
       return '<a class="app cat-' + m.id + '" href="#' + m.id + '">' +

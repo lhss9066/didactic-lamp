@@ -319,7 +319,9 @@
       "menuGroups": [],
       "tip": "껍질 안 벗기고 그대로 갈아 스무디 만든다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "homecafe"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
@@ -357,7 +359,9 @@
       "menuGroups": [],
       "tip": "망고라떼 한 잔에 두 스푼, 1kg이면 넉넉하다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "homecafe"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
@@ -376,7 +380,9 @@
       "menuGroups": [],
       "tip": "과육이 큼직해서 에이드에 넣으면 티가 난다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "homecafe"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
@@ -395,7 +401,9 @@
       "menuGroups": [],
       "tip": "겨울 유자차 한 잔에 두 스푼, 2kg이면 손님 많은 날도 넉넉",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "homecafe"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
@@ -883,7 +891,8 @@
       "reviewCount": null,
       "tags": [
         "today",
-        "NEW"
+        "NEW",
+        "homecafe"
       ],
       "soldOut": false,
       "ended": false,
@@ -906,7 +915,8 @@
       "tags": [
         "today",
         "review",
-        "NEW"
+        "NEW",
+        "homecafe"
       ],
       "soldOut": false,
       "ended": false,
@@ -1335,7 +1345,8 @@
       "reviewCount": null,
       "tags": [
         "today",
-        "NEW"
+        "NEW",
+        "homecafe"
       ],
       "soldOut": false,
       "ended": false,
@@ -1377,7 +1388,8 @@
       "tip": "한 팩 1,349원, 커피맛이라 아침에 마시기 좋다",
       "reviewCount": null,
       "tags": [
-        "today"
+        "today",
+        "homecafe"
       ],
       "soldOut": false,
       "ended": false,
@@ -1398,7 +1410,8 @@
       "tip": "474ml 큰 통이 5,900원, 60일 최저가 찍었다",
       "reviewCount": null,
       "tags": [
-        "lowest"
+        "lowest",
+        "homecafe"
       ],
       "soldOut": false,
       "ended": false,
@@ -1418,7 +1431,9 @@
       "menuGroups": [],
       "tip": "한 개 1,673원, 4개입이라 부담 없다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "homecafe"
+      ],
       "soldOut": false,
       "ended": false,
       "new": true
@@ -1635,7 +1650,9 @@
       "menuGroups": [],
       "tip": "무가당이라 두 통이면 일주일 아침이 된다",
       "reviewCount": null,
-      "tags": [],
+      "tags": [
+        "homecafe"
+      ],
       "soldOut": false,
       "ended": false,
       "new": false
