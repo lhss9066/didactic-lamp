@@ -1,12 +1,12 @@
 # 짠순이 할매 핫딜 (salim hotdeal)
 
-쿠팡·토스 핫딜을 매일 확인해서 골라 놓은 **알뜰 쇼핑 큐레이션 사이트**입니다.
+쿠팡 핫딜을 매일 확인해서 골라 놓은 **알뜰 쇼핑 큐레이션 사이트**입니다.
 GitHub에 파일을 올리면 Cloudflare Pages가 자동으로 새 사이트를 만들어 줍니다. 서버·빌드 과정 없이 **순수 HTML/CSS/JS + JSON** 만 씁니다.
 
 ```
 index.html            화면 틀 (손으로 고칠 일 거의 없음)
 assets/style.css      디자인 (색·글씨 크기)
-assets/app.js         검색·탭·품절 표시 기능·12개 카테고리 설정
+assets/app.js         검색·탭·품절 표시 기능·11개 카테고리 설정
 assets/img/           상품 사진 (p001.webp~ , menu_01~05.webp) + 대표 로고(halmae-logo.webp) + 카테고리 아이콘(cat_01~cat_11.webp)
 data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바뀝니다
 ```
@@ -59,12 +59,12 @@ data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바
 | 칸 | 뜻 | 쓰는 법 |
 |---|---|---|
 | `no` | 상품 번호 | `1`부터 차례대로, 겹치지 않게. 새 상품은 맨 위 `nextNo` 값(2026-12-16 기준 `122`) |
-| `id` | 상품 고유 아이디 | `p117`, `t007` 처럼 겹치지 않게 (`no`와 다른 칸) |
+| `id` | 상품 고유 아이디 | `p117`, `p122` 처럼 겹치지 않게 (`no`와 다른 칸) |
 | `name` | 상품명 | 쿠팡 상품명 그대로 |
 | `price` | 지금 판매가(원) | 숫자만. 모르면 `null` → 카드에 "가격은 쿠팡에서 확인" 표시 |
 | `originalPrice` | 정가(원) | 모르면 `null` |
 | `discount` | 할인율(%) | **확인된 경우만** 숫자, 모르면 `null` |
-| `platform` | 판매처 | `coupang` / `naver` / `toss` |
+| `platform` | 판매처 | `coupang` / `naver` |
 | `url` | 제휴 링크 | 쿠팡 파트너스 단축 링크 `https://link.coupang.com/a/...` |
 | `image` | 사진 경로 | `assets/img/p097.webp` |
 | `category` | 코너 | 아래 표 참고 |
@@ -78,7 +78,7 @@ data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바
 
 ### category (코너)
 
-홈은 **12칸(3열×4줄)** 입니다. `assets/app.js` 의 `SECTIONS`·`GRID_MENU` 에서 순서·이름을 바꿉니다.
+홈은 **11칸(3열, 마지막 줄 2칸)** 입니다. `assets/app.js` 의 `SECTIONS`·`GRID_MENU` 에서 순서·이름을 바꿉니다.
 
 | 홈 칸 이름 | 코너 ID | 무엇이 보이나 |
 |---|---|---|
@@ -93,7 +93,6 @@ data/products.json    ★ 상품 목록 — 여기만 고치면 사이트가 바
 | ✂️ 할매 헤어관리 | `hair` | `category: hair` 또는 `tags: hair` (샴푸·두피 케어) |
 | 🏠 자취생 절약템 | `solo` | `tags: solo` (1인가구 살림템) |
 | 🐾 댕냥이 추천템 | `pet` | `category: pet` 또는 `tags: pet` (강아지·고양이) |
-| 🔵 토스 혜택·추천템 | `toss` | `platform: toss` (발급된 토스 쉐어링크만) |
 
 `category` 값(상품이 속한 곳):
 

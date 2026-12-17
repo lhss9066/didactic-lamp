@@ -5,15 +5,7 @@
   var DATA_URL = 'data/products.json';
   var TUK_URL = 'https://api.tuk.im/invite/ZgjsOxwt';
 
-  /* 토스 공식 심볼 (토스 브랜드 리소스 CDN static.toss.im/logos/svg/logo-toss-symbol-black.svg 의 path 그대로,
-     색만 토스 블루 #0064FF). 홈 아이콘 칸·코너 제목의 파란 동그라미(🔵)를 이 심볼로 바꾼다 (2026-12-15) */
-  var TOSS_SYMBOL =
-    '<svg class="ic-toss" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">' +
-      '<path fill="#0064FF" d="m16.423 6.31c2.072-.908 4.146-1.522 6.155-1.879.34-.065.631.226.568.549l-1.392 6.511c6.721-1.036 12.503.745 14.284 4.94 2.382 5.603-3.238 13.328-12.552 17.264-2.088.892-4.162 1.506-6.171 1.862-.34.065-.615-.226-.552-.549l1.376-6.495c-6.721 1.036-12.503-.761-14.284-4.94-2.363-5.603 3.257-13.328 12.569-17.264z"/>' +
-    '</svg>';
-
-  /* 카테고리 아이콘 — 사용자가 그려 보낸 할매 캐릭터 아이콘 11종(cat_01~cat_11.webp)을 그대로 쓰고,
-     12번 토스 칸만 같은 규격의 둥근 사각 박스 안에 토스 공식 심볼을 넣는다 (2026-12-15 최종 적용).
+  /* 카테고리 아이콘 — 사용자가 그려 보낸 할매 캐릭터 아이콘 11종(cat_01~cat_11.webp)을 그대로 쓴다.
      아래 선 아이콘 세트는 캐릭터 그림이 없는 칸(전체 상품·새 상품 등)의 대체용으로만 남긴다. */
   var CAT_IMG = {
     lowest: 'cat_01', today: 'cat_02', review: 'cat_03', value: 'cat_04',
@@ -33,13 +25,11 @@
     hair: '<circle cx="6" cy="6.5" r="2.7"/><circle cx="6" cy="17.5" r="2.7"/><path d="M20 3.5 8.2 15.3"/><path d="M14.2 14.4 20 20.5"/><path d="M8.2 8.7 11 11.5"/>',
     solo: '<path d="M3.5 9.7 12 3.3l8.5 6.4V20a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M9.4 21v-7.4h5.2V21"/>',
     pet: '<circle cx="7.3" cy="9.2" r="1.9"/><circle cx="12" cy="7.1" r="1.9"/><circle cx="16.7" cy="9.2" r="1.9"/><path d="M12 12.4c2.8 0 5 2.1 5 4.1 0 1.5-1.2 2.7-2.8 2.7-.9 0-1.3-.4-2.2-.4s-1.3.4-2.2.4c-1.6 0-2.8-1.2-2.8-2.7 0-2 2.2-4.1 5-4.1z"/>',
-    toss: '',
     all: '<path d="M4.5 9.5h15l-1.2 9.4a2 2 0 0 1-2 1.8H7.7a2 2 0 0 1-2-1.8z"/><path d="M8.8 9.5V7a3.2 3.2 0 0 1 6.4 0v2.5"/>',
     fresh: '<path d="M12 21v-7"/><path d="M12 14c-3.6 0-6.5-2.9-6.5-6.5C9.1 7.5 12 10.4 12 14z"/><path d="M12 14c3.6 0 6.5-2.9 6.5-6.5C14.9 7.5 12 10.4 12 14z"/>'
   };
 
   function iconSVG(id) {
-    if (id === 'toss') return TOSS_SYMBOL;
     var paths = ICONS[id];
     if (!paths) return '';
     return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" ' +
@@ -58,8 +48,7 @@
     beauty:     { label: '할매 피부관리',        group: 'living', desc: '매달 다시 사는 데일리 뷰티 — 한 매·한 개 단가로 비교' },
     hair:       { label: '헤어관리',            group: 'living', desc: '샴푸·두피 케어 — 한 통·한 mL 단가로 비교' },
     menu:       { label: '오늘 뭐 먹지?',      group: 'living', desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴' },
-    pet:        { label: '반려동물',           group: 'living', desc: '강아지·고양이 사료와 용품 — 확인한 상품만' },
-    toss:       { label: '토스 최저가 추천템',   group: 'toss', desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품' }
+    pet:        { label: '반려동물',           group: 'living', desc: '강아지·고양이 사료와 용품 — 확인한 상품만' }
   };
 
   var OWNER_SUBS = ['all', 'owner', 'cafe', 'restaurant'];
@@ -164,16 +153,10 @@
       desc: '강아지·고양이 사료와 용품 — 할매가 직접 확인한 상품만 모았습니다',
       note: '확인한 상품만 올립니다 · 품절·종료된 상품은 흐리게 표시되고 맨 뒤로 갑니다',
       match: function (p) { return p.category === 'pet' || has(p, 'pet'); }
-    },
-    toss: {
-      emoji: '🔵', title: '토스 혜택·추천템',
-      desc: '토스쇼핑 쉐어링크로 할매가 직접 발급한 상품만 모았습니다',
-      note: '쉐어링크를 실제로 발급받은 상품만 올립니다 · 토스에서 가격이 확인되지 않는 상품은 \'가격은 토스에서 확인\'으로 적습니다',
-      match: function (p) { return p.platform === 'toss'; }
     }
   };
 
-  /* 홈 카테고리 칸 — 12개 (3열×4줄) 2026-12-15 사용자 지정 순서 */
+  /* 홈 카테고리 칸 — 11개 (3열, 마지막 줄 2칸) 2026-12-15 사용자 지정 순서에서 토스 칸 제외 */
   var GRID_MENU = [
     { id: 'lowest', label: '역대급 핫딜' },
     { id: 'today',  label: '오늘만 특가' },
@@ -185,8 +168,7 @@
     { id: 'beauty', label: '할매 피부관리' },
     { id: 'hair',   label: '할매 헤어관리' },
     { id: 'solo',   label: '자취생 절약템' },
-    { id: 'pet',    label: '댕냥이 추천템' },
-    { id: 'toss',   label: '토스 혜택·추천템' }
+    { id: 'pet',    label: '댕냥이 추천템' }
   ];
 
   /* 하단 고정 탭바 */
@@ -205,9 +187,7 @@
 
   var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null };
 
-  /* 아이콘: 12칸 모두 같은 선 아이콘 세트(토스만 공식 심볼) */
   function catIcon(id) {
-    if (id === 'toss') return TOSS_SYMBOL;
     var f = CAT_IMG[id];
     if (!f) return iconSVG(id);
     return '<img class="ic-cat" src="assets/img/' + f + '.webp" alt="" width="116" height="116" decoding="async">';
@@ -215,7 +195,7 @@
   function iconChip(id) {
     var icon = catIcon(id);
     if (!icon) return id;
-    var mod = id === 'toss' ? ' ic-chip-toss' : (CAT_IMG[id] ? ' ic-chip-img' : '');
+    var mod = CAT_IMG[id] ? ' ic-chip-img' : '';
     return '<span class="ic-chip' + mod + ' cat-' + id + '">' + icon + '</span>';
   }
 
@@ -296,9 +276,7 @@
     if (has(p, 'goldbox')) out += '<span class="pb pb-gold">⏰ 골드박스</span>';
     if (p.reviewCount) out += '<span class="pb pb-review">⭐ 상품평 ' + p.reviewCount.toLocaleString('ko-KR') + '</span>';
     if (p.new) out += '<span class="pb pb-new">NEW</span>';
-    var shop = p.platform === 'toss'
-      ? ['토스', 'pb-toss']
-      : (p.platform === 'naver' ? ['네이버', 'pb-naver'] : ['쿠팡', 'pb-coupang']);
+    var shop = p.platform === 'naver' ? ['네이버', 'pb-naver'] : ['쿠팡', 'pb-coupang'];
     out += '<span class="pb pb-shop ' + shop[1] + '">' + shop[0] + '</span>';
     return out;
   }
@@ -311,7 +289,7 @@
         (p.originalPrice && p.originalPrice > p.price ? '<s class="pp-orig">' + won(p.originalPrice) + '</s>' : '') +
         (p.discount ? '<em class="pp-disc">-' + p.discount + '%</em>' : '');
     } else {
-      price = '<b class="pp-now ask">' + (p.platform === 'toss' ? '가격은 토스에서 확인' : '가격은 쿠팡에서 확인') + '</b>';
+      price = '<b class="pp-now ask">가격은 쿠팡에서 확인</b>';
     }
     return '' +
       '<a class="pcard' + (off ? ' is-off' : '') + (numHit ? ' num-hit' : '') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' +
@@ -343,7 +321,7 @@
   function tukHTML() {
     return '<div class="tuk">' +
       '<div class="tuk-tx"><b>💸 결제 전에 툭(TUK) 한 번 거쳐가기</b>' +
-      '<p>쿠팡 최대 3% · 네이버쇼핑 1.5% · 토스쇼핑 최대 4.5% 적립<br>적립률과 지급 조건은 툭 앱에서 확인하세요</p></div>' +
+      '<p>쿠팡 최대 3% · 네이버쇼핑 1.5% 적립<br>적립률과 지급 조건은 툭 앱에서 확인하세요</p></div>' +
       '<a href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">툭 시작하기</a>' +
       '</div>';
   }
@@ -357,11 +335,11 @@
       '</div>';
   }
 
-  /* 3칸씩 4줄 — 12칸이라 마지막 줄도 꽉 찬다 */
+  /* 3칸씩 — 11칸이라 마지막 줄은 2칸 */
   function appGridHTML() {
     return '<div class="appgrid">' + GRID_MENU.map(function (m) {
       return '<a class="app cat-' + m.id + '" href="#' + m.id + '">' +
-        '<span class="app-ic' + (m.id === 'toss' ? ' app-ic-toss' : '') + '">' + catIcon(m.id) + '</span>' +
+        '<span class="app-ic">' + catIcon(m.id) + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
     }).join('') + '</div>';
   }
@@ -396,13 +374,12 @@
   function tukBannerHTML() {
     return '<a class="tuk-banner" href="' + TUK_URL + '" target="_blank" rel="noopener noreferrer">' +
       '<span class="tb-tx"><b>💸 결제 전 툭(TUK) 한 번만 거쳐가기</b>' +
-      '<span class="tb-sub">쿠팡 최대 3% · 네이버 1.5% · 토스 최대 4.5% 적립</span>' +
+      '<span class="tb-sub">쿠팡 최대 3% · 네이버 1.5% 적립</span>' +
       '<span class="tb-fine">적립률과 지급 조건은 툭 앱에서 확인하세요</span></span>' +
       '<span class="tb-btn">툭 적립 시작하기 →</span></a>';
   }
 
   function homeHTML() {
-    /* 토스 혜택·추천템은 위 12칸 그리드의 마지막 칸으로 올라갔다 — 아래 한 줄 배너는 중복이라 두지 않는다 */
     var html = statsHTML() + appGridHTML() + tukBannerHTML();
 
     var pop = popularHTML();
@@ -479,19 +456,6 @@
     var s = SECTIONS[tab];
     var groups = selectFor(tab, state.sub);
     var html = screenHeadHTML(tab) + subsHTML(tab);
-
-    if (tab === 'toss') {
-      var tossList = applyOff(state.products.filter(s.match));
-      html += toolbarHTML('토스 혜택·추천템', tossList.length);
-      html += '<div class="sect-note">' + esc(s.note) + '</div>';
-      html += '<div class="sect-note">※ 토스 혜택·추천템은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</div>';
-      html += tukHTML();
-      html += '<div class="gap"></div>';
-      html += tossList.length ? listHTML(tossList) : emptyHTML('toss', '토스 혜택·추천템은 아직 비어 있어요',
-        '토스쇼핑 쉐어링크를 실제로 발급받은 상품만 올립니다.<br>지금은 툭(TUK)으로 토스쇼핑 적립부터 챙기세요.',
-        '오늘만 특가 보기', 'today');
-      return html;
-    }
 
     var total = 0;
     groups.forEach(function (g) { total += applyOff(g.list).length; });

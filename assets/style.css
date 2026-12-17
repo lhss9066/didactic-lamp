@@ -151,7 +151,7 @@ img{max-width:100%}
   text-align:center;line-height:1.28;word-break:keep-all;
   max-width:100%;
 }
-/* 칸별 파스텔 (보라·아이보리 톤과 어울리는 12색) */
+/* 칸별 파스텔 (보라·아이보리 톤과 어울리는 11색) */
 .cat-lowest{--ac:#e2663f;--ab:#ffece4;--ab2:#ffd6c5}
 .cat-today{--ac:#bd8400;--ab:#fff3d6;--ab2:#ffe6a8}
 .cat-review{--ac:#bd5583;--ab:#fce8f1;--ab2:#f6d0e0}
@@ -163,14 +163,8 @@ img{max-width:100%}
 .cat-hair{--ac:#4f5cc0;--ab:#ececfb;--ab2:#d9daf6}
 .cat-solo{--ac:#3f78c7;--ab:#e8f0fc;--ab2:#d1e0f8}
 .cat-pet{--ac:#a1733d;--ab:#fbeee0;--ab2:#f1dbc2}
-.cat-toss{--ac:#0064FF;--ab:#e3eefc;--ab2:#d5e6fb}
 .cat-all{--ac:#6c4ab6;--ab:#efe9fc;--ab2:#e3d8fb}
 .cat-fresh{--ac:#3d8f5f;--ab:#e7f5ec;--ab2:#cbe8d6}
-/* 토스 칸은 이모지 대신 토스 공식 심볼 SVG — 테두리·모서리·배경을 캐릭터 아이콘과 같은 규격으로 */
-.ic-toss{display:block;width:56%;height:56%}
-.app-ic-toss{
-  background:#E5F0FF;border:2.5px solid #2E0F4E;border-radius:13%;
-}
 /* 코너 화면 제목 옆 아이콘 칩 */
 .ic-chip{
   display:inline-grid;place-items:center;width:26px;height:26px;border-radius:9px;
@@ -180,7 +174,6 @@ img{max-width:100%}
 /* 캐릭터 그림 칩은 그림이 둥근 모서리를 갖고 있어 칩 테두리·배경을 두지 않는다 */
 .ic-chip-img{background:none;border:0}
 .ic-chip img{display:block;width:100%;height:100%}
-.ic-chip-toss{background:#E5F0FF;border:1.5px solid #2E0F4E;border-radius:13%}
 .ic-chip svg{display:block;width:17px;height:17px}
 
 /* 화면 머리 */
@@ -476,7 +469,6 @@ img{max-width:100%}
   .subs{padding:0 16px}
 }
 
-/* 쿠팡 / 토스 / 네이버 뱃지 색 구분 */
+/* 쿠팡 / 네이버 뱃지 색 구분 */
 .pb-coupang{background:#fdeeee;color:#c0392b}
-.pb-toss{background:#e7f0ff;color:#1a4b8c}
 .pb-naver{background:#e8f6ea;color:#1f7a3a}
