@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-18",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 133,
+  "nextNo": 135,
   "products": [
+    {
+      "no": 133,
+      "id": "p128",
+      "name": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p, 자색고구마, DA-SPOTATO",
+      "price": 27700,
+      "originalPrice": 63800,
+      "discount": 56,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9196345662?itemId=27146244205&vendorItemId=94114100291&lptag=AF1984505",
+      "image": "assets/img/p128.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "겨울에 손 시려 핫팩 챙겨 다닐 때 — 충전식 손난로 2개, 60일 평균보다 22% 빠졌다",
+      "reviewCount": 476,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 134,
+      "id": "p129",
+      "name": "대야농협 2026년산 햅쌀 큰들의꿈 신동진 완전미, 10kg, 1개, 특등급",
+      "price": 31980,
+      "originalPrice": 44900,
+      "discount": 28,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9455071707?itemId=28131223272&vendorItemId=95086842151&lptag=AF1984505",
+      "image": "assets/img/p129.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "집밥 원가의 기본 쌀 — 2026년산 특등급 10kg, 60일 평균보다 6% 빠진 최저가",
+      "reviewCount": 2745,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 131,
       "id": "p126",
