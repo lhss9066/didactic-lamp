@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-18",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 131,
+  "nextNo": 133,
   "products": [
+    {
+      "no": 131,
+      "id": "p126",
+      "name": "휘슬러 에센 레드 실리콘 볶음스푼, 혼합 색상, 1개",
+      "price": 15990,
+      "originalPrice": 56000,
+      "discount": 71,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/5237524521?itemId=7390770068&vendorItemId=5253298249&lptag=AF1984505",
+      "image": "assets/img/p126.webp",
+      "category": "kitchen",
+      "menuGroups": [],
+      "tip": "코팅팬에 쇠 주걱 쓰다 코팅 긁힐 때 — 실리콘 헤드에 스테인리스 손잡이, 60일 평균보다 23% 빠졌다",
+      "reviewCount": null,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 132,
+      "id": "p127",
+      "name": "연세두유 무가당 국산약콩 99%, 190ml, 16개",
+      "price": 10650,
+      "originalPrice": 17900,
+      "discount": 41,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8997954886?itemId=25946550087&lptag=AF1984505",
+      "image": "assets/img/p127.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "아침 대용 두유 한 팩 — 190ml 16팩, 한 팩 666원꼴로 60일 평균보다 25% 빠졌다",
+      "reviewCount": null,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 129,
       "id": "p124",
