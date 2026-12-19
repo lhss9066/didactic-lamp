@@ -4,8 +4,53 @@
   "updatedAt": "2026-12-19",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 137,
+  "nextNo": 139,
   "products": [
+    {
+      "no": 137,
+      "id": "p132",
+      "name": "CHiQ 미니 소형 112L 2도어 냉장고 방문설치, 매트 그레이지, R112D1-MG1TM",
+      "price": 176840,
+      "originalPrice": 208050,
+      "discount": 15,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jBvZB3mlGK",
+      "image": "assets/img/p132.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "원룸 자취방 작은 냉장고 대신 — 112L 2도어, 60일 평균보다 21% 빠진 최저가",
+      "reviewCount": 77,
+      "tags": [
+        "lowest",
+        "solo",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 138,
+      "id": "p133",
+      "name": "DASH 워터팝 물때 클리너, 750ml, 2개",
+      "price": 14500,
+      "originalPrice": 28400,
+      "discount": 48,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jBv1FXKePY",
+      "image": "assets/img/p133.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "욕실·싱크대 물때 한 번에 — 750ml 두 통, 60일 평균보다 16% 빠진 최저가",
+      "reviewCount": 16502,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 135,
       "id": "p130",
