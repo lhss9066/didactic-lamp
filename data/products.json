@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-19",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 140,
+  "nextNo": 142,
   "products": [
+    {
+      "no": 140,
+      "id": "p135",
+      "name": "원형의 보온 고양이 강아지 침낭 숨숨집 방석 사계절용, M(2-9KG), 1개, 옐로우",
+      "price": 20800,
+      "originalPrice": null,
+      "discount": 9,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jBLfemlHGu",
+      "image": "assets/img/p135.webp",
+      "category": "pet",
+      "menuGroups": [],
+      "tip": "겨울 밤 발 시린 냥이·멍이 침대 대신 — 보온 숨숨집, 60일 평균보다 9% 빠진 최저가",
+      "reviewCount": 70,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 141,
+      "id": "p136",
+      "name": "해밀펫 왕뽀송하개 프리미엄 펫타올, 100x60cm, 1개, 그레이",
+      "price": 5500,
+      "originalPrice": null,
+      "discount": 4,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jBLhrYkNVs",
+      "image": "assets/img/p136.webp",
+      "category": "pet",
+      "menuGroups": [],
+      "tip": "목욕 후 부들부들 떠는 반려동물 — 100×60cm 흡수 타월, 60일 최저가",
+      "reviewCount": 184,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 139,
       "id": "p134",
