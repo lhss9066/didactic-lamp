@@ -4,8 +4,29 @@
   "updatedAt": "2026-12-19",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 139,
+  "nextNo": 140,
   "products": [
+    {
+      "no": 139,
+      "id": "p134",
+      "name": "롤린더 C240S-A 화이트 오크 (보드마카 기본포함) 1세트",
+      "price": 30400,
+      "originalPrice": null,
+      "discount": null,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jBK7lZGawC",
+      "image": "assets/img/p134.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "매년 버리는 종이 달력 대신 — 밀어서 맞추는 만년 달력, 보드마카·실리콘 데코 9개 포함",
+      "reviewCount": null,
+      "tags": [
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 137,
       "id": "p132",
