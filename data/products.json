@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 142,
+  "nextNo": 144,
   "products": [
+    {
+      "no": 142,
+      "id": "p137",
+      "name": "브릭홈 프리미엄 3겹 무표백 대나무 화장지, 1개, 30롤, 27m",
+      "price": 12240,
+      "originalPrice": 18900,
+      "discount": 35,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9428251682?itemId=28029195099&vendorItemId=96116513923&lptag=AF1984505",
+      "image": "assets/img/p137.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "해 바뀌기 전에 화장지 떨어질 때 — 3겹 무표백 대나무 30롤, 60일 평균보다 15% 빠진 최저가",
+      "reviewCount": 5803,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 143,
+      "id": "p138",
+      "name": "Perfectforyou 올라운드 창문 샷시 틈막이 문풍지 3m, 2개",
+      "price": 12240,
+      "originalPrice": null,
+      "discount": 31,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9020970148?itemId=26449555578&vendorItemId=96119559487&lptag=AF1984505",
+      "image": "assets/img/p138.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "찬 바람 새는 창문 샷시 틈 — 3m 두 롤로 막는 문풍지, 60일 평균보다 31% 빠진 최저가",
+      "reviewCount": 1812,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 140,
       "id": "p135",
@@ -86,7 +130,6 @@
       "tip": "원룸 자취방 작은 냉장고 대신 — 112L 2도어, 60일 평균보다 21% 빠진 최저가",
       "reviewCount": 77,
       "tags": [
-        "lowest",
         "solo",
         "NEW"
       ],
@@ -109,7 +152,6 @@
       "tip": "욕실·싱크대 물때 한 번에 — 750ml 두 통, 60일 평균보다 16% 빠진 최저가",
       "reviewCount": 16502,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -153,7 +195,6 @@
       "tip": "좁은 팬트리·싱크대 아래 수납 — 284×140×147mm 여섯 개, 60일 평균보다 18% 빠졌다",
       "reviewCount": 2493,
       "tags": [
-        "lowest",
         "solo",
         "NEW"
       ],
@@ -1889,9 +1930,7 @@
       "menuGroups": [],
       "tip": "마시는 비타민은 한 병에 천 원대, 겨울엔 이게 편하다",
       "reviewCount": null,
-      "tags": [
-        "lowest"
-      ],
+      "tags": [],
       "soldOut": false,
       "ended": false,
       "new": true
