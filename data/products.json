@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-20",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 146,
+  "nextNo": 148,
   "products": [
+    {
+      "no": 146,
+      "id": "p141",
+      "name": "대웅 프라임 절전형 오방향 전기스토브, 화이트, DHN-2H2405R",
+      "price": 27800,
+      "originalPrice": 49000,
+      "discount": 43,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9766656825?itemId=29232157498&vendorItemId=96151155844&lptag=AF1984505",
+      "image": "assets/img/p141.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "전기요금 걱정에 난방 망설여질 때 — 절전형 오방향 전기스토브, 60일 평균보다 16% 빠진 최저가",
+      "reviewCount": 47,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 147,
+      "id": "p142",
+      "name": "일리윤 세라마이드 아토 대용량 바디로션, 800ml, 1개",
+      "price": 19900,
+      "originalPrice": 34500,
+      "discount": 42,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9039379842?itemId=26848970374&vendorItemId=94075152010&lptag=AF1984505",
+      "image": "assets/img/p142.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "겨울에 팔다리 당기고 건조할 때 — 세라마이드 아토 대용량 바디로션 800ml, 60일 평균보다 9% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 144,
       "id": "p139",
