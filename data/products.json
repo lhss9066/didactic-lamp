@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-20",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 144,
+  "nextNo": 146,
   "products": [
+    {
+      "no": 144,
+      "id": "p139",
+      "name": "솔리비오 냉압착 엑스트라 버진 올리브오일, 1개, 1L",
+      "price": 11860,
+      "originalPrice": 16900,
+      "discount": 30,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9531799361?itemId=28426086660&vendorItemId=96060956515&lptag=AF1984505",
+      "image": "assets/img/p139.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "올리브오일 어떤 걸로 바꿀까 고민될 때 — 냉압착 엑스트라버진 1L, 60일 평균보다 7% 빠진 최저가",
+      "reviewCount": 898,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 145,
+      "id": "p140",
+      "name": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개",
+      "price": 17900,
+      "originalPrice": 22900,
+      "discount": 22,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8276935584?itemId=26576680004&vendorItemId=91817487380&lptag=AF1984505",
+      "image": "assets/img/p140.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "겨울 실내건조 빨래 냄새 아쉬울 때 — 호텔 컬렉션 미스티크 4.1L, 60일 평균보다 19% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 142,
       "id": "p137",
