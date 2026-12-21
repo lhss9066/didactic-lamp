@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 148,
+  "nextNo": 150,
   "products": [
+    {
+      "no": 148,
+      "id": "p143",
+      "name": "프레시지 블랙라벨 스테이크 2인분, 528g, 1개",
+      "price": 15300,
+      "originalPrice": null,
+      "discount": 30,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/156649288?itemId=451065930&vendorItemId=4117038641&lptag=AF1984505",
+      "image": "assets/img/p143.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 저녁 홈파티 메뉴 고민될 때 — 블랙라벨 스테이크 2인분, 60일 평균보다 30% 빠진 최저가",
+      "reviewCount": 2686,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 149,
+      "id": "p144",
+      "name": "[평균12Brix]서귀포 제철 감귤, 1박스, 5kg 로얄과",
+      "price": 10830,
+      "originalPrice": null,
+      "discount": 30,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9661792299?itemId=28883918977&vendorItemId=76331497948&lptag=AF1984505",
+      "image": "assets/img/p144.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 제철 과일 빠질 수 없지 — 12Brix 서귀포 감귤 5kg, 60일 평균보다 30% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 146,
       "id": "p141",
@@ -21,7 +65,6 @@
       "tip": "전기요금 걱정에 난방 망설여질 때 — 절전형 오방향 전기스토브, 60일 평균보다 16% 빠진 최저가",
       "reviewCount": 47,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -43,7 +86,6 @@
       "tip": "겨울에 팔다리 당기고 건조할 때 — 세라마이드 아토 대용량 바디로션 800ml, 60일 평균보다 9% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +107,6 @@
       "tip": "올리브오일 어떤 걸로 바꿀까 고민될 때 — 냉압착 엑스트라버진 1L, 60일 평균보다 7% 빠진 최저가",
       "reviewCount": 898,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +128,6 @@
       "tip": "겨울 실내건조 빨래 냄새 아쉬울 때 — 호텔 컬렉션 미스티크 4.1L, 60일 평균보다 19% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +149,6 @@
       "tip": "해 바뀌기 전에 화장지 떨어질 때 — 3겹 무표백 대나무 30롤, 60일 평균보다 15% 빠진 최저가",
       "reviewCount": 5803,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +170,6 @@
       "tip": "찬 바람 새는 창문 샷시 틈 — 3m 두 롤로 막는 문풍지, 60일 평균보다 31% 빠진 최저가",
       "reviewCount": 1812,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -261,7 +299,6 @@
       "tip": "주말 저녁 배달 떡볶이 대신 — 520g 네 봉, 60일 평균보다 27% 빠진 최저가",
       "reviewCount": 12907,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
