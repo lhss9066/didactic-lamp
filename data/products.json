@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-21",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 150,
+  "nextNo": 152,
   "products": [
+    {
+      "no": 150,
+      "id": "p145",
+      "name": "락앤락 비스프리 모듈러 직사각 밀폐용기, 6개, 직사각 260ml",
+      "price": 13570,
+      "originalPrice": 48750,
+      "discount": 72,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7755474060?itemId=739885107&vendorItemId=4868386140&lptag=AF1984505",
+      "image": "assets/img/p145.webp",
+      "category": "kitchen",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 반찬 준비할 때 — 락앤락 비스프리 모듈러 밀폐용기 6개, 60일 평균보다 23% 빠진 최저가",
+      "reviewCount": 6243,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 151,
+      "id": "p146",
+      "name": "보몽드 극세사 뉴쏘울 누빔패드, 샌드피치",
+      "price": 12530,
+      "originalPrice": null,
+      "discount": 29,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/126289261?itemId=24263119928&vendorItemId=91279813131&lptag=AF1984505",
+      "image": "assets/img/p146.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "한파에 침대 시려 잠 못 이룰 때 — 보몽드 극세사 뉴쏘울 누빔패드, 60일 평균보다 29% 빠진 최저가",
+      "reviewCount": 6943,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 148,
       "id": "p143",
