@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-21",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 152,
+  "nextNo": 154,
   "products": [
+    {
+      "no": 152,
+      "id": "p147",
+      "name": "르까프 방한 기모 바라클라바 LE6O001BLK, 블랙, 2개",
+      "price": 8450,
+      "originalPrice": 27000,
+      "discount": 69,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9775241237?itemId=29261923498&vendorItemId=96179661935&lptag=AF1984505",
+      "image": "assets/img/p147.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 목·귀 시려 출근길 힘들 때 — 르까프 방한 기모 바라클라바 2개, 60일 평균보다 37% 빠진 최저가",
+      "reviewCount": 232,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 153,
+      "id": "p148",
+      "name": "[선물패키지] 루시아이 홀리졸리 크리스마스 오너먼트 50p 세트 트리 장식, 1세트, 레드",
+      "price": 29900,
+      "originalPrice": 49900,
+      "discount": 40,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9116014916?itemId=26812515079&vendorItemId=93883953260&lptag=AF1984505",
+      "image": "assets/img/p148.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "크리스마스 트리 꾸밀 때 — 루시아이 홀리졸리 오너먼트 50p 세트, 60일 평균보다 12% 빠진 최저가",
+      "reviewCount": 454,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 150,
       "id": "p145",
