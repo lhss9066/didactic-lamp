@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-22",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 156,
+  "nextNo": 158,
   "products": [
+    {
+      "no": 156,
+      "id": "p151",
+      "name": "스타벅스 파베 초콜릿 밀크 16개입 (냉동), 165g, 1개",
+      "price": 15210,
+      "originalPrice": 17510,
+      "discount": 13,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9146335335?itemId=26927378942&vendorItemId=93896619299&lptag=AF1984505",
+      "image": "assets/img/p151.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 선물로 달달한 디저트 챙길 때 — 스타벅스 파베 초콜릿 밀크 16개입, 60일 평균보다 23% 빠진 최저가",
+      "reviewCount": 410,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 157,
+      "id": "p152",
+      "name": "곰곰 고기산적 (냉동), 1kg, 2개",
+      "price": 11700,
+      "originalPrice": 12900,
+      "discount": 9,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/1608824338?itemId=19224009053&vendorItemId=86340689327&lptag=AF1984505",
+      "image": "assets/img/p152.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 음식 준비할 때 — 곰곰 고기산적 1kg 두 개, 60일 평균보다 10% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 154,
       "id": "p149",
