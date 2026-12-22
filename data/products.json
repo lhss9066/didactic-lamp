@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-22",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 158,
+  "nextNo": 160,
   "products": [
+    {
+      "no": 158,
+      "id": "p153",
+      "name": "고급진 양념 돼지갈비 1kg(500g 2개입) (냉장), 1kg, 1개",
+      "price": 12190,
+      "originalPrice": 13800,
+      "discount": 12,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7320394171?itemId=18774042799&vendorItemId=85905590455&lptag=AF1984505",
+      "image": "assets/img/p153.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 메인 요리 준비할 때 — 고급진 양념 돼지갈비 1kg, 60일 평균보다 8% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 159,
+      "id": "p154",
+      "name": "러브심플 크리스마스 산타 양말 주머니 성탄절 벽걸이 장식 트리장식 서프라이즈 선물 소품, 4개, 체크무늬",
+      "price": 7800,
+      "originalPrice": 8800,
+      "discount": 11,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9162578649?itemId=27201154030&vendorItemId=90994215519&lptag=AF1984505",
+      "image": "assets/img/p154.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "손주 크리스마스 선물 준비할 때 — 러브심플 산타 양말 주머니 4개, 60일 평균보다 35% 빠진 최저가",
+      "reviewCount": 199,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 156,
       "id": "p151",
