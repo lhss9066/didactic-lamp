@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 154,
+  "nextNo": 156,
   "products": [
+    {
+      "no": 154,
+      "id": "p149",
+      "name": "크리스마스 갓성비 PVC 그린팁 트리 + 오너먼트 + 별토퍼 + 트리스커트 풀세트, 레드실버, 150cm",
+      "price": 9990,
+      "originalPrice": 37900,
+      "discount": 74,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8200166028?itemId=25557208390&vendorItemId=92548580658&lptag=AF1984505",
+      "image": "assets/img/p149.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "크리스마스 트리 아직 안 꾸몄을 때 — 크리스마스 갓성비 PVC 그린팁 트리 풀세트, 60일 평균보다 46% 빠진 최저가",
+      "reviewCount": 1872,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 155,
+      "id": "p150",
+      "name": "이니스프리 에너지 마스크 스페셜 10종 x 2p 세트, 20개입, 1개",
+      "price": 8900,
+      "originalPrice": 40000,
+      "discount": 78,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7525816502?itemId=19748354722&vendorItemId=86851899069&lptag=AF1984505",
+      "image": "assets/img/p150.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "크리스마스 파티 전 피부 관리 선물 — 이니스프리 에너지 마스크 스페셜 10종 세트, 60일 평균보다 42% 빠진 최저가",
+      "reviewCount": 1054,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 152,
       "id": "p147",
@@ -21,7 +65,6 @@
       "tip": "한파에 목·귀 시려 출근길 힘들 때 — 르까프 방한 기모 바라클라바 2개, 60일 평균보다 37% 빠진 최저가",
       "reviewCount": 232,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -43,7 +86,6 @@
       "tip": "크리스마스 트리 꾸밀 때 — 루시아이 홀리졸리 오너먼트 50p 세트, 60일 평균보다 12% 빠진 최저가",
       "reviewCount": 454,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +107,6 @@
       "tip": "크리스마스 홈파티 반찬 준비할 때 — 락앤락 비스프리 모듈러 밀폐용기 6개, 60일 평균보다 23% 빠진 최저가",
       "reviewCount": 6243,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +128,6 @@
       "tip": "한파에 침대 시려 잠 못 이룰 때 — 보몽드 극세사 뉴쏘울 누빔패드, 60일 평균보다 29% 빠진 최저가",
       "reviewCount": 6943,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +149,6 @@
       "tip": "크리스마스 저녁 홈파티 메뉴 고민될 때 — 블랙라벨 스테이크 2인분, 60일 평균보다 30% 빠진 최저가",
       "reviewCount": 2686,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +170,6 @@
       "tip": "크리스마스 홈파티 제철 과일 빠질 수 없지 — 12Brix 서귀포 감귤 5kg, 60일 평균보다 30% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
