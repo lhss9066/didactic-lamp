@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 160,
+  "nextNo": 162,
   "products": [
+    {
+      "no": 160,
+      "id": "p155",
+      "name": "농협안심한우 1등급 안심 구이용 (냉장), 200g, 1개",
+      "price": 22400,
+      "originalPrice": 46760,
+      "discount": 52,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7075134080?itemId=17582711171&vendorItemId=84749286606&lptag=AF1984505",
+      "image": "assets/img/p155.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 고기 요리 준비할 때 — 농협안심한우 1등급 안심 구이용 200g, 60일 평균보다 25% 빠진 최저가",
+      "reviewCount": 1323,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 161,
+      "id": "p156",
+      "name": "더바디샵 바디 로션 화이트머스크, 400ml, 1개",
+      "price": 20580,
+      "originalPrice": 36000,
+      "discount": 43,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8207726820?itemId=13308748220&vendorItemId=86250254399&lptag=AF1984505",
+      "image": "assets/img/p156.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "크리스마스 선물 준비할 때 — 더바디샵 바디 로션 화이트머스크 400ml, 60일 평균보다 19% 빠진 최저가",
+      "reviewCount": 7318,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 158,
       "id": "p153",
@@ -21,7 +65,6 @@
       "tip": "크리스마스 홈파티 메인 요리 준비할 때 — 고급진 양념 돼지갈비 1kg, 60일 평균보다 8% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +108,6 @@
       "tip": "크리스마스 선물로 달달한 디저트 챙길 때 — 스타벅스 파베 초콜릿 밀크 16개입, 60일 평균보다 23% 빠진 최저가",
       "reviewCount": 410,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +129,6 @@
       "tip": "크리스마스 홈파티 음식 준비할 때 — 곰곰 고기산적 1kg 두 개, 60일 평균보다 10% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +150,6 @@
       "tip": "크리스마스 트리 아직 안 꾸몄을 때 — 크리스마스 갓성비 PVC 그린팁 트리 풀세트, 60일 평균보다 46% 빠진 최저가",
       "reviewCount": 1872,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +171,6 @@
       "tip": "크리스마스 파티 전 피부 관리 선물 — 이니스프리 에너지 마스크 스페셜 10종 세트, 60일 평균보다 42% 빠진 최저가",
       "reviewCount": 1054,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
