@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-23",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 164,
+  "nextNo": 166,
   "products": [
+    {
+      "no": 164,
+      "id": "p159",
+      "name": "삼립 키키오븐 차곡차곡 순수한 우유케이크 (냉동), 450g, 1개",
+      "price": 17600,
+      "originalPrice": 22000,
+      "discount": 20,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9792384700?itemId=29318889886&vendorItemId=96233806421&lptag=AF1984505",
+      "image": "assets/img/p159.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 이브 디저트 준비할 때 — 삼립 키키오븐 순수한 우유케이크 450g, 60일 평균보다 6% 빠진 최저가",
+      "reviewCount": 116,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 165,
+      "id": "p160",
+      "name": "고급진 양념 닭갈비, 1kg, 1개",
+      "price": 11890,
+      "originalPrice": 14900,
+      "discount": 20,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7415469559?itemId=19223412381&vendorItemId=86340105546&lptag=AF1984505",
+      "image": "assets/img/p160.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 메인 요리 준비할 때 — 고급진 양념 닭갈비 1kg, 60일 평균보다 7% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 162,
       "id": "p157",
