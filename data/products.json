@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-23",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 162,
+  "nextNo": 164,
   "products": [
+    {
+      "no": 162,
+      "id": "p157",
+      "name": "르젠 듀웰 팟 간편세척 포트형 316스텐 가열식 가습기 2L, 퓨어화이트, LZHD-P20",
+      "price": 57800,
+      "originalPrice": 159000,
+      "discount": 64,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9813400953?itemId=29389855117&vendorItemId=96301201366&lptag=AF1984505",
+      "image": "assets/img/p157.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "크리스마스 선물 준비할 때 — 르젠 듀웰 팟 간편세척 가열식 가습기 2L, 60일 평균보다 16% 빠진 최저가",
+      "reviewCount": 77,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 163,
+      "id": "p158",
+      "name": "돌체이탈리아 티라미수 케이크 (냉동), 500g, 1개, 1개입",
+      "price": 8700,
+      "originalPrice": null,
+      "discount": 11,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8720025084?itemId=25328986504&vendorItemId=92323818721&lptag=AF1984505",
+      "image": "assets/img/p158.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 디저트 준비할 때 — 돌체이탈리아 티라미수 케이크 500g, 60일 평균보다 11% 빠진 최저가",
+      "reviewCount": 3477,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 160,
       "id": "p155",
