@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-24",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 170,
+  "nextNo": 172,
   "products": [
+    {
+      "no": 170,
+      "id": "p165",
+      "name": "신일 세라믹 히터, SEH-GD200CR, 화이트",
+      "price": 39890,
+      "originalPrice": 110000,
+      "discount": 64,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8413258839?itemId=24327521013&vendorItemId=91343180267&lptag=AF1984505",
+      "image": "assets/img/p165.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파 오는 날 집콕 난방 준비할 때 — 신일 세라믹 히터 SEH-GD200CR 화이트, 60일 평균보다 26% 빠진 최저가",
+      "reviewCount": 1035,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 171,
+      "id": "p166",
+      "name": "아웃도어프로덕츠 방한 스마트 터치 니트 장갑, FREE × 그레이 × 1개",
+      "price": 6540,
+      "originalPrice": null,
+      "discount": 56,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7650971358?itemId=20357306627&vendorItemId=87441523899&lptag=AF1984505",
+      "image": "assets/img/p166.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 외출할 때 — 아웃도어프로덕츠 방한 스마트 터치 니트 장갑 그레이, 60일 평균보다 56% 빠진 최저가",
+      "reviewCount": 205,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 168,
       "id": "p163",
