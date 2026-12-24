@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 166,
+  "nextNo": 168,
   "products": [
+    {
+      "no": 166,
+      "id": "p161",
+      "name": "브로드카세 카카오 크리스마스 데코키트 쿠키, 218g, 1개입, 1개",
+      "price": 12900,
+      "originalPrice": 14900,
+      "discount": 13,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7721576837?itemId=20724638635&vendorItemId=87795375814&lptag=AF1984505",
+      "image": "assets/img/p161.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 데코 준비할 때 — 브로드카세 카카오 크리스마스 데코키트 쿠키 218g, 60일 평균보다 21% 빠진 최저가",
+      "reviewCount": 126,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 167,
+      "id": "p162",
+      "name": "스타벅스 크리스마스 트리바움쿠헨 (냉동), 450g, 1개",
+      "price": 30700,
+      "originalPrice": null,
+      "discount": 9,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9814445716?itemId=29393424818&vendorItemId=96304633401&lptag=AF1984505",
+      "image": "assets/img/p162.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 디저트 준비할 때 — 스타벅스 크리스마스 트리바움쿠헨 450g, 60일 평균보다 9% 빠진 최저가",
+      "reviewCount": 9,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 164,
       "id": "p159",
@@ -21,7 +65,6 @@
       "tip": "크리스마스 이브 디저트 준비할 때 — 삼립 키키오븐 순수한 우유케이크 450g, 60일 평균보다 6% 빠진 최저가",
       "reviewCount": 116,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -43,7 +86,6 @@
       "tip": "크리스마스 홈파티 메인 요리 준비할 때 — 고급진 양념 닭갈비 1kg, 60일 평균보다 7% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +107,6 @@
       "tip": "크리스마스 선물 준비할 때 — 르젠 듀웰 팟 간편세척 가열식 가습기 2L, 60일 평균보다 16% 빠진 최저가",
       "reviewCount": 77,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +128,6 @@
       "tip": "크리스마스 홈파티 디저트 준비할 때 — 돌체이탈리아 티라미수 케이크 500g, 60일 평균보다 11% 빠진 최저가",
       "reviewCount": 3477,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +149,6 @@
       "tip": "크리스마스 홈파티 고기 요리 준비할 때 — 농협안심한우 1등급 안심 구이용 200g, 60일 평균보다 25% 빠진 최저가",
       "reviewCount": 1323,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +170,6 @@
       "tip": "크리스마스 선물 준비할 때 — 더바디샵 바디 로션 화이트머스크 400ml, 60일 평균보다 19% 빠진 최저가",
       "reviewCount": 7318,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
