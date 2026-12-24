@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-24",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 168,
+  "nextNo": 170,
   "products": [
+    {
+      "no": 168,
+      "id": "p163",
+      "name": "주리에떼 14K 18K 여성 데일리 골드 큐빅 프레리 로마 금 목걸이, 옐로우, 18K Gold(45cm)",
+      "price": 189000,
+      "originalPrice": 419000,
+      "discount": 55,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7590177475?itemId=20055232505&vendorItemId=87256528318&lptag=AF1984505",
+      "image": "assets/img/p163.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "크리스마스 선물 준비할 때 — 주리에떼 14K 18K 골드 큐빅 프레리 로마 금 목걸이 18K 옐로우, 60일 평균보다 14% 빠진 최저가",
+      "reviewCount": 1906,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 169,
+      "id": "p164",
+      "name": "양키캔들 시그니처 라지 캔들, 발삼 앤 시더, 567g, 1개",
+      "price": 18370,
+      "originalPrice": null,
+      "discount": 16,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/6460600312?itemId=26947143131&vendorItemId=93916258934&lptag=AF1984505",
+      "image": "assets/img/p164.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "크리스마스 홈파티 분위기 낼 때 — 양키캔들 시그니처 라지 캔들 발삼 앤 시더 567g, 60일 평균보다 16% 빠진 최저가",
+      "reviewCount": 3123,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 166,
       "id": "p161",
