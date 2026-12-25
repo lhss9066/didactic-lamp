@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-25",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 176,
+  "nextNo": 178,
   "products": [
+    {
+      "no": 176,
+      "id": "p171",
+      "name": "르까프 방한 스트링 넥워머 LE6O005BLK, 블랙, 1개",
+      "price": 5950,
+      "originalPrice": 19000,
+      "discount": 69,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9775241266?itemId=29261923634&vendorItemId=96179661976&lptag=AF1984505",
+      "image": "assets/img/p171.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "내일 한파 절정에 목 감쌀 때 — 르까프 방한 스트링 넥워머 LE6O005BLK 블랙, 60일 평균보다 37% 빠진 최저가",
+      "reviewCount": 270,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 177,
+      "id": "p172",
+      "name": "프로그 니트릴 장갑 M 흰색, 화이트, 1개",
+      "price": 7700,
+      "originalPrice": 27300,
+      "discount": 72,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/6595897960?itemId=14902348490&vendorItemId=72130895881&lptag=AF1984505",
+      "image": "assets/img/p172.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "한파에 집콕 주방일 할 때 — 프로그 니트릴 장갑 M 화이트, 60일 평균보다 34% 빠진 최저가",
+      "reviewCount": 8624,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 174,
       "id": "p169",
