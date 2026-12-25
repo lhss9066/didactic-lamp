@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 172,
+  "nextNo": 174,
   "products": [
+    {
+      "no": 172,
+      "id": "p167",
+      "name": "신일 2단 석영관히터, SEH-SY800CP, 아이보리",
+      "price": 18900,
+      "originalPrice": 75600,
+      "discount": 75,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8440518678?itemId=24414921385&vendorItemId=91429433866&lptag=AF1984505",
+      "image": "assets/img/p167.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파 오는 날 집콕 난방할 때 — 신일 2단 석영관히터 SEH-SY800CP 아이보리, 60일 평균보다 28% 빠진 최저가",
+      "reviewCount": 1011,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 173,
+      "id": "p168",
+      "name": "르샤트라1802 건조기 시트 섬유유연제 클린코튼향 본품, 140매, 1개",
+      "price": 8760,
+      "originalPrice": 33300,
+      "discount": 74,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8379829212?itemId=24214993428&vendorItemId=91232348637&lptag=AF1984505",
+      "image": "assets/img/p168.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "집콕 빨래할 때 — 르샤트라1802 건조기 시트 클린코튼향 140매, 60일 평균보다 28% 빠진 최저가",
+      "reviewCount": 6701,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 170,
       "id": "p165",
@@ -21,7 +65,6 @@
       "tip": "한파 오는 날 집콕 난방 준비할 때 — 신일 세라믹 히터 SEH-GD200CR 화이트, 60일 평균보다 26% 빠진 최저가",
       "reviewCount": 1035,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -43,7 +86,6 @@
       "tip": "한파에 외출할 때 — 아웃도어프로덕츠 방한 스마트 터치 니트 장갑 그레이, 60일 평균보다 56% 빠진 최저가",
       "reviewCount": 205,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +107,6 @@
       "tip": "크리스마스 선물 준비할 때 — 주리에떼 14K 18K 골드 큐빅 프레리 로마 금 목걸이 18K 옐로우, 60일 평균보다 14% 빠진 최저가",
       "reviewCount": 1906,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +128,6 @@
       "tip": "크리스마스 홈파티 분위기 낼 때 — 양키캔들 시그니처 라지 캔들 발삼 앤 시더 567g, 60일 평균보다 16% 빠진 최저가",
       "reviewCount": 3123,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +149,6 @@
       "tip": "크리스마스 홈파티 데코 준비할 때 — 브로드카세 카카오 크리스마스 데코키트 쿠키 218g, 60일 평균보다 21% 빠진 최저가",
       "reviewCount": 126,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +170,6 @@
       "tip": "크리스마스 홈파티 디저트 준비할 때 — 스타벅스 크리스마스 트리바움쿠헨 450g, 60일 평균보다 9% 빠진 최저가",
       "reviewCount": 9,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
