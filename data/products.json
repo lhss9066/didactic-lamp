@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-25",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 174,
+  "nextNo": 176,
   "products": [
+    {
+      "no": 174,
+      "id": "p169",
+      "name": "충성 포켓용 핫팩 대형 160g, 30개",
+      "price": 13200,
+      "originalPrice": 29620,
+      "discount": 55,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9831242547?itemId=29589282375&vendorItemId=3414447349&lptag=AF1984505",
+      "image": "assets/img/p169.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 집콕하며 손 시려울 때 — 충성 포켓용 핫팩 대형 160g 30개, 60일 평균보다 21% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 175,
+      "id": "p170",
+      "name": "대패킹 진짜 정삼겹 대패삼겹살 (냉동), 2kg, 1개",
+      "price": 18420,
+      "originalPrice": 31870,
+      "discount": 42,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/6305684520?itemId=13061642503&vendorItemId=80324238279&lptag=AF1984505",
+      "image": "assets/img/p170.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "한파에 집콕하며 저녁 삼겹살 구워 먹을 때 — 대패킹 진짜 정삼겹 대패삼겹살 2kg, 60일 평균보다 6% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 172,
       "id": "p167",
