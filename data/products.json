@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-26",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 180,
+  "nextNo": 182,
   "products": [
+    {
+      "no": 180,
+      "id": "p175",
+      "name": "락앤락 데일리 슬림핏 원터치 텀블러, 블루, 400ml, 1개",
+      "price": 11550,
+      "originalPrice": 34070,
+      "discount": 66,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7704497949?itemId=20636652489&vendorItemId=74642242929&lptag=AF1984505",
+      "image": "assets/img/p175.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 따뜻한 거 마실 때 — 락앤락 데일리 슬림핏 원터치 텀블러 블루 400ml, 60일 평균보다 18% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 181,
+      "id": "p176",
+      "name": "광동제약 대추쌍화, 150ml, 20개",
+      "price": 14900,
+      "originalPrice": 30000,
+      "discount": 50,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8150925094?itemId=16209432898&vendorItemId=88057926241&lptag=AF1984505",
+      "image": "assets/img/p176.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 몸 녹일 때 — 광동제약 대추쌍화 150ml 20개, 60일 평균보다 12% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 178,
       "id": "p173",
