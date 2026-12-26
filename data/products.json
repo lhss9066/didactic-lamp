@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 178,
+  "nextNo": 180,
   "products": [
+    {
+      "no": 178,
+      "id": "p173",
+      "name": "휠라 방한 귀마개, 블랙, 1개",
+      "price": 4890,
+      "originalPrice": 15900,
+      "discount": 69,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7525717109?itemId=19747901552&vendorItemId=86851461448&lptag=AF1984505",
+      "image": "assets/img/p173.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 귀 시릴 때 — 휠라 방한 귀마개 블랙, 60일 평균보다 45% 빠진 최저가",
+      "reviewCount": 1101,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 179,
+      "id": "p174",
+      "name": "케이투세이프티 남성용 액티브 패딩자켓, Navy, 100(L)",
+      "price": 53360,
+      "originalPrice": 123900,
+      "discount": 57,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9031355395?itemId=26490661185&vendorItemId=93465549017&lptag=AF1984505",
+      "image": "assets/img/p174.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파 출근길에 — 케이투세이프티 액티브 패딩자켓 Navy L~2XL, 60일 평균보다 31% 빠진 최저가",
+      "reviewCount": 1123,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 176,
       "id": "p171",
@@ -21,7 +65,6 @@
       "tip": "내일 한파 절정에 목 감쌀 때 — 르까프 방한 스트링 넥워머 LE6O005BLK 블랙, 60일 평균보다 37% 빠진 최저가",
       "reviewCount": 270,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -43,7 +86,6 @@
       "tip": "한파에 집콕 주방일 할 때 — 프로그 니트릴 장갑 M 화이트, 60일 평균보다 34% 빠진 최저가",
       "reviewCount": 8624,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +107,6 @@
       "tip": "한파에 집콕하며 손 시려울 때 — 충성 포켓용 핫팩 대형 160g 30개, 60일 평균보다 21% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +128,6 @@
       "tip": "한파에 집콕하며 저녁 삼겹살 구워 먹을 때 — 대패킹 진짜 정삼겹 대패삼겹살 2kg, 60일 평균보다 6% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +149,6 @@
       "tip": "한파 오는 날 집콕 난방할 때 — 신일 2단 석영관히터 SEH-SY800CP 아이보리, 60일 평균보다 28% 빠진 최저가",
       "reviewCount": 1011,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +170,6 @@
       "tip": "집콕 빨래할 때 — 르샤트라1802 건조기 시트 클린코튼향 140매, 60일 평균보다 28% 빠진 최저가",
       "reviewCount": 6701,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
