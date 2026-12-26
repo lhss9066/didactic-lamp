@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-26",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 182,
+  "nextNo": 184,
   "products": [
+    {
+      "no": 182,
+      "id": "p177",
+      "name": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
+      "price": 12850,
+      "originalPrice": 30900,
+      "discount": 58,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8542806480?itemId=24734972615&vendorItemId=95176093347&lptag=AF1984505",
+      "image": "assets/img/p177.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "한파에 실내건조 빨래 냄새 잡을 때 — 피지 모락셀라 실내건조 세탁세제 코튼향 리필 2.3L, 60일 평균보다 18% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 183,
+      "id": "p178",
+      "name": "스페인산 통삼겹살 구이보쌈용 (냉동), 1개, 1.5kg",
+      "price": 13990,
+      "originalPrice": null,
+      "discount": 20,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9650958234?itemId=28845938540&vendorItemId=95779920009&lptag=AF1984505",
+      "image": "assets/img/p178.webp",
+      "category": "menu",
+      "menuGroups": [],
+      "tip": "한파에 집콕하며 보쌈·수육 해 먹을 때 — 스페인산 통삼겹살 구이보쌈용 1.5kg, 60일 평균보다 20% 빠진 최저가",
+      "reviewCount": 563,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 180,
       "id": "p175",
