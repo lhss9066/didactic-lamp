@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-27",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 188,
+  "nextNo": 190,
   "products": [
+    {
+      "no": 188,
+      "id": "p183",
+      "name": "한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막 크림베이지, 120 x 220 cm, 1개",
+      "price": 20310,
+      "originalPrice": 39900,
+      "discount": 49,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9103540909?itemId=26763183975&vendorItemId=93734050385&lptag=AF1984505",
+      "image": "assets/img/p183.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 현관문 틈으로 바람 불 때 — 한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막 크림베이지 120 x 220 cm, 60일 평균보다 14% 빠진 최저가",
+      "reviewCount": 960,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 189,
+      "id": "p184",
+      "name": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 상큼한 오렌지향 리필, 1L, 2개",
+      "price": 8530,
+      "originalPrice": 21800,
+      "discount": 61,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9711478256?itemId=29061892593&vendorItemId=95988345616&lptag=AF1984505",
+      "image": "assets/img/p184.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "한파철 기름진 설거지 — 프릴 시크릿 오브 베이킹소다 플러스 주방세제 상큼한 오렌지향 리필 1L 2개, 60일 평균보다 14% 빠진 최저가",
+      "reviewCount": 1477,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 186,
       "id": "p181",
