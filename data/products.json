@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-27",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 186,
+  "nextNo": 188,
   "products": [
+    {
+      "no": 186,
+      "id": "p181",
+      "name": "부케가르니 에코 클리어 액상세제 본품, 3L, 2개",
+      "price": 12670,
+      "originalPrice": 28000,
+      "discount": 55,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7216355015?itemId=18275850646&vendorItemId=85421929949&lptag=AF1984505",
+      "image": "assets/img/p181.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "한파에 집에서 빨래 돌릴 때 — 부케가르니 에코 클리어 액상세제 본품 3L 2개, 60일 평균보다 23% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 187,
+      "id": "p182",
+      "name": "클린노트 뽑아쓰는 일회용 베개커버 숙면패드, 60 x 45 cm, 화이트, 30개",
+      "price": 5800,
+      "originalPrice": 50000,
+      "discount": 88,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9838120040?itemId=29469035706&vendorItemId=95684502588&lptag=AF1984505",
+      "image": "assets/img/p182.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "한파철 베개 위생 신경 쓰일 때 — 클린노트 뽑아쓰는 일회용 베개커버 숙면패드 60 x 45 cm 화이트 30개, 60일 평균보다 22% 빠진 최저가",
+      "reviewCount": 1094,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 184,
       "id": "p179",
