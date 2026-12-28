@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-28",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 192,
+  "nextNo": 194,
   "products": [
+    {
+      "no": 192,
+      "id": "p187",
+      "name": "인더스 탁상용 파티션 히터 키보드 손난로 핸드워머 온열 마우스패드, 크림베이지, INO-HW002C",
+      "price": 28900,
+      "originalPrice": 69900,
+      "discount": 59,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9774110471?itemId=29258418326&vendorItemId=96176343117&lptag=AF1984505",
+      "image": "assets/img/p187.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 키보드 치는 손이 시릴 때 — 인더스 탁상용 파티션 히터 크림베이지, 60일 평균보다 23% 빠진 최저가",
+      "reviewCount": 211,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 193,
+      "id": "p188",
+      "name": "아이리스 국내생산 리빙박스 DDTB 39L, 투명, 3개",
+      "price": 12900,
+      "originalPrice": 37000,
+      "discount": 65,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9725877102?itemId=29104863076&vendorItemId=80921321079&lptag=AF1984505",
+      "image": "assets/img/p188.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "연말 집 정리할 때 옷·잡동사니 담아 둘 — 아이리스 국내생산 리빙박스 DDTB 39L 투명 3개, 60일 평균보다 27% 빠진 최저가",
+      "reviewCount": 9716,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 190,
       "id": "p185",
