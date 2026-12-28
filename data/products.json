@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-28",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 194,
+  "nextNo": 196,
   "products": [
+    {
+      "no": 194,
+      "id": "p189",
+      "name": "라엘 유기농 순면커버 입는 오버나이트, 중형, 8개입, 2개",
+      "price": 13810,
+      "originalPrice": 27800,
+      "discount": 50,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/7372731043?itemId=27939205967&vendorItemId=85007372382&lptag=AF1984505",
+      "image": "assets/img/p189.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "겨울밤에도 편하게 자고 싶을 때 — 라엘 유기농 순면커버 입는 오버나이트 중형 8개입 2개, 60일 평균보다 28% 빠진 최저가",
+      "reviewCount": 8189,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 195,
+      "id": "p190",
+      "name": "듀라셀 알카라인 딜리버리팩 AA 건전지, 12개입, 1개",
+      "price": 8310,
+      "originalPrice": 12990,
+      "discount": 36,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/130164876?itemId=21259038751&vendorItemId=92378243213&lptag=AF1984505",
+      "image": "assets/img/p190.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "리모컨·장난감 건전지 떨어졌을 때 쟁여 둘 — 듀라셀 알카라인 딜리버리팩 AA 건전지 12개입, 60일 평균보다 27% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 192,
       "id": "p187",
