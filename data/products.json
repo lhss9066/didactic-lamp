@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 190,
+  "nextNo": 192,
   "products": [
+    {
+      "no": 190,
+      "id": "p185",
+      "name": "모던하우스 ON 뉴포시즌 VER.2 패딩탈부착 3도씨커튼, 210 x 240 cm, 아이보리",
+      "price": 35940,
+      "originalPrice": 89900,
+      "discount": 60,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9696380088?itemId=29003346611&vendorItemId=95931752620&lptag=AF1984505",
+      "image": "assets/img/p185.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 창가로 찬기 뚝뚝 빠질 때 — 모던하우스 ON 뉴포시즌 VER.2 패딩탈부착 3도씨커튼 210 x 240 cm, 60일 평균보다 33% 빠진 최저가",
+      "reviewCount": 147,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 191,
+      "id": "p186",
+      "name": "일리 디카페이나토 캡슐커피, 6.7g, 30개입, 1개",
+      "price": 10000,
+      "originalPrice": null,
+      "discount": 48,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9245990536?itemId=26709304698&vendorItemId=93681014382&lptag=AF1984505",
+      "image": "assets/img/p186.webp",
+      "category": "homecafe",
+      "menuGroups": [],
+      "tip": "연말 집에서 원두 대신 캡슐 한 알 — 일리 디카페이나토 캡슐커피 6.7g 30개입, 60일 평균보다 48% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 188,
       "id": "p183",
@@ -21,7 +65,6 @@
       "tip": "한파에 현관문 틈으로 바람 불 때 — 한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막 크림베이지 120 x 220 cm, 60일 평균보다 14% 빠진 최저가",
       "reviewCount": 960,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -43,7 +86,6 @@
       "tip": "한파철 기름진 설거지 — 프릴 시크릿 오브 베이킹소다 플러스 주방세제 상큼한 오렌지향 리필 1L 2개, 60일 평균보다 14% 빠진 최저가",
       "reviewCount": 1477,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +107,6 @@
       "tip": "한파에 집에서 빨래 돌릴 때 — 부케가르니 에코 클리어 액상세제 본품 3L 2개, 60일 평균보다 23% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +128,6 @@
       "tip": "한파철 베개 위생 신경 쓰일 때 — 클린노트 뽑아쓰는 일회용 베개커버 숙면패드 60 x 45 cm 화이트 30개, 60일 평균보다 22% 빠진 최저가",
       "reviewCount": 1094,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +149,6 @@
       "tip": "한파에 방 한 칸 따뜻하게 — cuore PTC 엠프 히터 CH-AM30G 그레이, 60일 평균보다 39% 빠진 최저가",
       "reviewCount": 168,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +170,6 @@
       "tip": "겨울 코트 보풀 신경 쓰일 때 — 필립스 보풀제거기 GC-026 블루, 60일 평균보다 29% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
