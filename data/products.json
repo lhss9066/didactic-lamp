@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 196,
+  "nextNo": 198,
   "products": [
+    {
+      "no": 196,
+      "id": "p191",
+      "name": "Bonum 한일의료기 온열매트 탄소매트 메이즈, 싱글(110 x 200 cm)",
+      "price": 38900,
+      "originalPrice": 129800,
+      "discount": 70,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/6602920535?itemId=14941987772&vendorItemId=82166182848&lptag=AF1984505",
+      "image": "assets/img/p191.webp",
+      "category": "season",
+      "menuGroups": [],
+      "tip": "한파에 밤마다 발끝이 시릴 때 — 한일의료기 온열매트 탄소매트 싱글 110 x 200 cm, 60일 평균보다 29% 빠진 최저가",
+      "reviewCount": 1012,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 197,
+      "id": "p192",
+      "name": "헹켈 스타일 엘리트 산토쿠 나이프 HK16817-481, 18cm, 블랙, 1개",
+      "price": 26000,
+      "originalPrice": 70000,
+      "discount": 63,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9716607280?itemId=29070174150&vendorItemId=95996386400&lptag=AF1984505",
+      "image": "assets/img/p192.webp",
+      "category": "kitchen",
+      "menuGroups": [],
+      "tip": "연말 손님상에 고기 썰어 낼 때 — 헹켈 스타일 엘리트 산토쿠 나이프 18cm, 60일 평균보다 39% 빠진 최저가",
+      "reviewCount": 44,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 194,
       "id": "p189",
@@ -21,7 +65,6 @@
       "tip": "겨울밤에도 편하게 자고 싶을 때 — 라엘 유기농 순면커버 입는 오버나이트 중형 8개입 2개, 60일 평균보다 28% 빠진 최저가",
       "reviewCount": 8189,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -43,7 +86,6 @@
       "tip": "리모컨·장난감 건전지 떨어졌을 때 쟁여 둘 — 듀라셀 알카라인 딜리버리팩 AA 건전지 12개입, 60일 평균보다 27% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +107,6 @@
       "tip": "한파에 키보드 치는 손이 시릴 때 — 인더스 탁상용 파티션 히터 크림베이지, 60일 평균보다 23% 빠진 최저가",
       "reviewCount": 211,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +128,6 @@
       "tip": "연말 집 정리할 때 옷·잡동사니 담아 둘 — 아이리스 국내생산 리빙박스 DDTB 39L 투명 3개, 60일 평균보다 27% 빠진 최저가",
       "reviewCount": 9716,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +149,6 @@
       "tip": "한파에 창가로 찬기 뚝뚝 빠질 때 — 모던하우스 ON 뉴포시즌 VER.2 패딩탈부착 3도씨커튼 210 x 240 cm, 60일 평균보다 33% 빠진 최저가",
       "reviewCount": 147,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +170,6 @@
       "tip": "연말 집에서 원두 대신 캡슐 한 알 — 일리 디카페이나토 캡슐커피 6.7g 30개입, 60일 평균보다 48% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
