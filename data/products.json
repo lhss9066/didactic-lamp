@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-29",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 200,
+  "nextNo": 202,
   "products": [
+    {
+      "no": 200,
+      "id": "p195",
+      "name": "메디슈어 탈모 증상 완화 기능성 샴푸, 1L, 2개",
+      "price": 13230,
+      "originalPrice": 48000,
+      "discount": 72,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/5232246763?itemId=18763842701&vendorItemId=74660242342&lptag=AF1984505",
+      "image": "assets/img/p195.webp",
+      "category": "hair",
+      "menuGroups": [],
+      "tip": "겨울에 두피가 건조하고 더 빠질 때 — 메디슈어 탈모 증상 완화 기능성 샴푸 1L 2개, 60일 평균보다 28% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 201,
+      "id": "p196",
+      "name": "부케가르니 나드 핸드워시 리필 라벤더머스크, 1L, 1개",
+      "price": 7920,
+      "originalPrice": 20000,
+      "discount": 60,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8286434446?itemId=23894713426&vendorItemId=90917364771&lptag=AF1984505",
+      "image": "assets/img/p196.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "겨울에 손 씻을 일 늘 때 — 부케가르니 나드 핸드워시 리필 라벤더머스크 1L, 60일 평균보다 20% 빠진 최저가",
+      "reviewCount": 2210,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 198,
       "id": "p193",
