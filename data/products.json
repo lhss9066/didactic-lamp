@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-29",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 198,
+  "nextNo": 200,
   "products": [
+    {
+      "no": 198,
+      "id": "p193",
+      "name": "이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개",
+      "price": 12920,
+      "originalPrice": 24900,
+      "discount": 48,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9617698135?itemId=28718153028&vendorItemId=95658737186&lptag=AF1984505",
+      "image": "assets/img/p193.webp",
+      "category": "homecafe",
+      "menuGroups": [],
+      "tip": "연말 아침 따뜻한 커피 한 잔 땡길 때 — 이디야 더 진한 스페셜 골드블렌드 커피믹스 100개입, 60일 평균보다 36% 빠진 최저가",
+      "reviewCount": 2160,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 199,
+      "id": "p194",
+      "name": "피지오겔 데일리 모이스쳐 테라피 마일드 립밤, 혼합색상, 4.2g, 2개",
+      "price": 10900,
+      "originalPrice": 19800,
+      "discount": 45,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/6784667843?itemId=21313453066&vendorItemId=88458017782&lptag=AF1984505",
+      "image": "assets/img/p194.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "한파에 입술이 트고 각질 일 때 — 피지오겔 데일리 모이스쳐 테라피 마일드 립밤 2개, 60일 평균보다 30% 빠진 최저가",
+      "reviewCount": 3949,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 196,
       "id": "p191",
