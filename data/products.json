@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-30",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 204,
+  "nextNo": 206,
   "products": [
+    {
+      "no": 204,
+      "id": "p199",
+      "name": "김정문알로에 큐어 인텐시브 2X 크림, 50g, 1개",
+      "price": 6970,
+      "originalPrice": 34000,
+      "discount": 80,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/4547762840?itemId=5514966585&vendorItemId=82142522117&lptag=AF1984505",
+      "image": "assets/img/p199.webp",
+      "category": "beauty",
+      "menuGroups": [],
+      "tip": "건조한 겨울 얼굴 당길 때 — 김정문알로에 큐어 인텐시브 2X 크림 50g, 60일 평균보다 18% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 205,
+      "id": "p200",
+      "name": "휘슬러 인덕션 카타니아 프라이팬, 24cm, 1개",
+      "price": 49900,
+      "originalPrice": 194000,
+      "discount": 74,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/6550033429?itemId=14618818936&vendorItemId=81860496601&lptag=AF1984505",
+      "image": "assets/img/p200.webp",
+      "category": "kitchen",
+      "menuGroups": [],
+      "tip": "비싸서 망설였던 그 팬 — 휘슬러 인덕션 카타니아 프라이팬 24cm, 60일 평균보다 44% 빠진 최저가",
+      "reviewCount": 1091,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 202,
       "id": "p197",
