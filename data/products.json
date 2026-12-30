@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-30",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 206,
+  "nextNo": 208,
   "products": [
+    {
+      "no": 206,
+      "id": "p201",
+      "name": "햇반 현미밥, 130g, 12개",
+      "price": 9880,
+      "originalPrice": 27560,
+      "discount": 64,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/3256273?itemId=19941519861&vendorItemId=93626664323&lptag=AF1984505",
+      "image": "assets/img/p201.webp",
+      "category": "diet",
+      "menuGroups": [],
+      "tip": "아침저녁 든든하게 — 햇반 현미밥 130g 12개, 60일 평균보다 16% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 207,
+      "id": "p202",
+      "name": "미닛메이드 자몽에이드 탄산, 355ml, 48개",
+      "price": 20670,
+      "originalPrice": null,
+      "discount": 20,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8151576802?itemId=21236743439&vendorItemId=88468686990&lptag=AF1984505",
+      "image": "assets/img/p202.webp",
+      "category": "homecafe",
+      "menuGroups": [],
+      "tip": "겨울 실내에서 상쾌하게 — 미닛메이드 자몽에이드 탄산 355ml 48개, 60일 평균보다 20% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 204,
       "id": "p199",
