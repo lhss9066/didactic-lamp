@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-31",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 210,
+  "nextNo": 212,
   "products": [
+    {
+      "no": 210,
+      "id": "p205",
+      "name": "에이센트 퍼퓸드 디퓨저, 포레스트워크, 200ml, 4개",
+      "price": 14750,
+      "originalPrice": 37000,
+      "discount": 60,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8284045219?itemId=22585938155&vendorItemId=89627675419&lptag=AF1984505",
+      "image": "assets/img/p205.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "겨울 집 냄새 잡을 때 — 에이센트 퍼퓸드 디퓨저 포레스트워크 200ml 4개, 60일 평균보다 21% 빠진 최저가",
+      "reviewCount": 9999,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 211,
+      "id": "p206",
+      "name": "탐사 제로블랙티 복숭아맛 무라벨, 20개, 500ml",
+      "price": 10160,
+      "originalPrice": 26400,
+      "discount": 62,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/6702357114?itemId=15529110106&vendorItemId=82748318766&lptag=AF1984505",
+      "image": "assets/img/p206.webp",
+      "category": "homecafe",
+      "menuGroups": [],
+      "tip": "겨울 식사 뒤 입가심 — 탐사 제로블랙티 복숭아맛 무라벨 20개 500ml, 60일 평균보다 16% 빠진 최저가",
+      "reviewCount": 2596,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 208,
       "id": "p203",
