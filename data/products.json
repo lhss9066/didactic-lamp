@@ -4,8 +4,52 @@
   "updatedAt": "2026-12-31",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 212,
+  "nextNo": 214,
   "products": [
+    {
+      "no": 212,
+      "id": "p207",
+      "name": "스카치브라이트 삼중양면 스펀지 수세미 혼합팩, 8개입, 2개",
+      "price": 9980,
+      "originalPrice": 49500,
+      "discount": 80,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/6148250241?itemId=23707327470&vendorItemId=86951509119&lptag=AF1984505",
+      "image": "assets/img/p207.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "설거지 수세미 한 번에 채울 때 — 스카치브라이트 삼중양면 스펀지 수세미 8개입 2개, 60일 평균보다 40% 빠진 최저가",
+      "reviewCount": 7198,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 213,
+      "id": "p208",
+      "name": "휘오 다이아몬드EC 무라벨 생수, 18개, 2L",
+      "price": 13360,
+      "originalPrice": 36000,
+      "discount": 63,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9043881292?itemId=29043213217&vendorItemId=95968295112&lptag=AF1984505",
+      "image": "assets/img/p208.webp",
+      "category": "household",
+      "menuGroups": [],
+      "tip": "집에 물 떨어졌을 때 — 휘오 다이아몬드EC 무라벨 생수 18개 2L, 60일 평균보다 19% 빠진 최저가",
+      "reviewCount": 3586,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 210,
       "id": "p205",
