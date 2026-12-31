@@ -1,7 +1,7 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
   "nextNo": 214,
@@ -318,7 +318,7 @@
       "image": "assets/img/p193.webp",
       "category": "homecafe",
       "menuGroups": [],
-      "tip": "연말 아침 따뜻한 커피 한 잔 땡길 때 — 이디야 더 진한 스페셜 골드블렌드 커피믹스 100개입, 60일 평균보다 36% 빠진 최저가",
+      "tip": "아침 따뜻한 커피 한 잔 땡길 때 — 이디야 더 진한 스페셜 골드블렌드 커피믹스 100개입, 60일 평균보다 36% 빠진 최저가",
       "reviewCount": 2160,
       "tags": [
         "NEW"
@@ -381,7 +381,7 @@
       "image": "assets/img/p192.webp",
       "category": "kitchen",
       "menuGroups": [],
-      "tip": "연말 손님상에 고기 썰어 낼 때 — 헹켈 스타일 엘리트 산토쿠 나이프 18cm, 60일 평균보다 39% 빠진 최저가",
+      "tip": "주말 손님상에 고기 썰어 낼 때 — 헹켈 스타일 엘리트 산토쿠 나이프 18cm, 60일 평균보다 39% 빠진 최저가",
       "reviewCount": 44,
       "tags": [
         "NEW"
@@ -465,7 +465,7 @@
       "image": "assets/img/p188.webp",
       "category": "household",
       "menuGroups": [],
-      "tip": "연말 집 정리할 때 옷·잡동사니 담아 둘 — 아이리스 국내생산 리빙박스 DDTB 39L 투명 3개, 60일 평균보다 27% 빠진 최저가",
+      "tip": "집 정리할 때 옷·잡동사니 담아 둘 — 아이리스 국내생산 리빙박스 DDTB 39L 투명 3개, 60일 평균보다 27% 빠진 최저가",
       "reviewCount": 9716,
       "tags": [
         "NEW"
@@ -507,7 +507,7 @@
       "image": "assets/img/p186.webp",
       "category": "homecafe",
       "menuGroups": [],
-      "tip": "연말 집에서 원두 대신 캡슐 한 알 — 일리 디카페이나토 캡슐커피 6.7g 30개입, 60일 평균보다 48% 빠진 최저가",
+      "tip": "집에서 원두 대신 캡슐 한 알 — 일리 디카페이나토 캡슐커피 6.7g 30개입, 60일 평균보다 48% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
         "NEW"
@@ -948,7 +948,7 @@
       "image": "assets/img/p163.webp",
       "category": "beauty",
       "menuGroups": [],
-      "tip": "크리스마스 선물 준비할 때 — 주리에떼 14K 18K 골드 큐빅 프레리 로마 금 목걸이 18K 옐로우, 60일 평균보다 14% 빠진 최저가",
+      "tip": "소중한 선물 준비할 때 — 주리에떼 14K 18K 골드 큐빅 프레리 로마 금 목걸이 18K 옐로우, 60일 평균보다 14% 빠진 최저가",
       "reviewCount": 1906,
       "tags": [
         "NEW"
@@ -969,7 +969,7 @@
       "image": "assets/img/p164.webp",
       "category": "household",
       "menuGroups": [],
-      "tip": "크리스마스 홈파티 분위기 낼 때 — 양키캔들 시그니처 라지 캔들 발삼 앤 시더 567g, 60일 평균보다 16% 빠진 최저가",
+      "tip": "주말 홈파티 분위기 낼 때 — 양키캔들 시그니처 라지 캔들 발삼 앤 시더 567g, 60일 평균보다 16% 빠진 최저가",
       "reviewCount": 3123,
       "tags": [
         "NEW"
@@ -997,7 +997,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": true
+      "new": true,
+      "hidden": true
     },
     {
       "no": 167,
@@ -1018,7 +1019,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": true
+      "new": true,
+      "hidden": true
     },
     {
       "no": 164,
@@ -1032,7 +1034,7 @@
       "image": "assets/img/p159.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 이브 디저트 준비할 때 — 삼립 키키오븐 순수한 우유케이크 450g, 60일 평균보다 6% 빠진 최저가",
+      "tip": "주말 디저트 준비할 때 — 삼립 키키오븐 순수한 우유케이크 450g, 60일 평균보다 6% 빠진 최저가",
       "reviewCount": 116,
       "tags": [
         "NEW"
@@ -1053,7 +1055,7 @@
       "image": "assets/img/p160.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 홈파티 메인 요리 준비할 때 — 고급진 양념 닭갈비 1kg, 60일 평균보다 7% 빠진 최저가",
+      "tip": "주말 홈파티 메인 요리 준비할 때 — 고급진 양념 닭갈비 1kg, 60일 평균보다 7% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
         "NEW"
@@ -1074,7 +1076,7 @@
       "image": "assets/img/p157.webp",
       "category": "season",
       "menuGroups": [],
-      "tip": "크리스마스 선물 준비할 때 — 르젠 듀웰 팟 간편세척 가열식 가습기 2L, 60일 평균보다 16% 빠진 최저가",
+      "tip": "소중한 선물 준비할 때 — 르젠 듀웰 팟 간편세척 가열식 가습기 2L, 60일 평균보다 16% 빠진 최저가",
       "reviewCount": 77,
       "tags": [
         "NEW"
@@ -1095,7 +1097,7 @@
       "image": "assets/img/p158.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 홈파티 디저트 준비할 때 — 돌체이탈리아 티라미수 케이크 500g, 60일 평균보다 11% 빠진 최저가",
+      "tip": "주말 홈파티 디저트 준비할 때 — 돌체이탈리아 티라미수 케이크 500g, 60일 평균보다 11% 빠진 최저가",
       "reviewCount": 3477,
       "tags": [
         "NEW"
@@ -1116,7 +1118,7 @@
       "image": "assets/img/p155.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 홈파티 고기 요리 준비할 때 — 농협안심한우 1등급 안심 구이용 200g, 60일 평균보다 25% 빠진 최저가",
+      "tip": "주말 홈파티 고기 요리 준비할 때 — 농협안심한우 1등급 안심 구이용 200g, 60일 평균보다 25% 빠진 최저가",
       "reviewCount": 1323,
       "tags": [
         "NEW"
@@ -1137,7 +1139,7 @@
       "image": "assets/img/p156.webp",
       "category": "beauty",
       "menuGroups": [],
-      "tip": "크리스마스 선물 준비할 때 — 더바디샵 바디 로션 화이트머스크 400ml, 60일 평균보다 19% 빠진 최저가",
+      "tip": "소중한 선물 준비할 때 — 더바디샵 바디 로션 화이트머스크 400ml, 60일 평균보다 19% 빠진 최저가",
       "reviewCount": 7318,
       "tags": [
         "NEW"
@@ -1158,7 +1160,7 @@
       "image": "assets/img/p153.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 홈파티 메인 요리 준비할 때 — 고급진 양념 돼지갈비 1kg, 60일 평균보다 8% 빠진 최저가",
+      "tip": "주말 홈파티 메인 요리 준비할 때 — 고급진 양념 돼지갈비 1kg, 60일 평균보다 8% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
         "NEW"
@@ -1187,7 +1189,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": true
+      "new": true,
+      "hidden": true
     },
     {
       "no": 156,
@@ -1201,7 +1204,7 @@
       "image": "assets/img/p151.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 선물로 달달한 디저트 챙길 때 — 스타벅스 파베 초콜릿 밀크 16개입, 60일 평균보다 23% 빠진 최저가",
+      "tip": "소중한 선물로 달달한 디저트 챙길 때 — 스타벅스 파베 초콜릿 밀크 16개입, 60일 평균보다 23% 빠진 최저가",
       "reviewCount": 410,
       "tags": [
         "NEW"
@@ -1222,7 +1225,7 @@
       "image": "assets/img/p152.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 홈파티 음식 준비할 때 — 곰곰 고기산적 1kg 두 개, 60일 평균보다 10% 빠진 최저가",
+      "tip": "주말 홈파티 음식 준비할 때 — 곰곰 고기산적 1kg 두 개, 60일 평균보다 10% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
         "NEW"
@@ -1250,7 +1253,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": true
+      "new": true,
+      "hidden": true
     },
     {
       "no": 155,
@@ -1264,7 +1268,7 @@
       "image": "assets/img/p150.webp",
       "category": "beauty",
       "menuGroups": [],
-      "tip": "크리스마스 파티 전 피부 관리 선물 — 이니스프리 에너지 마스크 스페셜 10종 세트, 60일 평균보다 42% 빠진 최저가",
+      "tip": "모임 전 피부 관리 선물 — 이니스프리 에너지 마스크 스페셜 10종 세트, 60일 평균보다 42% 빠진 최저가",
       "reviewCount": 1054,
       "tags": [
         "NEW"
@@ -1313,7 +1317,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": true
+      "new": true,
+      "hidden": true
     },
     {
       "no": 150,
@@ -1327,7 +1332,7 @@
       "image": "assets/img/p145.webp",
       "category": "kitchen",
       "menuGroups": [],
-      "tip": "크리스마스 홈파티 반찬 준비할 때 — 락앤락 비스프리 모듈러 밀폐용기 6개, 60일 평균보다 23% 빠진 최저가",
+      "tip": "주말 홈파티 반찬 준비할 때 — 락앤락 비스프리 모듈러 밀폐용기 6개, 60일 평균보다 23% 빠진 최저가",
       "reviewCount": 6243,
       "tags": [
         "NEW"
@@ -1369,7 +1374,7 @@
       "image": "assets/img/p143.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 저녁 홈파티 메뉴 고민될 때 — 블랙라벨 스테이크 2인분, 60일 평균보다 30% 빠진 최저가",
+      "tip": "주말 저녁 홈파티 메뉴 고민될 때 — 블랙라벨 스테이크 2인분, 60일 평균보다 30% 빠진 최저가",
       "reviewCount": 2686,
       "tags": [
         "NEW"
@@ -1390,7 +1395,7 @@
       "image": "assets/img/p144.webp",
       "category": "menu",
       "menuGroups": [],
-      "tip": "크리스마스 홈파티 제철 과일 빠질 수 없지 — 12Brix 서귀포 감귤 5kg, 60일 평균보다 30% 빠진 최저가",
+      "tip": "주말 홈파티 제철 과일 빠질 수 없지 — 12Brix 서귀포 감귤 5kg, 60일 평균보다 30% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
         "NEW"
@@ -1887,7 +1892,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 9,
@@ -1909,7 +1915,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 10,
@@ -1928,7 +1935,8 @@
       "tags": [],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 11,
@@ -2299,7 +2307,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 30,
@@ -2423,7 +2432,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 36,
@@ -2447,7 +2457,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 37,
@@ -2569,7 +2580,8 @@
       "tags": [],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 43,
@@ -2825,7 +2837,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 53,
@@ -2868,7 +2881,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 55,
@@ -2889,7 +2903,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 56,
@@ -2911,7 +2926,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 57,
@@ -2974,7 +2990,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 59,
@@ -3018,7 +3035,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 61,
@@ -3060,7 +3078,8 @@
       ],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 63,
@@ -3079,7 +3098,8 @@
       "tags": [],
       "soldOut": false,
       "ended": false,
-      "new": false
+      "new": false,
+      "hidden": true
     },
     {
       "no": 64,

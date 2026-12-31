@@ -397,7 +397,7 @@
   function topDealsList() {
     var out = [], seen = {};
     function add(p) {
-      if (out.length >= 3 || !p || isOff(p) || seen[p.no]) return;
+      if (out.length >= 3 || !p || p.hidden || !(Number(p.price) > 0) || isOff(p) || seen[p.no]) return;
       seen[p.no] = 1;
       out.push(p);
     }
@@ -709,7 +709,10 @@
   function closeSheet() { document.getElementById('home-sheet').hidden = true; }
 
   function boot(data) {
-    state.products = (data.products || []).filter(function (p) { return p && p.name; });
+    /* hidden(숨김)·가격 없는 상품은 오늘의 핫딜·목록·카테고리·검색 어디에도 띄우지 않는다 */
+    state.products = (data.products || []).filter(function (p) {
+      return p && p.name && !p.hidden && Number(p.price) > 0;
+    });
     document.getElementById('tagline').textContent = data.tagline || '할매가 매일 가격 보고 싼 것만 추렸어요';
     document.getElementById('updated').textContent = data.updatedAt ? '최근 정리: ' + data.updatedAt : '';
 
