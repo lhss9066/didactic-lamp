@@ -1,11 +1,55 @@
 {
   "siteName": "짠순이 할매 핫딜",
   "tagline": "할매가 매일 가격 보고 싼 것만 추렸어요",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 208,
+  "nextNo": 210,
   "products": [
+    {
+      "no": 208,
+      "id": "p203",
+      "name": "퍼실 디스크 플로럴 프레쉬 초미세세탁 캡슐세제, 36개입, 1개",
+      "price": 15480,
+      "originalPrice": 40900,
+      "discount": 62,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/9774355098?itemId=29241622129&vendorItemId=96160108047&lptag=AF1984505",
+      "image": "assets/img/p203.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "겨울 빨래 세제 계량 귀찮을 때 — 퍼실 디스크 캡슐세제 36개입, 60일 평균보다 11% 빠진 최저가",
+      "reviewCount": 100,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
+    {
+      "no": 209,
+      "id": "p204",
+      "name": "모잇 무선 전동 휘핑기, V-EB001",
+      "price": 14390,
+      "originalPrice": 27000,
+      "discount": 47,
+      "platform": "coupang",
+      "url": "https://www.coupang.com/vp/products/8722142674?itemId=25336415832&vendorItemId=92331144409&lptag=AF1984505",
+      "image": "assets/img/p204.webp",
+      "category": "kitchen",
+      "menuGroups": [],
+      "tip": "겨울 홈파티 베이킹 — 모잇 무선 전동 휘핑기, 60일 평균보다 10% 빠진 최저가",
+      "reviewCount": 778,
+      "tags": [
+        "lowest",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 206,
       "id": "p201",
@@ -21,7 +65,6 @@
       "tip": "아침저녁 든든하게 — 햇반 현미밥 130g 12개, 60일 평균보다 16% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -43,7 +86,6 @@
       "tip": "겨울 실내에서 상쾌하게 — 미닛메이드 자몽에이드 탄산 355ml 48개, 60일 평균보다 20% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -65,7 +107,6 @@
       "tip": "건조한 겨울 얼굴 당길 때 — 김정문알로에 큐어 인텐시브 2X 크림 50g, 60일 평균보다 18% 빠진 최저가",
       "reviewCount": 9999,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -87,7 +128,6 @@
       "tip": "비싸서 망설였던 그 팬 — 휘슬러 인덕션 카타니아 프라이팬 24cm, 60일 평균보다 44% 빠진 최저가",
       "reviewCount": 1091,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -109,7 +149,6 @@
       "tip": "겨울 바닥 물기 미끄러울 때 — 기본에 바로톡 밀대걸레 세트, 60일 평균보다 25% 빠진 최저가",
       "reviewCount": 674,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
@@ -131,7 +170,6 @@
       "tip": "새해맞이 욕실 수건 새로 바꿀 때 — 라브릭 호텔 수건 10개, 60일 평균보다 18% 빠진 최저가",
       "reviewCount": 3567,
       "tags": [
-        "lowest",
         "NEW"
       ],
       "soldOut": false,
