@@ -462,12 +462,16 @@
       '<span class="tb-btn">툭 적립 시작하기 →</span></a>';
   }
 
-  /* 홈 맨 아래 — 전체 상품 207개 (2열 그리드, 품절·종료는 맨 뒤) */
+  /* 홈 맨 아래 — 오늘의 핫딜 TOP 3를 뺀 나머지 상품 (2열 그리드, 품절·종료는 맨 뒤)
+     카테고리 탭·검색·역대급 탭에서는 207개 전부 그대로 보이고 검색된다 */
   function homeAllHTML() {
-    var list = applyOff(state.products);
+    var topNos = {};
+    topDealsList().forEach(function (p) { topNos[p.no] = 1; });
+    var rest = state.products.filter(function (p) { return !topNos[p.no]; });
+    var list = applyOff(rest);
     return '<section class="sect home-all" id="home-all">' +
-      '<div class="sect-head"><h2>🛍️ 전체 상품 <span class="cnt">' + list.length + '개</span></h2>' + toggleHTML() + '</div>' +
-      '<p class="sect-desc">할매가 직접 확인해서 올린 상품 전체 · 품절·종료는 흐리게 맨 뒤로</p>' +
+      '<div class="sect-head"><h2>🛍️ 나머지 상품 <span class="cnt">' + list.length + '개</span></h2>' + toggleHTML() + '</div>' +
+      '<p class="sect-desc">오늘의 핫딜 3개를 뺀 나머지예요 · 카테고리·검색에서는 전체 ' + state.products.length + '개를 그대로 볼 수 있어요 · 품절·종료는 흐리게 맨 뒤로</p>' +
       (list.length
         ? '<div class="plist grid2">' + list.map(function (p) { return cardHTML(p, false); }).join('') + '</div>'
         : emptyHTML('🧺', '보여 드릴 상품이 없어요', '품절·종료 숨기기를 끄면 전체 상품을 볼 수 있어요.', '오늘만 특가 보기', 'today')) +
@@ -475,7 +479,8 @@
   }
 
   function homeHTML() {
-    return topDealsHTML() + appGridHTML() + statsHTML() + tukBannerHTML() + homeAllHTML();
+    /* 툭 배너는 상품 목록 맨 아래(푸터 바로 위) — 상품을 보기 전에 밖으로 나가지 않게 (2027-01-01e) */
+    return topDealsHTML() + appGridHTML() + statsHTML() + homeAllHTML() + tukBannerHTML();
   }
 
   /* ---------- 화면 상단 ---------- */
