@@ -3,6 +3,7 @@
   'use strict';
 
   var DATA_URL = 'data/products.json';
+  var TODAY_DEALS_URL = 'data/today-deals.json';
   var TUK_URL = 'https://api.tuk.im/invite/ZgjsOxwt';
 
   /* 카테고리 아이콘 — 할매 캐릭터 아이콘 12종(cat_01~cat_12.webp)을 그대로 쓴다.
@@ -204,7 +205,7 @@
 
   var KEYWORDS = ['주방세제', '물티슈', '화장지', '테이크아웃컵', '마라탕', '김치통'];
 
-  var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null };
+  var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null, todayDeals: null };
 
   function catIcon(id) {
     var f = CAT_IMG[id];
@@ -354,40 +355,103 @@
       '</div>';
   }
 
-  /* 3칸씩 — 12칸이라 폰에서는 4줄이 꽉 찬다 */
+  /* 자매 마켓 바로가기 — 카테고리 격자 안에 같은 크기·톤으로 넣는다 (2027-01-01e)
+     개수는 data/today-deals.json 의 shortcuts 를 읽는다 (없으면 개수 없이 카드만 보임) */
+  var SHORTCUTS = [
+    { key: 'recipe', label: '할매밥레시피', href: 'https://zipbab-today-market.pages.dev/', img: 'mini-bap', unit: '개' },
+    { key: 'look', label: '할매가 골라준 옷', href: 'https://ibeobwa-select.pages.dev/', img: 'mini-ot', unit: '벌' }
+  ];
+  function shortcutCount(key) {
+    var sc = state.todayDeals && state.todayDeals.shortcuts && state.todayDeals.shortcuts[key];
+    var n = sc && Number(sc.count);
+    return n > 0 ? n : null;
+  }
+  function shortcutHTML(s) {
+    var n = shortcutCount(s.key);
+    var sub = n
+      ? '<span class="app-sub">' + n.toLocaleString('ko-KR') + s.unit + ' <i aria-hidden="true">→</i></span>'
+      : '<span class="app-sub">바로가기 <i aria-hidden="true">→</i></span>';
+    return '<a class="app app-shortcut sc-' + s.key + '" href="' + s.href + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="app-ic app-ic-mini"><img src="assets/img/' + s.img + '.webp" alt="" width="128" height="128" decoding="async"></span>' +
+      '<span class="app-lb">' + esc(s.label) + '</span>' + sub + '</a>';
+  }
+
+  /* 3칸씩 — 12개 카테고리 + 자매 마켓 2개 = 14칸 */
   function appGridHTML() {
     return '<div class="appgrid">' + GRID_MENU.map(function (m) {
       return '<a class="app cat-' + m.id + '" href="#' + m.id + '">' +
         '<span class="app-ic">' + catIcon(m.id) + '</span>' +
         '<span class="app-lb">' + esc(m.label) + '</span></a>';
-    }).join('') + '</div>';
+    }).join('') + SHORTCUTS.map(shortcutHTML).join('') + '</div>';
   }
 
-  function popularHTML() {
-    var score = function (p) {
-      var s = 0;
-      if (has(p, 'lowest')) s += 3;
-      if (p.reviewCount) s += 2;
-      if ((p.discount || 0) >= 40) s += 1;
-      return s;
-    };
-    var list = state.products.slice().sort(function (a, b) {
-      var d = score(b) - score(a);
-      if (d) return d;
-      d = (b.reviewCount || 0) - (a.reviewCount || 0);
-      if (d) return d;
-      return (b.discount || 0) - (a.discount || 0);
+  /* ---------- 오늘의 핫딜 TOP 3 ---------- */
+  function discountSort(a, b) {
+    return (b.discount || 0) - (a.discount || 0) || (Number(b.no) || 0) - (Number(a.no) || 0);
+  }
+  /* 오늘의 핫딜 3개:
+     ① data/today-deals.json 의 nos 를 먼저 쓴다 (그 사이 품절·종료된 번호는 건넌다)
+     ② 모자라면 품절·종료 아닌 lowest 상품을 할인율 높은 순(동률이면 번호 큰 순)으로
+     ③ 그래도 모자라면 일반 활성 상품을 할인율 높은 순으로 채운다
+     today-deals.json 을 못 읽으면 ②③만으로 고른다 */
+  function topDealsList() {
+    var out = [], seen = {};
+    function add(p) {
+      if (out.length >= 3 || !p || isOff(p) || seen[p.no]) return;
+      seen[p.no] = 1;
+      out.push(p);
+    }
+    var nos = (state.todayDeals && state.todayDeals.nos) || [];
+    nos.forEach(function (n) {
+      var no = Number(n);
+      for (var i = 0; i < state.products.length; i++) {
+        if (Number(state.products[i].no) === no) { add(state.products[i]); break; }
+      }
     });
-    return offLast(list).slice(0, 6);
+    state.products.filter(function (p) { return has(p, 'lowest'); }).sort(discountSort).forEach(add);
+    state.products.slice().sort(discountSort).forEach(add);
+    return out;
   }
 
-  function newestHTML() {
-    var list = state.products.slice().sort(function (a, b) {
-      var d = (b.new ? 1 : 0) - (a.new ? 1 : 0);
-      if (d) return d;
-      return String(b.id).localeCompare(String(a.id));
-    });
-    return applyOff(list).slice(0, 8);
+  function dealCardHTML(p, rank) {
+    var off = isOff(p);
+    var disc = p.discount ? '<em class="deal-disc">' + p.discount + '%</em>' : '';
+    var price = p.price
+      ? '<b class="deal-now">' + won(p.price) + '</b>'
+      : '<b class="deal-now ask">쿠팡에서 확인</b>';
+    var orig = (p.originalPrice && p.price && p.originalPrice > p.price)
+      ? '<s class="deal-orig">' + won(p.originalPrice) + '</s>' : '';
+    var flag = has(p, 'lowest')
+      ? '<span class="deal-flag">🔥 역대급</span>'
+      : '<span class="deal-flag deal-flag-hot">오늘의 특가</span>';
+    return '<a class="deal deal-' + rank + (off ? ' is-off' : '') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' +
+      '<div class="deal-thumb">' +
+        '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" width="300" height="300">' +
+        '<span class="deal-rank">' + rank + '위</span>' +
+        (p.no != null ? '<span class="deal-no">' + esc(p.no) + '번</span>' : '') +
+        (off ? '<span class="off-mark">' + (p.soldOut ? '품절' : '핫딜 종료') + '</span>' : '') +
+      '</div>' +
+      '<div class="deal-body">' +
+        '<div class="deal-flags">' + flag +
+          (p.reviewCount ? '<span class="pb pb-review">⭐ 상품평 ' + p.reviewCount.toLocaleString('ko-KR') + '</span>' : '') +
+        '</div>' +
+        '<p class="deal-name">' + esc(p.name) + '</p>' +
+        '<div class="deal-price">' + disc + price + orig + '</div>' +
+        '<span class="deal-go">' + (has(p, 'lowest') ? '최저가 보러가기' : '상품 보러가기') + ' <i aria-hidden="true">→</i></span>' +
+      '</div>' +
+    '</a>';
+  }
+
+  function topDealsHTML() {
+    var list = topDealsList();
+    if (!list.length) return '';
+    return '<section class="topdeals" aria-labelledby="td-title">' +
+      '<div class="td-head">' +
+        '<h2 id="td-title">🔥 오늘의 핫딜 <span class="td-top">TOP 3</span></h2>' +
+        '<p class="td-sub">오늘 확인한 상품 중 할인율 높은 순</p>' +
+      '</div>' +
+      '<div class="td-grid">' + list.map(function (p, i) { return dealCardHTML(p, i + 1); }).join('') + '</div>' +
+    '</section>';
   }
 
   function tukBannerHTML() {
@@ -398,23 +462,20 @@
       '<span class="tb-btn">툭 적립 시작하기 →</span></a>';
   }
 
-  function homeHTML() {
-    var html = statsHTML() + appGridHTML() + tukBannerHTML();
-
-    var pop = popularHTML();
-    if (pop.length) {
-      html += '<section class="sect"><div class="sect-head"><h2>🔥 인기 상품</h2>' +
-        '<a class="more" href="#review">리뷰 많은 순</a></div>' +
-        '<p class="sect-desc">리뷰·할인율·최저가로 골라 봤어요</p>' + listHTML(pop) + '</section>';
-    }
-
-    var newest = newestHTML();
-    html += '<section class="sect"><div class="sect-head"><h2>🆕 최신 핫딜</h2>' + toggleHTML() + '</div>' +
-      '<p class="sect-desc">새로 올린 상품부터 · 품절·종료는 흐리게 표시</p>' +
-      (newest.length ? listHTML(newest) : emptyHTML('🧺', '새로 올린 상품이 없어요', '상품을 올리면 여기에 먼저 보입니다.', '오늘만 특가 보기', 'today')) +
+  /* 홈 맨 아래 — 전체 상품 207개 (2열 그리드, 품절·종료는 맨 뒤) */
+  function homeAllHTML() {
+    var list = applyOff(state.products);
+    return '<section class="sect home-all" id="home-all">' +
+      '<div class="sect-head"><h2>🛍️ 전체 상품 <span class="cnt">' + list.length + '개</span></h2>' + toggleHTML() + '</div>' +
+      '<p class="sect-desc">할매가 직접 확인해서 올린 상품 전체 · 품절·종료는 흐리게 맨 뒤로</p>' +
+      (list.length
+        ? '<div class="plist grid2">' + list.map(function (p) { return cardHTML(p, false); }).join('') + '</div>'
+        : emptyHTML('🧺', '보여 드릴 상품이 없어요', '품절·종료 숨기기를 끄면 전체 상품을 볼 수 있어요.', '오늘만 특가 보기', 'today')) +
       '</section>';
+  }
 
-    return html;
+  function homeHTML() {
+    return topDealsHTML() + appGridHTML() + statsHTML() + tukBannerHTML() + homeAllHTML();
   }
 
   /* ---------- 화면 상단 ---------- */
@@ -796,9 +857,18 @@
 
   guardPullGesture();
 
-  fetch(DATA_URL, { cache: 'no-cache' })
-    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(boot)
+  function loadTodayDeals() {
+    return fetch(TODAY_DEALS_URL, { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) { return (d && typeof d === 'object' && Array.isArray(d.nos)) ? d : null; })
+      .catch(function () { return null; });
+  }
+
+  Promise.all([
+    fetch(DATA_URL, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+    loadTodayDeals()
+  ])
+    .then(function (res) { state.todayDeals = res[1]; boot(res[0]); })
     .catch(function (err) {
       document.getElementById('main').innerHTML =
         '<div class="errbox"><b>상품 목록을 불러오지 못했습니다.</b><br>' +

@@ -1,0 +1,8 @@
+{
+  "date": "2027-01-01",
+  "nos": [212, 213, 211],
+  "shortcuts": {
+    "recipe": { "count": 192, "updated": "2027-01-01" },
+    "look": { "count": 70, "updated": "2027-01-01" }
+  }
+}

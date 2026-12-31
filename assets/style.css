@@ -84,14 +84,7 @@ img{max-width:100%}
   margin:7px 0 0;font-size:12.5px;color:var(--ink-soft);letter-spacing:-.01em;
   line-height:1.45;
 }
-/* 자매 마켓 바로가기 — 검색창 아래 얇은 한 줄 링크 (2027-01-01b) */
-/* 자매 마켓 미니 로고 칩 (2027-01-01c) */
-.sister-nav{display:flex;align-items:center;gap:6px;margin-top:8px;padding:0;font-size:13px;line-height:1;letter-spacing:-.02em;flex-wrap:nowrap}
-.sister-nav a{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;height:36px;padding:0 10px 0 6px;background:var(--paper);border:1px solid var(--lilac-2);border-radius:999px;color:var(--purple-dark);font-weight:700;white-space:nowrap;text-decoration:none;box-shadow:0 1px 2px rgba(38,34,44,.05),0 4px 10px rgba(108,74,182,.10);-webkit-tap-highlight-color:transparent}
-.sister-nav a .mini-logo{width:24px;height:24px;border-radius:50%;object-fit:cover;display:block;flex:0 0 auto;box-shadow:0 0 0 1.5px rgba(108,74,182,.20)}
-.sister-nav a .ar{font-size:11px;font-weight:700;opacity:.55;margin-left:1px}
-.sister-nav a:active{transform:scale(.97);opacity:.85}
-@media (max-width:360px){.sister-nav{gap:5px;font-size:12px}.sister-nav a{height:34px;padding:0 8px 0 5px}.sister-nav a .mini-logo{width:22px;height:22px}}
+/* 자매 마켓 바로가기는 카테고리 격자 안으로 통합 (2027-01-01e) */
 .add-home{
   flex:0 0 auto;border:1px solid var(--lilac-2);background:var(--paper);color:var(--purple-dark);
   border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700;letter-spacing:-.02em;
@@ -481,3 +474,112 @@ img{max-width:100%}
 /* 쿠팡 / 네이버 뱃지 색 구분 */
 .pb-coupang{background:#fdeeee;color:#c0392b}
 .pb-naver{background:#e8f6ea;color:#1f7a3a}
+
+/* ===== 2027-01-01e 첫 화면 개편 ===== */
+
+/* 카테고리 격자 안 자매 마켓 바로가기 카드 — 기존 카테고리와 같은 크기·톤 */
+.sc-recipe{--ac:#a85a22;--ab:#fff1e2;--ab2:#f5d9bb}
+.sc-look{--ac:#3f5cc0;--ab:#e9eefc;--ab2:#d2dcf7}
+.app-shortcut .app-ic{width:58px;height:58px;border-radius:50%;overflow:hidden}
+.app-shortcut .app-ic img{display:block;width:100%;height:100%;object-fit:contain}
+.app-shortcut .app-lb{color:var(--ac);font-weight:700}
+.app-sub{
+  display:inline-flex;align-items:center;gap:2px;margin-top:-3px;
+  background:var(--ac);color:#fff;border-radius:999px;padding:2px 7px;
+  font-size:10px;font-weight:800;letter-spacing:-.02em;line-height:1.3;white-space:nowrap;
+}
+.app-sub i{font-style:normal;font-size:9px;opacity:.9}
+
+/* 🔥 오늘의 핫딜 TOP 3 — 1위는 가로로 큼직하게, 2·3위는 나란히 */
+.topdeals{margin:8px 0 18px}
+.td-head{display:flex;align-items:baseline;justify-content:space-between;gap:4px 8px;margin:0 2px 10px;flex-wrap:wrap}
+.td-head h2{margin:0;font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.25}
+.td-top{display:inline-block;background:var(--red);color:#fff;border-radius:8px;padding:1px 7px 2px;font-size:14px;font-weight:900;letter-spacing:0;vertical-align:2px}
+.td-sub{margin:0;font-size:11.5px;color:var(--ink-soft);letter-spacing:-.01em}
+.td-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.deal{
+  position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;
+  background:var(--paper);border:1px solid var(--line);border-radius:18px;
+  box-shadow:0 2px 4px rgba(38,34,44,.05),0 10px 24px rgba(108,74,182,.12);
+  transition:transform .12s;-webkit-tap-highlight-color:transparent;
+}
+.deal:active{transform:scale(.985)}
+.deal-1{
+  grid-column:1 / -1;flex-direction:row;
+  border:1.5px solid #ffc8b8;
+  background:linear-gradient(150deg,#fff 42%,#fff0e8 100%);
+  box-shadow:0 2px 4px rgba(232,68,47,.08),0 10px 26px rgba(232,68,47,.16);
+}
+.deal-thumb{position:relative;flex:0 0 auto;background:#f6f2fb;overflow:hidden}
+.deal-1 .deal-thumb{width:41%;max-width:170px;min-width:132px}
+.deal-2 .deal-thumb,.deal-3 .deal-thumb{width:100%;aspect-ratio:1 / 1}
+.deal-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.deal-rank{
+  position:absolute;left:7px;top:7px;z-index:2;display:inline-flex;align-items:center;justify-content:center;
+  min-width:30px;height:26px;padding:0 8px;border-radius:999px;
+  background:var(--purple-dark);color:#fff;font-size:12px;font-weight:900;letter-spacing:-.02em;line-height:1;
+  box-shadow:0 2px 6px rgba(38,34,44,.22);
+}
+.deal-1 .deal-rank{left:9px;top:9px;background:var(--red);font-size:14px;height:30px;min-width:40px}
+.deal-no{
+  position:absolute;right:7px;top:7px;z-index:2;
+  background:rgba(255,251,245,.95);color:var(--purple-dark);border:1px solid var(--lilac-2);
+  border-radius:7px;padding:2px 6px;font-size:10.5px;font-weight:800;letter-spacing:-.02em;line-height:1.3;
+  white-space:nowrap;box-shadow:0 1px 3px rgba(38,34,44,.1);
+}
+.deal-1 .deal-no{right:9px;top:9px;font-size:12px;padding:3px 8px;border-radius:8px}
+.deal-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;padding:10px}
+.deal-1 .deal-body{padding:13px;justify-content:center;gap:6px}
+.deal-flags{display:flex;flex-wrap:wrap;gap:4px}
+.deal-flag{
+  display:inline-block;background:#ffe9e4;color:#c8371f;font-size:10.5px;font-weight:800;
+  padding:2px 7px;border-radius:6px;letter-spacing:-.02em;line-height:1.35;white-space:nowrap;
+}
+.deal-flag-hot{background:#fff4e0;color:var(--gold)}
+.deal-1 .deal-flag{font-size:12px;padding:3px 9px;border-radius:7px}
+.deal-name{
+  margin:0;font-size:12.5px;font-weight:700;line-height:1.32;letter-spacing:-.02em;color:var(--ink);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.deal-1 .deal-name{font-size:15.5px;font-weight:800;line-height:1.3;-webkit-line-clamp:3}
+.deal-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 5px}
+.deal-disc{font-style:normal;font-size:17px;font-weight:900;color:var(--red);letter-spacing:-.03em;line-height:1.1}
+.deal-1 .deal-disc{font-size:25px}
+.deal-now{font-size:15px;font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1.15}
+.deal-1 .deal-now{font-size:21px}
+.deal-now.ask{font-size:11px;font-weight:600;color:var(--ink-soft)}
+.deal-orig{font-size:10.5px;color:#b3adbd;text-decoration:line-through}
+.deal-1 .deal-orig{font-size:12px}
+.deal-go{
+  margin-top:auto;display:flex;align-items:center;justify-content:center;gap:3px;
+  background:var(--purple);color:#fff;border-radius:10px;padding:8px 6px;
+  font-size:11.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;
+  box-shadow:0 4px 10px rgba(108,74,182,.24);
+}
+.deal-1 .deal-go{background:var(--red);font-size:13.5px;padding:10px;border-radius:12px;margin-top:7px;box-shadow:0 4px 12px rgba(232,68,47,.26)}
+.deal-go i{font-style:normal;font-size:11px}
+.deal-1 .deal-go i{font-size:13px}
+.deal.is-off{opacity:.58;filter:grayscale(.5)}
+@media (min-width:720px){
+  .td-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .deal-1{grid-column:auto;flex-direction:column}
+  .deal-1 .deal-thumb{width:100%;max-width:none;min-width:0;aspect-ratio:1 / 1}
+  .deal-1 .deal-body{padding:13px}
+  .deal-1 .deal-name{font-size:15px}
+  .deal-1 .deal-go{margin-top:auto}
+}
+
+/* 홈 전체 상품 207개 — 모바일 2열 그리드 */
+.plist.grid2{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.plist.grid2 .pcard{display:flex;flex-direction:column;gap:7px;padding:8px;border-radius:14px}
+.plist.grid2 .pthumb{width:100%;height:auto;aspect-ratio:1 / 1;border-radius:10px}
+.plist.grid2 .pbody{justify-content:flex-start;gap:3px}
+.plist.grid2 .pname{font-size:12.5px;line-height:1.32}
+.plist.grid2 .pp-now{font-size:15px}
+.plist.grid2 .pp-disc{font-size:12px}
+.plist.grid2 .pp-orig{font-size:10.5px}
+.plist.grid2 .ptip{display:none}
+.plist.grid2 .pb{font-size:9.5px;padding:2px 5px}
+.plist.grid2 .pno{font-size:10px}
+@media (min-width:640px){.plist.grid2{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+@media (min-width:900px){.plist.grid2{grid-template-columns:repeat(4,minmax(0,1fr))}}
