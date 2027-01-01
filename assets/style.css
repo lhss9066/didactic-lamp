@@ -165,6 +165,9 @@ img{max-width:100%}
 .cat-solo{--ac:#3f78c7;--ab:#e8f0fc;--ab2:#d1e0f8}
 .cat-pet{--ac:#a1733d;--ab:#fbeee0;--ab2:#f1dbc2}
 .cat-homecafe{--ac:#8a5a3b;--ab:#f7ece2;--ab2:#ecd6c4}
+.cat-travel{--ac:#2f7d8c;--ab:#e3f3f5;--ab2:#c6e5ea}
+.cat-travel .app-ic{background:linear-gradient(160deg,#eaf7f9,#cfe9ee);border:2px solid #b9dde4;border-radius:50%;color:#2f7d8c}
+.cat-travel .app-ic svg{width:30px;height:30px}
 .cat-all{--ac:#6c4ab6;--ab:#efe9fc;--ab2:#e3d8fb}
 .cat-fresh{--ac:#3d8f5f;--ab:#e7f5ec;--ab2:#cbe8d6}
 /* 코너 화면 제목 옆 아이콘 칩 */
@@ -474,6 +477,30 @@ img{max-width:100%}
 /* 쿠팡 / 네이버 뱃지 색 구분 */
 .pb-coupang{background:#fdeeee;color:#c0392b}
 .pb-naver{background:#e8f6ea;color:#1f7a3a}
+
+/* ===== 2027-01-02 여행 카테고리 (숙소 / 여행 아이템 · 겨울 추천 · 지역별 순위) ===== */
+.ttabs{display:flex;gap:5px;margin:0 0 13px;background:#efe9fa;border-radius:14px;padding:4px}
+.ttab{flex:1;border:0;background:none;border-radius:11px;padding:9px 6px;font-size:13px;font-weight:700;color:#6b6572;letter-spacing:-.02em;cursor:pointer;line-height:1.2}
+.ttab.on{background:#fff;color:var(--purple-dark);box-shadow:0 1px 4px rgba(38,34,44,.13)}
+.twinter{margin:0 0 16px}
+.tw-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:0 2px 8px}
+.tw-head h2{margin:0;font-size:15px;font-weight:800;letter-spacing:-.03em;line-height:1.3}
+.tw-sub{font-size:10.5px;color:var(--ink-soft);white-space:nowrap;letter-spacing:-.01em}
+.tw-row{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tw-row::-webkit-scrollbar{display:none}
+.wcard{flex:0 0 auto;width:150px;display:flex;flex-direction:column;overflow:hidden;background:var(--paper);border:1px solid #cfe6ef;border-radius:14px;box-shadow:var(--shadow);text-decoration:none;color:inherit}
+.wcard:active{transform:scale(.98)}
+.wthumb{position:relative;width:100%;height:96px;background:#e9f6f8}
+.wthumb img{display:block;width:100%;height:100%;object-fit:cover}
+.wbody{display:flex;flex-direction:column;gap:2px;padding:7px 8px 9px;min-width:0}
+.wbody b{font-size:11.5px;font-weight:700;line-height:1.3;letter-spacing:-.02em;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wrev{font-size:10px;font-weight:700;color:var(--purple);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wprice{font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.tregion-head{display:flex;align-items:baseline;gap:6px;margin:2px 2px 6px}
+.tregion-head h2{margin:0;font-size:15px;font-weight:800;letter-spacing:-.03em}
+.tregion-head span{font-size:10.5px;color:var(--ink-soft);letter-spacing:-.01em}
+.prank{position:absolute;left:4px;bottom:4px;z-index:1;background:var(--purple);color:#fff;border-radius:6px;padding:1px 6px;font-size:10px;font-weight:800;letter-spacing:-.02em;line-height:1.35;white-space:nowrap;box-shadow:0 1px 3px rgba(38,34,44,.2)}
+.prank.top{background:#e2663f}
 
 /* ===== 2027-01-01e 첫 화면 개편 ===== */
 

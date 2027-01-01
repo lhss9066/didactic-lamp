@@ -29,7 +29,8 @@
     pet: '<circle cx="7.3" cy="9.2" r="1.9"/><circle cx="12" cy="7.1" r="1.9"/><circle cx="16.7" cy="9.2" r="1.9"/><path d="M12 12.4c2.8 0 5 2.1 5 4.1 0 1.5-1.2 2.7-2.8 2.7-.9 0-1.3-.4-2.2-.4s-1.3.4-2.2.4c-1.6 0-2.8-1.2-2.8-2.7 0-2 2.2-4.1 5-4.1z"/>',
     homecafe: '<path d="M4.5 8.5h11v5.2a4 4 0 0 1-4 4h-3a4 4 0 0 1-4-4z"/><path d="M15.5 10h1.8a2.2 2.2 0 0 1 0 4.4h-1.8"/><path d="M4 21h13"/>',
     all: '<path d="M4.5 9.5h15l-1.2 9.4a2 2 0 0 1-2 1.8H7.7a2 2 0 0 1-2-1.8z"/><path d="M8.8 9.5V7a3.2 3.2 0 0 1 6.4 0v2.5"/>',
-    fresh: '<path d="M12 21v-7"/><path d="M12 14c-3.6 0-6.5-2.9-6.5-6.5C9.1 7.5 12 10.4 12 14z"/><path d="M12 14c3.6 0 6.5-2.9 6.5-6.5C14.9 7.5 12 10.4 12 14z"/>'
+    fresh: '<path d="M12 21v-7"/><path d="M12 14c-3.6 0-6.5-2.9-6.5-6.5C9.1 7.5 12 10.4 12 14z"/><path d="M12 14c3.6 0 6.5-2.9 6.5-6.5C14.9 7.5 12 10.4 12 14z"/>',
+    travel: '<rect x="5" y="7.5" width="14" height="13" rx="2.6"/><path d="M9 7.5V5.6A1.6 1.6 0 0 1 10.6 4h2.8A1.6 1.6 0 0 1 15 5.6v1.9"/><path d="M9.2 11.5v5.2"/><path d="M14.8 11.5v5.2"/>'
   };
 
   function iconSVG(id) {
@@ -52,7 +53,8 @@
     hair:       { label: '헤어관리',            group: 'living', desc: '샴푸·두피 케어 — 한 통·한 mL 단가로 비교' },
     menu:       { label: '오늘 뭐 먹지?',      group: 'living', desc: '배달 대신 집에서 — 재료 원가로 비교한 메뉴' },
     pet:        { label: '반려동물',           group: 'living', desc: '강아지·고양이 사료와 용품 — 확인한 상품만' },
-    homecafe:   { label: '홈카페·티타임',      group: 'living', desc: '커피·차·디저트 — 집에서 마시는 한 잔의 값으로 비교' }
+    homecafe:   { label: '홈카페·티타임',      group: 'living', desc: '커피·차·디저트 — 집에서 마시는 한 잔의 값으로 비교' },
+    travel:     { label: '할매가 골라준 여행',   group: 'travel', desc: '할매가 리뷰 보고 고른 숙소와 여행 아이템' }
   };
 
   var OWNER_SUBS = ['all', 'owner', 'cafe', 'restaurant'];
@@ -112,8 +114,14 @@
       emoji: '🏆', title: '할매 추천템',
       desc: '상품평 개수를 직접 확인한 상품을 많은 순으로 보여드립니다',
       note: '상품평 개수는 확인 시점 기준입니다',
-      match: function (p) { return p.reviewCount > 0; },
+      match: function (p) { return p.reviewCount > 0 && p.category !== 'travel'; },
       sort: function (a, b) { return b.reviewCount - a.reviewCount; }
+    },
+    travel: {
+      emoji: '🧳', title: '할매가 골라준 여행',
+      desc: '할매가 리뷰 보고 고른 숙소와 여행 아이템',
+      note: '가격·후기 수는 확인한 시점 기준입니다 · 예약 전 쿠팡트래블에서 최종 확인하세요',
+      match: function (p) { return p.category === 'travel'; }
     },
     value: {
       emoji: '💰', title: '가성비 꿀템',
@@ -188,7 +196,8 @@
     { id: 'hair',   label: '할매 헤어관리' },
     { id: 'solo',   label: '자취생 절약템' },
     { id: 'pet',    label: '댕냥이 추천템' },
-    { id: 'homecafe', label: '홈카페·티타임' }
+    { id: 'homecafe', label: '홈카페·티타임' },
+    { id: 'travel', label: '할매가 골라준 여행' }
   ];
 
   /* 하단 고정 탭바 */
@@ -205,7 +214,7 @@
 
   var KEYWORDS = ['주방세제', '물티슈', '화장지', '테이크아웃컵', '마라탕', '김치통'];
 
-  var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null, todayDeals: null };
+  var state = { tab: 'home', sub: 'all', q: '', hideOff: false, products: [], prevTab: 'home', menu: null, todayDeals: null, travelKind: 'stay', travelRegion: 'all' };
 
   function catIcon(id) {
     var f = CAT_IMG[id];
@@ -290,18 +299,31 @@
   }
 
   /* ---------- 상품 카드 (왼쪽 정사각 썸네일 + 오른쪽 정보) ---------- */
+  function reviewLabel(p) {
+    var out = [];
+    if (p.reviewScore != null) out.push('⭐ ' + Number(p.reviewScore).toFixed(1));
+    if (p.reviewGrade) out.push(p.reviewGrade);
+    if (p.reviewCount) out.push('후기 ' + Number(p.reviewCount).toLocaleString('ko-KR'));
+    return out.join(' · ');
+  }
+
   function basisTags(p) {
     var out = '';
     if (has(p, 'lowest')) out += '<span class="pb pb-lowest">🔥 역대급 최저가</span>';
     if (has(p, 'goldbox')) out += '<span class="pb pb-gold">⏰ 골드박스</span>';
-    if (p.reviewCount) out += '<span class="pb pb-review">⭐ 상품평 ' + p.reviewCount.toLocaleString('ko-KR') + '</span>';
+    if (p.category === 'travel') {
+      var rv = reviewLabel(p);
+      if (rv) out += '<span class="pb pb-review">' + esc(rv) + '</span>';
+    } else if (p.reviewCount) {
+      out += '<span class="pb pb-review">⭐ 상품평 ' + p.reviewCount.toLocaleString('ko-KR') + '</span>';
+    }
     if (p.new) out += '<span class="pb pb-new">NEW</span>';
-    var shop = p.platform === 'naver' ? ['네이버', 'pb-naver'] : ['쿠팡', 'pb-coupang'];
+    var shop = p.platform === 'naver' ? ['네이버', 'pb-naver'] : (p.category === 'travel' ? ['쿠팡트래블', 'pb-coupang'] : ['쿠팡', 'pb-coupang']);
     out += '<span class="pb pb-shop ' + shop[1] + '">' + shop[0] + '</span>';
     return out;
   }
 
-  function cardHTML(p, numHit) {
+  function cardHTML(p, numHit, rank) {
     var off = isOff(p);
     var price;
     if (p.price) {
@@ -309,13 +331,14 @@
         (p.originalPrice && p.originalPrice > p.price ? '<s class="pp-orig">' + won(p.originalPrice) + '</s>' : '') +
         (p.discount ? '<em class="pp-disc">-' + p.discount + '%</em>' : '');
     } else {
-      price = '<b class="pp-now ask">가격은 쿠팡에서 확인</b>';
+      price = '<b class="pp-now ask">' + (p.category === 'travel' ? '쿠팡트래블에서 확인' : '가격은 쿠팡에서 확인') + '</b>';
     }
     return '' +
       '<a class="pcard' + (off ? ' is-off' : '') + (numHit ? ' num-hit' : '') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' +
         '<div class="pthumb">' +
           '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" width="176" height="176">' +
           (p.no != null ? '<span class="pno">' + esc(p.no) + '번</span>' : '') +
+          (rank ? '<span class="prank' + (rank <= 3 ? ' top' : '') + '">' + rank + '위</span>' : '') +
           (off ? '<span class="off-mark">' + (p.soldOut ? '품절' : '핫딜 종료') + '</span>' : '') +
         '</div>' +
         '<div class="pbody">' +
@@ -332,6 +355,78 @@
     return '<div class="plist">' + list.map(function (p) {
       return cardHTML(p, numHitNo != null && Number(p.no) === numHitNo);
     }).join('') + '</div>';
+  }
+
+  /* ---------- 여행 (2027-01-02) — 숙소/여행 아이템, 겨울 추천 한 줄, 지역별 숙소 순위 ---------- */
+  var TRAVEL_REGIONS = ['강원', '제주', '서울·경기', '경상·부산', '전라·충청'];
+  var GRADE_SCORE = { '최고': 5, '매우 좋음': 4.5, '훌륭함': 4, '좋음': 3.5, '보통': 3 };
+  function travelStays() {
+    return state.products.filter(function (p) { return p.category === 'travel' && p.travelType === 'stay'; });
+  }
+  function travelItems() {
+    return state.products.filter(function (p) { return p.category === 'travel' && p.travelType === 'item'; });
+  }
+  function stayScore(p) {
+    if (p.reviewScore != null) return Number(p.reviewScore);
+    return GRADE_SCORE[p.reviewGrade] || 0;
+  }
+  function staySort(a, b) {
+    return stayScore(b) - stayScore(a) || (Number(b.reviewCount) || 0) - (Number(a.reviewCount) || 0) || (Number(a.price) || 0) - (Number(b.price) || 0);
+  }
+  function travelRegionList() {
+    var present = {};
+    travelStays().forEach(function (p) { if (p.region) present[p.region] = 1; });
+    var out = ['all'];
+    TRAVEL_REGIONS.forEach(function (r) { if (present[r]) out.push(r); });
+    Object.keys(present).forEach(function (r) { if (out.indexOf(r) === -1) out.push(r); });
+    return out;
+  }
+  function winterStripHTML() {
+    var list = travelStays().filter(function (p) { return p.season === 'winter' || p.featuredWinter; }).sort(staySort);
+    if (!list.length) return '';
+    return '<section class="twinter" aria-labelledby="tw-title">' +
+      '<div class="tw-head"><h2 id="tw-title">❄️ 지금 가기 좋은 겨울 추천</h2><span class="tw-sub">리뷰 보고 할매가 고른 겨울 숙소</span></div>' +
+      '<div class="tw-row">' + list.map(function (p) {
+        return '<a class="wcard" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' +
+          '<div class="wthumb"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" width="220" height="220">' +
+            (p.no != null ? '<span class="pno">' + esc(p.no) + '번</span>' : '') + '</div>' +
+          '<div class="wbody"><b>' + esc(p.name) + '</b>' +
+            '<span class="wrev">' + esc(reviewLabel(p)) + '</span>' +
+            '<span class="wprice">' + (p.price ? won(p.price) : '쿠팡트래블에서 확인') + '</span></div>' +
+        '</a>';
+      }).join('') + '</div></section>';
+  }
+  function travelHTML() {
+    var kind = state.travelKind || 'stay';
+    var head = screenHeadHTML('travel');
+    var tabs = '<div class="ttabs" role="tablist">' +
+      '<button type="button" class="ttab' + (kind === 'stay' ? ' on' : '') + '" data-tkind="stay" role="tab" aria-selected="' + (kind === 'stay') + '">🏨 숙소</button>' +
+      '<button type="button" class="ttab' + (kind === 'item' ? ' on' : '') + '" data-tkind="item" role="tab" aria-selected="' + (kind === 'item') + '">🧳 여행 아이템</button>' +
+      '</div>';
+    if (kind === 'item') {
+      var items = travelItems().slice().sort(function (a, b) { return (Number(b.reviewCount) || 0) - (Number(a.reviewCount) || 0); });
+      return head + tabs +
+        '<div class="sect-note">여행 갈 때 챙기면 좋은 것만 — 후기 많은 순으로 보여 드려요</div>' +
+        '<div class="toolbar"><span class="result">여행 아이템 · <b>' + items.length + '</b>개</span>' + toggleHTML() + '</div>' +
+        (items.length ? listHTML(items, null) : emptyHTML('🧳', '여행 아이템이 아직 없어요', '여행에 쓸 만한 아이템을 모으면 여기에 보여 드려요.', '여행 숙소 보기', 'travel'));
+    }
+    var stays = travelStays();
+    var regions = travelRegionList();
+    var reg = state.travelRegion || 'all';
+    if (regions.indexOf(reg) === -1) reg = 'all';
+    var list = stays.filter(function (p) { return reg === 'all' || p.region === reg; }).sort(staySort);
+    var chips = '<div class="subbar"><div class="subs" id="subs">' + regions.map(function (r) {
+      var label = r === 'all' ? '전체' : r;
+      return '<button class="chip" data-tregion="' + esc(r) + '" aria-pressed="' + (reg === r) + '">' + esc(label) + '</button>';
+    }).join('') + '</div></div>';
+    var title = reg === 'all' ? '전체 숙소' : reg + ' 숙소';
+    return head + tabs + winterStripHTML() +
+      '<div class="tregion-head"><h2>📍 지역별 숙소 순위</h2><span>리뷰·평점 보고 줄 세웠어요</span></div>' +
+      chips +
+      '<div class="toolbar"><span class="result">' + esc(title) + ' · <b>' + list.length + '</b>곳</span>' + toggleHTML() + '</div>' +
+      (list.length
+        ? '<div class="plist">' + list.map(function (p, i) { return cardHTML(p, false, i + 1); }).join('') + '</div>'
+        : emptyHTML('🧳', '이 지역 숙소가 아직 없어요', '다른 지역을 골라 보세요.', '전체 숙소 보기', 'travel'));
   }
 
   function emptyHTML(icon, title, body, ctaLabel, ctaTab) {
@@ -397,7 +492,7 @@
   function topDealsList() {
     var out = [], seen = {};
     function add(p) {
-      if (out.length >= 3 || !p || p.hidden || !(Number(p.price) > 0) || isOff(p) || seen[p.no]) return;
+      if (out.length >= 3 || !p || p.hidden || p.category === 'travel' || !(Number(p.price) > 0) || isOff(p) || seen[p.no]) return;
       seen[p.no] = 1;
       out.push(p);
     }
@@ -539,6 +634,7 @@
 
   function sectionHTML(tab) {
     var s = SECTIONS[tab];
+    if (tab === 'travel') return travelHTML();
     var groups = selectFor(tab, state.sub);
     var html = screenHeadHTML(tab) + subsHTML(tab);
 
@@ -676,7 +772,7 @@
   }
 
   function snapshot() {
-    return { tab: state.tab, sub: state.sub, menu: state.menu, q: state.q, prevTab: state.prevTab };
+    return { tab: state.tab, sub: state.sub, menu: state.menu, q: state.q, prevTab: state.prevTab, travelKind: state.travelKind, travelRegion: state.travelRegion };
   }
 
   function record(mode) {
@@ -711,7 +807,7 @@
   function boot(data) {
     /* hidden(숨김)·가격 없는 상품은 오늘의 핫딜·목록·카테고리·검색 어디에도 띄우지 않는다 */
     state.products = (data.products || []).filter(function (p) {
-      return p && p.name && !p.hidden && Number(p.price) > 0;
+      return p && p.name && !p.hidden && (Number(p.price) > 0 || p.category === 'travel');
     });
     document.getElementById('tagline').textContent = data.tagline || '할매가 매일 가격 보고 싼 것만 추렸어요';
     document.getElementById('updated').textContent = data.updatedAt ? '최근 정리: ' + data.updatedAt : '';
@@ -741,6 +837,18 @@
     /* 코너·서브·뒤로 */
     document.addEventListener('click', function (e) {
       var t = e.target;
+      var tkind = t.closest('[data-tkind]');
+      if (tkind) {
+        state.travelKind = tkind.dataset.tkind;
+        render();
+        return;
+      }
+      var tregion = t.closest('[data-tregion]');
+      if (tregion) {
+        state.travelRegion = tregion.dataset.tregion;
+        renderSectionInPlace();
+        return;
+      }
       var sub = t.closest('[data-sub]');
       if (sub) {
         var wantSub = sub.dataset.sub;
@@ -830,6 +938,8 @@
       state.menu = s.menu || null;
       state.q = s.q || '';
       state.prevTab = s.prevTab || 'home';
+      state.travelKind = s.travelKind || 'stay';
+      state.travelRegion = s.travelRegion || 'all';
       syncSearchInput();
       render();
     }
