@@ -4,8 +4,30 @@
   "updatedAt": "2027-01-01",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 215,
+  "nextNo": 216,
   "products": [
+    {
+      "no": 215,
+      "id": "p210",
+      "name": "깨끗한나라 데일리 천연펄프 키친타월, 8롤, 1개",
+      "price": 6060,
+      "originalPrice": 8500,
+      "discount": 29,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jXkBIDK0Ps",
+      "image": "assets/img/p210.webp",
+      "category": "kitchen",
+      "menuGroups": [],
+      "tip": "주방 싱크대·식탁 닦을 때 — 깨끗한나라 천연펄프 키친타월 8롤, 골드박스 특가 6,060원",
+      "reviewCount": 9999,
+      "tags": [
+        "today",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 214,
       "id": "p209",
