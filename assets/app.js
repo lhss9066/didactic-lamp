@@ -318,7 +318,8 @@
       out += '<span class="pb pb-review">⭐ 상품평 ' + p.reviewCount.toLocaleString('ko-KR') + '</span>';
     }
     if (p.new) out += '<span class="pb pb-new">NEW</span>';
-    var shop = p.platform === 'naver' ? ['네이버', 'pb-naver'] : (p.category === 'travel' ? ['쿠팡트래블', 'pb-coupang'] : ['쿠팡', 'pb-coupang']);
+    var travelStay = p.category === 'travel' && p.travelType !== 'item';
+    var shop = p.platform === 'naver' ? ['네이버', 'pb-naver'] : (travelStay ? ['쿠팡트래블', 'pb-coupang'] : ['쿠팡', 'pb-coupang']);
     out += '<span class="pb pb-shop ' + shop[1] + '">' + shop[0] + '</span>';
     return out;
   }
@@ -331,7 +332,7 @@
         (p.originalPrice && p.originalPrice > p.price ? '<s class="pp-orig">' + won(p.originalPrice) + '</s>' : '') +
         (p.discount ? '<em class="pp-disc">-' + p.discount + '%</em>' : '');
     } else {
-      price = '<b class="pp-now ask">' + (p.category === 'travel' ? '쿠팡트래블에서 확인' : '가격은 쿠팡에서 확인') + '</b>';
+      price = '<b class="pp-now ask">' + ((p.category === 'travel' && p.travelType !== 'item') ? '쿠팡트래블에서 확인' : '가격은 쿠팡에서 확인') + '</b>';
     }
     return '' +
       '<a class="pcard' + (off ? ' is-off' : '') + (numHit ? ' num-hit' : '') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' +
