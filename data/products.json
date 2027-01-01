@@ -4,8 +4,30 @@
   "updatedAt": "2027-01-01",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 214,
+  "nextNo": 215,
   "products": [
+    {
+      "no": 214,
+      "id": "p209",
+      "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품, 1개, 2.5L",
+      "price": 12240,
+      "originalPrice": 31900,
+      "discount": 62,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jWIi6Bivoy",
+      "image": "assets/img/p209.webp",
+      "category": "clean",
+      "menuGroups": [],
+      "tip": "드럼 세탁기 빨래 몰아서 돌릴 때 — 퍼실 딥클린 초미세세탁 액체세제 2.5L, 골드박스 특가 12,240원",
+      "reviewCount": 9999,
+      "tags": [
+        "today",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
+    },
     {
       "no": 212,
       "id": "p207",
