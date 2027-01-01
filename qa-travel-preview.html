@@ -38,6 +38,8 @@
         } else if (view === 'stay') {
           app.scrollTop = 0;
         }
+        var sc = Number(p.get('scroll') || 0);
+        if (sc) app.scrollTop = sc;
       } catch (e) {}
     }, 2500);
   });
