@@ -16,24 +16,27 @@
 (function () {
   var p = new URLSearchParams(location.search);
   var view = p.get('view') || 'stay';
+  var sc = Number(p.get('scroll') || 0);
   var f = document.getElementById('f');
-  f.addEventListener('load', function () {
-    setTimeout(function () {
-      try {
-        var doc = f.contentDocument;
-        var app = doc.getElementById('app');
-        if (!app) return;
-        if (view === 'seoul') {
-          var chip = doc.querySelector('.chip[data-tregion="서울·경기"]');
-          if (chip) chip.click();
+  var tries = 0;
+  function step() {
+    tries++;
+    try {
+      var doc = f.contentDocument;
+      var app = doc && doc.getElementById('app');
+      var cards = doc && doc.querySelector('.plist .pcard');
+      if (!app || !cards) { if (tries < 60) return setTimeout(step, 300); return; }
+      if (view === 'seoul') {
+        var chip = doc.querySelector('.chip[data-tregion="서울·경기"]');
+        if (chip && chip.getAttribute('aria-pressed') !== 'true') {
+          chip.click();
+          return setTimeout(function () { app.scrollTop = sc; }, 300);
         }
-        var sc = Number(p.get('scroll') || 0);
-        setTimeout(function () {
-          try { app.scrollTop = sc; } catch (e) {}
-        }, 400);
-      } catch (e) {}
-    }, 2500);
-  });
+      }
+      app.scrollTop = sc;
+    } catch (e) {}
+  }
+  setTimeout(step, 1200);
 })();
 </script>
 </body>
