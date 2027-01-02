@@ -330,6 +330,7 @@
      data/products.json 의 price 원본은 정렬·필터용으로 그대로 두고, 렌더링 단계에서만 가린다 */
   function isStay(p) { return p.category === 'travel' && p.travelType === 'stay'; }
   var STAY_RATE_NOTE = '실시간 요금은 예약처에서 확인';
+  var STAY_RATE_NOTE_SHORT = '요금은 예약처에서 확인';
 
   function cardHTML(p, numHit, rank) {
     var off = isOff(p);
@@ -402,7 +403,7 @@
             (p.no != null ? '<span class="pno">' + esc(p.no) + '번</span>' : '') + '</div>' +
           '<div class="wbody"><b>' + esc(p.name) + '</b>' +
             '<span class="wrev">' + esc(reviewLabel(p)) + '</span>' +
-            '<span class="wprice ask">' + STAY_RATE_NOTE + '</span></div>' +
+            '<span class="wprice ask">' + STAY_RATE_NOTE_SHORT + '</span></div>' +
         '</a>';
       }).join('') + '</div></section>';
   }
