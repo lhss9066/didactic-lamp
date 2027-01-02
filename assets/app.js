@@ -121,7 +121,7 @@
     travel: {
       emoji: '🧳', title: '할매가 찜한 여행',
       desc: '리뷰·후기 깐깐하게 보고 할매가 찜한 숙소와 여행 아이템',
-      note: '가격·후기 수는 확인한 시점 기준입니다 · 예약 전 예약처에서 최종 확인하세요',
+      note: '숙소 요금은 매일 변하기 때문에 표시하지 않습니다 · 여행 아이템 가격·후기 수는 확인한 시점 기준 · 예약 전 예약처에서 최종 확인하세요',
       match: function (p) { return p.category === 'travel'; }
     },
     value: {
@@ -326,10 +326,17 @@
     return out;
   }
 
+  /* 숙소(stay)는 요금이 매일 바뀌어 화면에 고정 가격·정가·할인율을 내보내지 않는다 (2027-01-02)
+     data/products.json 의 price 원본은 정렬·필터용으로 그대로 두고, 렌더링 단계에서만 가린다 */
+  function isStay(p) { return p.category === 'travel' && p.travelType === 'stay'; }
+  var STAY_RATE_NOTE = '실시간 요금은 예약처에서 확인';
+
   function cardHTML(p, numHit, rank) {
     var off = isOff(p);
     var price;
-    if (p.price) {
+    if (isStay(p)) {
+      price = '<b class="pp-now ask">' + STAY_RATE_NOTE + '</b>';
+    } else if (p.price) {
       price = '<b class="pp-now">' + won(p.price) + '</b>' +
         (p.originalPrice && p.originalPrice > p.price ? '<s class="pp-orig">' + won(p.originalPrice) + '</s>' : '') +
         (p.discount ? '<em class="pp-disc">-' + p.discount + '%</em>' : '');
@@ -395,7 +402,7 @@
             (p.no != null ? '<span class="pno">' + esc(p.no) + '번</span>' : '') + '</div>' +
           '<div class="wbody"><b>' + esc(p.name) + '</b>' +
             '<span class="wrev">' + esc(reviewLabel(p)) + '</span>' +
-            '<span class="wprice">' + (p.price ? won(p.price) : '예약처에서 확인') + '</span></div>' +
+            '<span class="wprice ask">' + STAY_RATE_NOTE + '</span></div>' +
         '</a>';
       }).join('') + '</div></section>';
   }

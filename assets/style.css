@@ -274,7 +274,7 @@ img{max-width:100%}
 }
 .pprice{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap}
 .pp-now{font-size:16px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
-.pp-now.ask{font-size:12px;font-weight:600;color:var(--ink-soft)}
+.pp-now.ask{font-size:12px;font-weight:600;color:var(--ink-soft);word-break:keep-all;line-height:1.3}
 .pp-orig{font-size:11px;color:#b3adbd;text-decoration:line-through}
 .pp-disc{font-style:normal;font-size:12.5px;font-weight:800;color:var(--red);letter-spacing:-.02em}
 .ptip{
@@ -495,6 +495,7 @@ img{max-width:100%}
 .wbody b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:29px;font-size:11.5px;font-weight:700;line-height:1.28;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
 .wrev{font-size:10px;font-weight:700;color:var(--purple);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .wprice{font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.wprice.ask{font-size:10px;font-weight:600;color:var(--ink-soft);line-height:1.3;word-break:keep-all}
 .tregion-head{display:flex;align-items:baseline;gap:6px;margin:2px 2px 6px}
 .tregion-head h2{margin:0;font-size:15px;font-weight:800;letter-spacing:-.03em}
 .tregion-head span{font-size:10.5px;color:var(--ink-soft);letter-spacing:-.01em}
@@ -602,6 +603,7 @@ img{max-width:100%}
 .plist.grid2 .pbody{justify-content:flex-start;gap:3px}
 .plist.grid2 .pname{font-size:12.5px;line-height:1.32}
 .plist.grid2 .pp-now{font-size:15px}
+.plist.grid2 .pp-now.ask{font-size:10.5px}
 .plist.grid2 .pp-disc{font-size:12px}
 .plist.grid2 .pp-orig{font-size:10.5px}
 .plist.grid2 .ptip{display:none}
