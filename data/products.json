@@ -4,7 +4,7 @@
   "updatedAt": "2027-01-02",
   "disclosure": "※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "tukUrl": "https://api.tuk.im/invite/ZgjsOxwt",
-  "nextNo": 251,
+  "nextNo": 252,
   "products": [
     {
       "no": 215,
@@ -5284,6 +5284,28 @@
       "new": true,
       "reviewGrade": "매우 좋음",
       "offerTitle": "[강릉] [본사직영] ★초특가★ 호텔 탑스텐 정동진"
+    },
+    {
+      "no": 251,
+      "id": "p246",
+      "name": "갈아만든배 저칼로리, 340ml, 24개",
+      "price": 9620,
+      "originalPrice": 19800,
+      "discount": 51,
+      "platform": "coupang",
+      "url": "https://link.coupang.com/a/jYmqduyflI",
+      "image": "assets/img/p246.webp",
+      "category": "homecafe",
+      "menuGroups": [],
+      "tip": "겨울 식사 뒤 입가심 — 갈아만든배 저칼로리 340ml 24개, 골드박스 특가 9,620원",
+      "reviewCount": 5895,
+      "tags": [
+        "today",
+        "NEW"
+      ],
+      "soldOut": false,
+      "ended": false,
+      "new": true
     }
   ]
 }
